@@ -33,7 +33,7 @@
     const sel = $('beaverVoicePicker');
     if (sel) {
       sel.replaceChildren();
-      const opt = E('option', bt('BioBenny – saját hang','BioBenny – recorded voice','BioBenny – eigene Stimme'));
+      const opt = E('option', bt('BioBenny – magyar hang','BioBenny – English voice','BioBenny – deutsche Stimme'));
       opt.value = ''; sel.append(opt); sel.disabled = true;
     }
     const info = $('beaverVoiceInfo');
