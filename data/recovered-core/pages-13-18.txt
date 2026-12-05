@@ -1,0 +1,84 @@
+13|ER-stressz és UPR (kitekeredett fehérjékre adott válasz)|Hibásan feltekeredett fehérjék ER-beli felhalmozódása aktiválja a fehérjeérési kapacitást helyreállító UPR-t.
+13|Esszenciális aminosav|Olyan aminosav, amelyet az ember nem termel elegendő mennyiségben, ezért táplálékkal kell bevinni.
+13|Eu- és heterokromatin|Az eukromatin laza és többnyire aktív, a heterokromatin tömör és csendes kromatin.
+13|Evolúció|Az élőlények populációinak öröklődő változása nemzedékek során.
+13|Evo-devo|Az evolúció és az egyedfejlődés kapcsolatát vizsgáló terület.
+13|Exocitózis|Vezikulum tartalmának kiürítése a sejten kívülre a membránnal való fúzió révén (konstitutív vagy szabályozott).
+13|Exon, intron|Az exon az érett RNS-ben megmaradó szakasz, az intron a splicing során kivágódó szakasz.
+13|Expresszivitás|Egy genotípus megnyilvánulásának mértéke, súlyossága egyénenként.
+13|Extracelluláris mátrix (ECM)|A sejtek közötti fehérjék és poliszacharidok hálózata, amely mechanikai és jelátviteli feladatokat lát el.
+13|Észterkötés|Karbonsav és alkohol reakciójával létrejövő kovalens kötés, például a trigliceridekben.
+13|Facilitált diffúzió|Anyagszállítás a gradiens mentén, csatorna vagy transzporter segítségével, energia nélkül.
+13|Fagocitózis|Nagy részecskék (kórokozók, sejttörmelék) bekebelezése.
+13|Fehérje szerkezeti szintjei|Elsődleges: aminosavsorrend; másodlagos: α-hélix, β-lemez; harmadlagos: teljes térszerkezet; negyedleges: alegységek kapcsolódása.
+14|Fehérjék célba juttatása (protein targeting)|A fehérjék szignáljai által irányított szállítás a megfelelő sejtbeli helyre.
+14|Felület–térfogat arány|A kis sejtméret nagy relatív felszínt biztosít, ami elősegíti az anyagcserét.
+14|Fenotípus|Az egyed megfigyelhető tulajdonságai.
+14|Fermentáció (erjesztés)|Külső végső elektronakceptort nem igénylő energiatermelő folyamat.
+14|Feromon|Egyedek közötti kémiai jelzőanyag, amely azonos faj egyedeinek viselkedését vagy fiziológiáját befolyásolja.
+14|Fertilitási (F) plazmid|Konjugációs plazmid, amely a pilus kialakításához és a DNS-átadáshoz szükséges géneket hordozza (F+ sejtből F- sejtbe).
+14|Fertilizáció|Megtermékenyítés; a zigóta centriólumát a spermium, a pericentrioláris anyagot a petesejt adja.
+14|Fimbria és konjugációs pilus|A fimbria főként tapadást, a konjugációs pilus a DNS-átadáshoz szükséges sejtkapcsolatot segíti.
+14|Fisher–Muller-hatás|Az ivaros szaporodás előnye: a különböző egyedekben keletkező előnyös mutációk egy vonalban egyesülhetnek.
+14|Fixáció|Egy allél gyakorisága a populációban eléri a 100%-ot.
+14|Fluid mozaik modell|A membrán folyékony lipid kettősréteg, amelyben fehérjék oldalirányban mozoghatnak.
+14|Fokális adhézió|Integrineken keresztüli sejt–mátrix kapcsolat, amely az aktinvázhoz és jelátviteli fehérjékhez kapcsolódik.
+14|Fomit|Kórokozót közvetítő tárgy vagy felület.
+14|Foszfodiészter kötés, cukor–foszfát gerinc|Két nukleotid cukoregységét foszfát révén összekapcsoló kötés, amely a nukleinsavlánc gerincét alkotja.
+14|Foszforilációs kaszkád|Kinázok egymást sorban foszforilálják és aktiválják, ami erősíti a jelet.
+15|Fototróf és kemotróf|Fényből, illetve kémiai reakciókból energiát nyerő élőlény.
+15|Funkcióvesztő és funkciónyerő mutáció|Az előbbi csökkenti vagy megszünteti a géntermék működését, az utóbbi új vagy fokozott működést okoz.
+15|Független öröklődés törvénye|Különböző kromoszómán (vagy legalább 50 cM-re) lévő gének egymástól függetlenül kerülnek a gamétákba.
+15|Gap junction (réskapcsolat)|Connexonokból álló csatorna, amelyen ionok és kis molekulák jutnak át szomszédos sejtek között.
+15|Gazdaváltás (spillover)|Kórokozó átjutása egy korábbi gazdafajból egy másik faj egyedeibe.
+15|GEF és GAP|A GEF a GDP-t GTP-re cseréli (bekapcsol), a GAP fokozza a GTP bontását (kikapcsol) a G-fehérjéken.
+15|Gélelektroforézis|Töltött makromolekulák (nukleinsavak, fehérjék) méret szerinti elválasztása gélben, elektromos térben.
+15|Generációs idő|A populáció megduplázódásához szükséges idő.
+15|Genetikai diverzitás (heterozigozitás)|A populáció örökletes változatossága; a heterozigozitás az eltérő allélek együttes jelenlétét méri.
+15|Genetikai kód|A kodonok és aminosavak megfeleltetése: tripletekből álló, degenerált, nem átfedő, folyamatos, csaknem univerzális.
+15|Genetikai rekombináció|Az allélok új kombinációinak kialakulása (crossing over, a homológok véletlenszerű szétválása).
+15|Genetikai sodródás|Allélgyakoriságok véletlenszerű ingadozása, különösen kis populációkban.
+15|Genomika|Teljes genomok szerkezetének, működésének és evolúciójának vizsgálata.
+15|Genomikus instabilitás|A genom fokozott hajlama mutációkra és kromoszómaeltérésekre; a daganatok jellemzője.
+16|Genomi imprinting|Egyes gének csak az anyai vagy csak az apai alléljukról fejeződnek ki, szülői eredetű epigenetikai jel alapján.
+16|Genomplaszticitás|A genom szerkezetének és tartalmának evolúciós vagy sejtes változékonysága.
+16|Genotípus|Az egyed allélösszetétele egy adott génre vagy génekre.
+16|Gén|Az öröklődés egysége: funkcionális terméket (fehérjét vagy RNS-t) kódoló DNS-szakasz.
+16|Génexpresszió|A gén információjának működő RNS- vagy fehérjetermékké alakítása.
+16|Génfragmens|Egy génből származó, nem feltétlenül teljes vagy működő DNS-szakasz.
+16|Glikokálix|A sejtfelszín szénhidrátbevonata (glikoproteinek, glikolipidek).
+16|Glikozidos kötés|A cukor anomer szénatomján létrejövő kovalens kötés, amely például monoszacharidokat kapcsol össze.
+16|Glikoziláció|Cukorláncok kapcsolása fehérjékhez vagy lipidekhez (N- és O-glikoziláció).
+16|Golgi-készülék|Membránzsákokból álló sejtszervecske, amely módosítja, válogatja és célba juttatja a fehérjéket.
+16|Gördülő gyűrű (σ) és théta (θ) replikáció|Körkörös vírusgenomok replikációs módjai; a gördülő gyűrű hosszú konkatamereket termel.
+16|Gram-festés|A sejtburok eltérésein alapuló differenciáló festés; a Gram-pozitív sejtek lilák, a Gram-negatívak rózsaszínűek.
+16|Gram-pozitív és Gram-negatív baktérium|Előbbire vastag peptidoglikánréteg, utóbbira vékony peptidoglikánréteg és LPS-tartalmú külső membrán jellemző.
+16|GU–AG szabály|A legtöbb spliceoszomális intron 5’ vége GU, 3’ vége AG dinukleotiddal határolt.
+16|G-protein-kapcsolt receptor (GPCR)|Hét transzmembrán szegmensű receptor, amely trimer G-fehérjét aktivál.
+17|G0 fázis|A sejtciklusból kilépett, de aktívan működő állapot; nem nyugalmi állapot.
+17|G1, S, G2, M fázis|A sejtciklus szakaszai: növekedés, DNS-replikáció, felkészülés az osztódásra, osztódás.
+17|Gyenge (leaky) szkennelés|A riboszóma egyes startkodonokat átugorva későbbi AUG-nál indíthatja a transzlációt.
+17|Gyűrűkromoszóma és izokromoszóma|A gyűrűkromoszóma körkörös átrendeződés, az izokromoszóma két azonos kromoszómakart hordoz.
+17|Hajtű (szár–hurok) szerkezet|Egy nukleinsavszál önmagával komplementer szakaszai által kialakított párosított szár és párosítatlan hurok.
+17|Hamilton-szabály|Az önzetlen viselkedés akkor terjed, ha rB > C (rokonsági fok × haszon > költség).
+17|Haploinszufficiencia|Egy működő allél nem elég a normális fenotípushoz, ezért a funkcióvesztés domináns módon öröklődik.
+17|Hayflick-limit|A testi sejtek korlátozott osztódási képessége, amelyet a telomerrövidülés szab meg.
+17|Hemidezmoszóma|A hámsejtet az alaphártyához rögzítő, intermedier filamentumokhoz kapcsolt adhéziós szerkezet.
+17|Hemizigóta|Egy génnek csak egy példánya van jelen (pl. X-kromoszómás gének férfiban).
+17|Hershey–Chase-kísérlet|Radioaktívan jelölt bakteriofágokkal kimutatta, hogy a DNS jut be a fertőzött baktériumba örökítőanyagként.
+17|Heterokrónia|Fejlődési folyamatok időzítésének vagy ütemének evolúciós változása.
+17|Heteroplazmia|Ugyanabban a sejtben vagy egyénben többféle mtDNS-változat van jelen.
+17|Heterotópia|Egy fejlődési folyamat térbeli helyének evolúciós megváltozása.
+18|Hibás párosodás javítása (MMR)|A replikáció során tévesen beépült nukleotidok kijavítása.
+18|Hidrofób hatás|Az apoláris részek vízben összetömörülnek; a fehérjék feltekeredésének fő hajtóereje.
+18|Hidrogénkötés|Gyenge, irányított kölcsönhatás egy elektronegatív atomhoz kötött hidrogén és egy másik elektronegatív atom között.
+18|Hidrolízis és kondenzáció|A hidrolízis víz felhasználásával bont kötést, a kondenzáció kötésképzés közben kis molekulát, gyakran vizet szabadít fel.
+18|Hidrotermális kürtő-hipotézis|Az élet eredetét a tengerfenék kémiai és energia-grádienseket biztosító hidrotermális rendszereihez köti.
+18|Hiperparazita|Olyan parazita, amely más parazitán élősködik.
+18|Homológ kromoszómák|Azonos génsorrendű, apai és anyai eredetű kromoszómapár.
+18|Homológ rekombinációs javítás|DNS-kettősszál-törés helyreállítása homológ DNS-szekvencia templátként használatával.
+18|Homoplazmia|Egy sejt vagy egyed mitokondriális DNS-populációjában azonos variáns dominál vagy kizárólagosan van jelen.
+18|Homozigóta, heterozigóta|Egy génre két azonos, illetve két különböző allélt hordozó egyed.
+18|Horizontális géntranszfer|Gének átadása nem szülő–utód irányban (transzformáció, konjugáció, transzdukció).
+18|Hox-gének|Egyedfejlődési szabályozó gének, amelyek a test elülső–hátulsó tengelye mentén határozzák meg a testtájakat; sorrendjük a klaszterben követi a kifejeződésük helyét (kolinearitás).
+18|Humán Genom Projekt (HGP)|Az emberi genom teljes szekvenciájának meghatározására indult nemzetközi program (1990–2003).
