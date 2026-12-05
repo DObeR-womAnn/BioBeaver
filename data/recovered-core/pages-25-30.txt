@@ -1,0 +1,88 @@
+25|Lappangási idő|A fertőződés és a tünetek megjelenése közti idő.
+25|Lasszó (lariát)|A splicing során az intronból képződő hurokszerű, 2’–5’ kötéssel elágazó RNS-közti termék.
+25|Laterális diffúzió|Molekulák oldalirányú mozgása a membrán síkjában.
+25|Látens fertőzés|A vírus a sejtben nyugvó állapotban marad, és később újraaktiválódhat.
+25|Leolvasási keret|A kodonok olvasási kerete, amelyet a startkodon jelöl ki.
+25|Ligand|Receptorhoz specifikusan kötődő molekula.
+25|LINE|Hosszú, önállóan mozogni képes nem-LTR retrotranszpozon (pl. LINE-1).
+25|Linker DNS|A nukleoszómák között elhelyezkedő DNS-szakasz.
+25|Lipid kettősréteg|Amfipatikus lipidek két egymás felé forduló hidrofób rétegből álló membránszerkezete.
+25|Lipid raft|Koleszterinben és szfingolipidekben gazdag, dinamikus membránmikrodomén.
+25|Lítikus és lizogén ciklus|A lítikus ciklus új fágok képződésével és lízissel jár; lizogéniában a temperált fág genomja tartósan fennmarad, és később aktiválódhat.
+25|Lizogén konverzió|A profág génjei új bakteriális tulajdonságot, például toxintermelést biztosítanak.
+25|Lizoszóma|Savas belsejű, hidrolitikus enzimeket tartalmazó lebontó sejtszervecske.
+25|Logisztikus növekedés (r és K)|A populáció növekedése a környezet eltartóképességéhez (K) közeledve lelassul; r a növekedési paraméter.
+25|Lókusz|Egy gén vagy DNS-szakasz meghatározott kromoszómabeli helye.
+26|Lókuszkontroll-régió (LCR)|Távoli szabályozó DNS-régió, amely több gén összehangolt és sejtspecifikus expresszióját segíti.
+26|LTR-retrotranszpozon és HERV|Hosszú terminális ismétlődésekkel határolt retroelemek; a HERV-ek ősi retrovírus-fertőzések maradványai.
+26|LUCA|A ma élő összes sejtes élőlény utolsó közös őse.
+26|Magpórus-komplex|A maghártyán át zajló szelektív makromolekula-szállítást szabályozó fehérjekomplex.
+26|Magpromóter (core promóter)|A transzkripcióindítás alapapparátusának kötődését és starthelyét meghatározó promóterrégió.
+26|MAP-kináz-kaszkád|Három kináz (MAPKKK → MAPKK → MAPK) egymást aktiváló sora, a Ras után.
+26|Másodlagos endoszimbiózis (nukleomorf, apikoplasztisz)|Eukarióta sejt bekebelez egy másik fotoszintetizáló eukariótát, amelynek plasztisza vagy egyéb maradványa fennmaradhat.
+26|Másodlagos hírvivő|A receptoraktiváció után a sejtben képződő kis jelmolekula (pl. cAMP, Ca²+, IP₃, DAG).
+26|Mediátor-komplex|Az enhanszerekhez kötött aktivátorokat az RNS-polimeráz II-vel összekapcsoló fehérjekomplex.
+26|Meiotikus drive|Önző genetikai elem, amely 50%-nál nagyobb arányban jut a gamétákba.
+26|Meiózis|Számfelező osztódás: egy diploid sejtből négy haploid sejt keletkezik (nőben egy petesejt).
+26|Membránpotenciál|A membrán két oldala közötti elektromos potenciálkülönbség.
+26|Membránváz (kortikális aktin)|A plazmamembrán alatti aktinháló, amely a sejt alakját és felszíni folyamatait szabályozza.
+26|Membrán-aszimmetria|A lipid kettősréteg két oldalának eltérő lipid- és fehérjeösszetétele.
+27|Memóriasejtek|Hosszú életű immunsejtek, amelyek ismételt találkozáskor gyors választ adnak.
+27|Meselson–Stahl-kísérlet (konzervatív, diszperzív modell)|Nitrogénizotópos jelöléssel igazolta a DNS szemikonzervatív replikációját az alternatív modellekkel szemben.
+27|Metafázis|A mitózis szakasza: a kétoldalról kapcsolódó kromoszómák az egyenlítői síkba rendeződnek.
+27|Metafázis ellenőrző pont (SAC)|Az anafázist addig gátolja, amíg minden kromoszóma két oldalról nem kapcsolódik az orsóhoz.
+27|Metagenom|Egy közösség (pl. bélflóra) összes mikrobájának együttes genetikai anyaga.
+27|Metagenomika, metatranszkriptomika és metabolomika|A közösség génkészletének, RNS-állományának, illetve a mintában jelen lévő metabolitoknak a vizsgálata.
+27|MIC (minimális gátló koncentráció)|A látható növekedést meghatározott körülmények között gátló legkisebb antibiotikum-koncentráció.
+27|Michaelis–Menten-modell, Km és Vmax|Az enzimsebesség szubsztrátfüggése; Vmax a maximális sebesség, Km az a szubsztrátkoncentráció, ahol a sebesség Vmax fele.
+27|Mikrobiom|Egy élőhely mikroorganizmusainak és azok genetikai állományának összessége.
+27|Mikrobiota|Egy élőhely élő mikroorganizmusainak közössége.
+27|Mikroprocesszor (Drosha–DGCR8)|A primer miRNS-ekből a sejtmagban pre-miRNS-t kivágó fehérjekomplex.
+27|MikroRNS (miRNS)|Kb. 22 nukleotidos RNS, amely részleges párosodással gátolja cél-mRNS-ek transzlációját és csökkenti stabilitásukat.
+27|Mikroszatellit (STR)|1–6 bázispáros egységek rövid tandemismétlődése.
+27|Mikrotubulus|Tubulinból épülő, polarizált csőszerű sejtvázelem, amely szállítást és kromoszómamozgást segít.
+27|Mikrotubulus-szervező központ (MTOC)|A mikrotubulusok kiindulási helye (centroszóma, alapi test).
+28|Miller–Urey-kísérlet|Egyszerű gázok és elektromos kisülés felhasználásával szerves molekulák abiotikus képződését mutatta be.
+28|Miniszatellit (VNTR)|Hosszabb egységek változó számú tandemismétlődése.
+28|Minőségkontroll az ER-ben|A hibásan feltekeredett fehérjék felismerése, újrahajtogatása vagy lebontásra irányítása.
+28|Missense mutáció|Pontmutáció, amely aminosavcserét okoz.
+28|Mitokondriális genom (mtDNS)|A mitokondrium saját, körkörös DNS-e; anyai ágon öröklődik.
+28|Mitokondriális öröklődés|A mitokondriális genom emberben általában anyai ágon öröklődik.
+28|Mitokondrium|Kettős membránú sejtszervecske, amely az aerob ATP-termelés fontos helye.
+28|Mitotikus (osztódási) orsó|Mikrotubulusokból és kapcsolt fehérjékből felépülő apparátus, amely szétválasztja a kromoszómákat.
+28|Mitózis|Számtartó magosztódás: két, genetikailag azonos utódsejtmag keletkezik.
+28|Modellorganizmus|Olyan élőlény, amelynek vizsgálata jól kezelhetően segít megérteni egy biológiai folyamatot.
+28|Modern szintézis|A darwini szelekció és a mendeli genetika eredményeit egyesítő evolúcióelméleti keret.
+28|Molekuláris kapcsoló|Két állapot között váltó fehérje (pl. GTP/GDP-kötés vagy foszforiláció révén).
+28|Molekuláris óra|Genetikai változások felhalmozódására épülő módszer evolúciós elválások idejének becslésére.
+28|Monomer (kis) G-fehérjék|Egy alegységből álló, GTP-kötéssel aktívvá váló molekuláris kapcsolók, például a Ras.
+28|Monoszómia, triszómia|Egy kromoszóma hiánya (2n–1), illetve többlete (2n+1).
+28|Morfogén|Koncentrációgradiensével a sejtek fejlődési sorsát meghatározó jelmolekula.
+29|Motorfehérjék és a filamentumok polaritása (+/– vég)|Az aktin- és mikrotubulusmotorok ATP-t használva gyakran meghatározott polaritású filamentumvég felé mozognak.
+29|Mozaikosság|Egy zigótából származó egyedben genetikailag eltérő sejtvonalak vannak.
+29|Módosított centrális dogma|A genetikai információ átadásában a DNS→RNS→fehérje út mellett RNS→RNS és RNS→DNS folyamatok is előfordulnak.
+29|Módosító gének|Más gének által meghatározott fenotípus erősségét vagy megjelenését befolyásoló gének.
+29|MPF (M-fázis promótáló faktor)|A cdk1 + ciklin B komplex, amely a mitózis kezdeti eseményeit váltja ki.
+29|mRNS-lokalizáció és lokális transzláció|Az mRNS sejten belüli célba juttatása, majd helyben történő fehérjeszintézise.
+29|mRNS-vakcina|A kórokozó fehérjéjét kódoló mRNS-t tartalmazó vakcina; a sejtek maguk állítják elő az antigént.
+29|Multifaktoriális (poligénes) öröklődés|A jelleg kialakításában sok gén és környezeti tényező együtt vesz részt.
+29|Mutáció|A DNS-szekvencia öröklődő megváltozása (szomatikus vagy csíravonalbeli).
+29|Mutációs hotspot és coldspot|A genom olyan régiói, ahol a mutációk előfordulása különösen gyakori, illetve ritka.
+29|Nagy és kis árok|A DNS kettős hélixének eltérő szélességű felszíni barázdái, ahol fehérjék bázisinformációt ismerhetnek fel.
+29|Negatív és pozitív szabályozás; indukálhatóság és represszibilitás|A génátírás gátlással vagy serkentéssel, illetve külső jelre történő bekapcsolással vagy elnyomással szabályozható.
+29|Negatív és pozitív visszacsatolás|A folyamat terméke gátolja, illetve erősíti saját képződését.
+30|Nemkompetitív gátlás|A tiszta nemkompetitív inhibitor csökkenti a Vmax-ot, miközben a Km változatlan marad.
+30|Nem homológ végösszekapcsolás (NHEJ)|DNS-kettősszál-törések végeinek közvetlen összekapcsolása, jelentős homológiaigény nélkül.
+30|Neofunkcionalizáció és szubfunkcionalizáció|Génkettőződés után az egyik kópia új funkciót kap, illetve a két kópia megosztja az eredeti funkciókat.
+30|Neoténia|Fiatalkori jellegek megmaradása kifejlett korban.
+30|Néma (szinonim) mutáció|A kodon megváltozik, de az általa kódolt aminosav azonos marad.
+30|NF-κB jelút|Jel hatására az IKK lebontásra jelöli az IκB-t, így az NF-κB a sejtmagba jutva génátírást indít.
+30|Nondiszjunkció|A kromoszómák vagy kromatidák szét nem válása sejtosztódáskor.
+30|Nonszensz mutáció|Pontmutáció, amely korai stopkodont hoz létre.
+30|Nonszensz-mediált lebontás (NMD)|Korai stopkodont tartalmazó mRNS-ek lebontása.
+30|Northern blot|Gélben elválasztott RNS membránra vitele és jelölt próbával történő kimutatása; egy adott RNS méretét és mennyiségét mutatja.
+30|Nukleáris lamina|Laminokból álló fehérjeháló a belső maghártya alatt.
+30|Nukleoid|A prokarióta sejt DNS-ét tartalmazó, membrán nélküli régió.
+30|Nukleoplazma|A sejtmag belső, kromatint és oldott molekulákat tartalmazó közege.
+30|Nukleoszkeleton|A sejtmag alakját és belső szerveződését támogató fehérjeszerkezeti rendszer.
+30|Nukleoszóma|A kromatin alapegysége: hisztonoktamer köré tekeredett DNS.
