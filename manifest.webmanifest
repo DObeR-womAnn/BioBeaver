@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "BioBenny",
+  "short_name": "BioBenny",
+  "description": "Az SZTE Orvosi Biológiai Intézet hallgatói asszisztense",
+  "lang": "hu",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#292929",
+  "theme_color": "#202020",
+  "icons": [
+    {
+      "src": "icons/biobenny-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/biobenny-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
