@@ -46,7 +46,7 @@ def model_card(model):
 def main():
     source = (ROOT / "index.html").read_text(encoding="utf-8")
     courses = json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>', source, re.S).group(1))
-    manifest = {"schema": 1, "voices": MODELS, "voice_names": VOICE_NAMES, "clips": {}}
+    manifest = {"schema": 1, "voices": MODELS, "voice_names": VOICE_NAMES, "audio_processing": {"target_lufs": -18, "true_peak_dbtp": -2, "compression_ratio": 2}, "clips": {}}
     with tempfile.TemporaryDirectory() as temp:
         tmp = Path(temp)
         bank = tmp / "audio"
@@ -67,7 +67,7 @@ def main():
                 mp3 = folder / (key + ".mp3")
                 with wave.open(str(wav), "wb") as file:
                     voice.synthesize_wav(spoken, file)
-                subprocess.run(["ffmpeg","-v","error","-y","-i",str(wav),"-codec:a","libmp3lame","-b:a","64k",str(mp3)],check=True)
+                subprocess.run(["ffmpeg","-v","error","-y","-i",str(wav),"-af", "acompressor=threshold=0.125:ratio=2:attack=20:release=250,loudnorm=I=-18:LRA=7:TP=-2","-ar","44100","-ac","1","-codec:a","libmp3lame","-b:a","64k",str(mp3)],check=True)
                 if mp3.stat().st_size < 1000:
                     raise RuntimeError("Empty clip")
                 manifest["clips"][lang][text] = f"audio/{lang}/{key}.mp3"
