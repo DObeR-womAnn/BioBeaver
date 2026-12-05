@@ -61,7 +61,7 @@
       out.append(btn('Haladás törlése',()=>{if(confirm('Biztosan törlöd a helyi tanulási haladásodat?')){progress={};try{localStorage.removeItem(KEY)}catch(_){}renderOutput(out);}}));
       return;
     }
-    if(!pool.length){out.append(el('p','Nincs találat. Módosítsd a keresést vagy a szűrőt.'));return;}
+    if(!pool.length&&!(mode==='quiz'&&question&&question.choice!==null)){out.append(el('p','Nincs találat. Módosítsd a keresést vagy a szűrőt.'));return;}
     if(mode==='dictionary'){
       const fragment=document.createDocumentFragment();
       let previous='';
