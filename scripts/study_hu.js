@@ -10,7 +10,7 @@
   const btn=(txt,fn,cls)=>{const b=el('button',txt,cls);b.type='button';b.onclick=fn;return b;};
   const labelFor=x=>x.group==='core'?'Törzsanyag':'Extraanyag';
   function load(){
-    if(!dataPromise)dataPromise=fetch('data/definitions-hu.json?v=2',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json();}).then(x=>{
+    if(!dataPromise)dataPromise=fetch('data/definitions-hu.json?v=3',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json();}).then(x=>{
       if(x.schema!==1||!Array.isArray(x.entries)||!x.entries.length||x.entries.some(e=>!e.id||!e.term||!e.definition||!['core','extra'].includes(e.group)||!Number.isInteger(e.page)))throw Error('Érvénytelen adatbázis');
       if(new Set(x.entries.map(e=>e.id)).size!==x.entries.length)throw Error('Ismételt azonosító');
       data=x;return x;
@@ -25,19 +25,20 @@
   function random(arr){return arr[Math.floor(Math.random()*arr.length)];}
   function shuffle(arr){const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
   function questionFor(pool,previous){if(pool.length<4)return null;const p=pool.filter(x=>x.id!==previous);const answer=random(p.length?p:pool);const options=shuffle([answer,...shuffle(pool.filter(x=>x.id!==answer.id&&x.term!==answer.term)).filter((x,i,a)=>a.findIndex(y=>y.term===x.term)===i).slice(0,3)]);return options.length===4?{answer,options,choice:null}:null;}
-  function source(e){return labelFor(e)+' · forrás: '+(e.group==='core'?'törzsanyag-definíciók.pdf':'extra-definíciók.pdf')+' · '+e.page+'. oldal';}
+  function source(e){return labelFor(e)+' · forrás: '+(e.group==='core'?'törzsanyag-definíciók(1).pdf':'extra-definíciók(1).pdf')+' · '+e.page+'. oldal';}
   function speak(e){if(typeof speakBeaver==='function'){speakBeaver(e.term+'. '+e.definition,null);}}
   function draw(root){
     root.replaceChildren();
     root.append(el('h2','BioBenny Dictionary – Fogalomtár'),el('p','Sejtbiológia és molekuláris genetika I. · Magyar képzés'));
-    const warning=el('div','A törzsanyag a rendelkezésre álló PDF első 36 oldalának minden visszanyert fogalmát tartalmazza (507 definíció); a sérült fájl 37–46. oldala hiányzik. Az extraanyag mind a 19 oldala (245 definíció) szerepel. Az átírt szövegek oktatói ellenőrzésre várnak; a teljes hivatalos lista a CooSpace-en található.','notice');root.append(warning);
+    if(data.coverage?.core?.partial||data.coverage?.extra?.partial)root.append(el('div','A fogalomtár részleges. A teljes hivatalos listát a CooSpace-en ellenőrizd.','notice'));
     const countCore=data.entries.filter(e=>e.group==='core').length, countExtra=data.entries.filter(e=>e.group==='extra').length;
+    root.append(el('small','Forrás: a 2026. december 6-i fogalomlisták. A PDF-ekből átírt szövegek szöveghűsége még oktatói ellenőrzést igényel.'));
     const nav=el('div',null,'study-nav');
     for(const [k,t] of [['dictionary','Fogalmak'],['cards','Tanulókártyák'],['quiz','Gyakorló teszt'],['progress','Haladás']])nav.append(btn(t,()=>{mode=k;revealed=false;question=null;draw(root);},mode===k?'active':''));
     root.append(nav);
     const filters=el('div',null,'study-filters');
     const scopeLabel=el('label','Tananyag'),scope=el('select');
-    for(const [v,t] of [['all','Összes fogalom'],['core','Törzsanyag ('+countCore+'; részleges)'],['extra','Extraanyag ('+countExtra+')']]){const o=el('option',t);o.value=v;scope.append(o);}
+    for(const [v,t] of [['all','Összes fogalom'],['core','Törzsanyag ('+countCore+(data.coverage?.core?.partial?'; részleges':'')+')'],['extra','Extraanyag ('+countExtra+')']]){const o=el('option',t);o.value=v;scope.append(o);}
     scope.value=group;scope.onchange=()=>{group=scope.value;cardId=null;revealed=false;question=null;draw(root);};scopeLabel.append(scope);filters.append(scopeLabel);
     const searchLabel=el('label','Keresés a fogalmakban és definíciókban'),search=el('input');search.type='search';search.placeholder='Pl. kromatin, DNS, apoptózis';search.value=query;searchLabel.append(search);filters.append(searchLabel);
     const review=el('label',null,'study-check'),check=el('input');check.type='checkbox';check.checked=reviewOnly;review.append(check,document.createTextNode(' Csak a még nem elsajátított fogalmak'));filters.append(review);
