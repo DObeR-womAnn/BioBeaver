@@ -1,0 +1,81 @@
+1|Abiogenezis|Az élet kialakulásának folyamata élettelen kémiai rendszerekből.
+1|Abortív fertőzés|Vírusfertőzés, amelyben a vírus bejut a sejtbe, de nem képződnek új fertőzőképes virionok.
+1|Acentrioláris női meiózis, huoMTOC|Az emberi petesejt meiózisos orsója centriolumok nélkül, sajátos mikrotubulus-szervező központok segítségével alakul ki.
+1|Ac/Ds rendszer|A kukorica Activator és Dissociation transzpozonrendszere, amelyet McClintock tanulmányozott.
+1|Adaptív terápia|A kezelés intenzitását a daganatválaszhoz igazító stratégia, amely a rezisztens klónok szelekcióját igyekszik korlátozni.
+1|Adherens kapcsolat|Sejt–sejt kapcsolat, amelyben kadherinek kötik össze a sejteket; belül az aktinvázhoz kapcsolódik.
+1|Adjuváns|A vakcinához adott anyag, amely erősíti az immunválaszt.
+1|ADP-riboziláció|ADP-ribóz kovalens kapcsolása egy fehérjéhez; egyes bakteriális toxinok működési alapja.
+1|Aerob és anaerob légzés|A végső elektronakceptor aerob légzésben oxigén, anaerob légzésben más anyag.
+1|Aeroszol|Levegőben hosszabb ideig lebegő apró folyadékcseppek, amelyek kórokozót is szállíthatnak.
+1|Agaróz-gélelektroforézis|Nagyobb DNS- és RNS-darabok elválasztása agarózgélben; a negatív töltésű nukleinsav az anód felé vándorol, a kisebb darab gyorsabban.
+2|Aggregáció|Molekulák, például fehérjék összetapadása nagyobb csoportokba vagy halmazokba.
+2|Akceleráció (szekuláris trend)|A fejlődési vagy növekedési mutatók nemzedékek közötti, környezeti hatásokkal is összefüggő változása.
+2|Aktinfilamentum (mikrofilamentum)|Aktinpolimerekből felépülő sejtvázelem, amely a sejt alakját és mozgását támogatja.
+2|Aktivációs energia|Az az energiagát, amelyet egy reakciónak le kell küzdenie; az enzimek ezt csökkentik.
+2|Aktiváló és gátló foszforiláció|A cdk-k szabályozása: a CAK aktiváló, a Wee1 gátló foszfátot tesz a cdk-ra; a gátló foszfátot a cdc25 távolítja el.
+2|Aktív és passzív demetiláció|A DNS-metiláció enzimatikus eltávolítása, illetve sejtosztódások során történő felhígulása.
+2|Aktív hely|Az enzim azon része, ahol a szubsztrát kötődik és a kémiai átalakítás történik.
+2|Aktív transzport|Anyagszállítás a koncentrációgradiens ellenében, energia (ATP vagy iongradiens) felhasználásával.
+2|Alapítóhatás|Kevés egyedből induló új populáció génkészlete véletlenszerűen eltér a kiindulási populációétól.
+2|Aldóz és ketóz|Aldehid-, illetve ketoncsoportot tartalmazó monoszacharidok.
+2|Allél|Egy gén egyik változata.
+2|Allélgyakoriság|Egy adott allél aránya az adott lókusz valamennyi allélmásolata között egy populációban.
+2|Allosztéria|Szabályozó molekula kötődése az aktív helytől eltérő helyen, ami megváltoztatja a fehérje alakját és aktivitását.
+2|Alternatív poliadeniláció|Különböző 3’ végképzési helyek használata ugyanazon gén RNS-eiben.
+2|Alternatív promóterhasználat|Egy gén átírása több különböző promóterről, eltérő 5’ végű transzkriptumokat eredményezve.
+3|Alternatív splicing|Ugyanabból a pre-mRNS-ből különböző exonkombinációk összeillesztésével több mRNS és fehérje készülhet.
+3|Alu-elem|Kb. 300 bázispáros, a genomban mintegy egymillió kópiában jelen lévő SINE retrotranszpozon.
+3|Amfipatikus|Olyan molekula, amelynek van vízkedvelő és víztaszító része is (pl. foszfolipidek); vízben kettősréteget vagy micellát képez.
+3|Amfoter jelleg|Egy molekula savként és bázisként is képes viselkedni.
+3|Aminoacilezés (a tRNS feltöltése)|Aminosav kapcsolása a megfelelő tRNS 3’ végéhez aminoacil-tRNS-szintetáz segítségével.
+3|Aminoacil-tRNS|Aminosavval „feltöltött” tRNS, amely a riboszómához szállítja az aminosavat.
+3|Aminoacil-tRNS-szintetáz|Enzim, amely minden aminosavat ATP felhasználásával a hozzá tartozó tRNS-hez kapcsol – ez a genetikai kód tényleges „fordítója”.
+3|Anafázis|A mitózis szakasza, amelyben a testvérkromatidák szétválnak (A), és az orsó megnyúlik (B).
+3|Anafázis-promótáló komplex (APC)|A metafázis–anafázis átmenetet indító komplex: lebontásra jelöli a szekurint és a ciklin B-t.
+3|Aneuploidia|Egy vagy néhány kromoszóma hiánya vagy többlete (pl. triszómia, monoszómia).
+3|Anterográd és retrográd transzport|Sejten belüli előre-, illetve visszairányú anyagszállítás kompartmentek között.
+3|Antibiotikum|Baktériumok szaporodását gátló vagy azokat elpusztító szer.
+3|Antibiotikum-rezisztencia mechanizmusai|Az antibiotikum inaktiválása, a célpont módosítása, a bejutás csökkentése és az aktív kiáramoltatás (efflux).
+3|Antibiotikum-rezisztencia, tolerancia és perzisztencia|Rezisztencia: növekedés magasabb antibiotikum-koncentrációnál; tolerancia: lassabb pusztulás; perzisztencia: egy szubpopuláció hosszabb túlélése. Utóbbi kettőnél a MIC nem emelkedik.
+4|Antigén|Olyan molekula, amelyet az immunrendszer felismer, és amely ellen immunválasz indul.
+4|Antigénprezentáció|Antigénből származó peptidek bemutatása MHC-molekulákon a T-sejtek számára.
+4|Antikodon|A tRNS három nukleotidja, amely bázispárosodással felismeri az mRNS kodonját.
+4|Antiparallel|A DNS két szála ellentétes irányban (5’→3’ és 3’→5’) fut.
+4|Antiretrovirális kezelés|Retrovírus (pl. HIV) szaporodását több ponton gátló gyógyszer-kombináció.
+4|Antiszenz oligonukleotid (ASO)|Rövid, mesterséges nukleinsavlánc, amely cél-RNS-hez kötődve gátolja annak működését vagy módosítja splicingját.
+4|Antiszenz RNS (cisz, transz)|Más RNS-sel komplementer RNS; cisz esetben ugyanarról a lókuszról, transz esetben máshonnan íródik át.
+4|Anyai életkor hatása (aneuploidia)|Az anyai életkor előrehaladtával nő a petesejtek kromoszómaszegregációs hibáinak gyakorisága.
+4|Anyai hatás|Az utód korai fenotípusát az anya által a petesejtbe juttatott termékek is meghatározzák.
+4|Apoptózis|Programozott, szabályozott sejthalál.
+4|Archaikus introgresszió|Kihalt emberfélékből (neandervölgyi, gyenyiszovai) kereszteződéssel a mai ember genomjába került DNS-szakaszok.
+4|ARG (antibiotikum-rezisztenciagén)|Antibiotikum-rezisztenciához hozzájáruló gén; kimutatása önmagában nem igazol fenotípusos rezisztenciát.
+4|Asztrális, kinetokor- és interpoláris mikrotubulusok|Az orsó különböző mikrotubulusai a kéreghez, kromoszómákhoz vagy az ellenoldali orsófélhez kapcsolódnak.
+4|Attenuáció|Prokarióta szabályozás, amelyben a transzkripció korai leállítása a transzláció sebességétől függ (pl. triptofánoperon).
+5|Autofágia|A sejt saját alkotórészeinek lebontása lizoszómában.
+5|Autoinduktor|A quorum sensing során termelt és érzékelt kémiai jel.
+5|Autokrin hatás|A jelmolekula arra a sejtre hat, amely kibocsátotta.
+5|Autonóm és nem autonóm mobilis elem|Az autonóm elem saját mobilizációs fehérjéit kódolja, a nem autonóm más elemek gépezetét használja.
+5|Autoszomális domináns és recesszív öröklésmenet|A domináns jelleg egy, a recesszív jellemzően két érintett autoszomális allél esetén nyilvánul meg.
+5|Autoszóma és nemi kromoszóma|Az autoszómák nem az ivari kromoszómák, míg az utóbbiak az ivarmeghatározáshoz kapcsolódhatnak.
+5|AU-gazdag elem (ARE)|Sok mRNS 3’ UTR-jében található, stabilitását és lebontását szabályozó AU-gazdag szekvencia.
+5|Autotróf és heterotróf|Szervetlen, illetve szerves szénforrást hasznosító élőlény.
+5|Avery–MacLeod–McCarty-kísérlet|Kimutatta, hogy a pneumococcusok transzformáló örökítőanyaga a DNS.
+5|A Golgi cisz és transz oldala|A cisz oldal fogadja az ER-ből érkező szállítmányt, a transz oldal válogatja és továbbítja a termékeket.
+5|A nukleinsavlánc polaritása (5’→3’)|A nukleinsavlánc két vége eltérő, és a polimerázok jellemzően 5’→3’ irányban hosszabbítanak.
+5|A vírusok eredetének hipotézisei (regresszív, progresszív/szökési, vírus-először, kevert)|A vírusok származását sejtes egyszerűsödéssel, genetikai elemek kiszabadulásával vagy ősi replikátorokkal magyarázó modellek.
+5|A, P és E hely|A riboszóma három tRNS-kötőhelye: az A-ba érkezik az aminoacil-tRNS, a P-ben ül a peptidil-tRNS, az E-n távozik az üres tRNS.
+5|Állványfehérje (scaffold)|Jelfehérjéket egy komplexbe gyűjtő fehérje, amely gyorsítja és pontosítja a jelátvitelt.
+6|Átmeneti állapot|A kémiai reakció nagyenergiájú, rövid életű konfigurációja, amelyet az enzim stabilizálhat.
+6|Bakteriális genom|Jellemzően kompakt, nagy génsűrűségű, többnyire körkörös kromoszómából és esetenként plazmidokból álló genetikai állomány.
+6|Bakteriális növekedési görbe|Zárt tenyészet négy növekedési szakasza: lag (alkalmazkodás), exponenciális növekedés, stacioner és pusztulási fázis.
+6|Bakteriális ostor (flagellum)|Ionhajtású forgómotorral működő, mozgást biztosító fehérjestruktúra.
+6|Baktericid és bakteriosztatikus hatás|A baktériumok elpusztítása, illetve szaporodásuk gátlása.
+6|Bakteriofág|Baktériumot fertőző vírus.
+6|Baltimore-rendszer|A vírusok csoportosítása aszerint, hogy genomjukról milyen úton készül mRNS (I–VII. csoport).
+6|Bazolaterális membrán|A hámsejt alapi és oldalsó felszíne, amely összetételében eltér az apikálistól.
+6|Báziskivágó javítás (BER)|Egyetlen sérült bázis eltávolítása és pótlása (DNS-glikoziláz, AP-endonukleáz).
+6|Bázisszubsztitúció (pontmutáció)|Egy nukleotidpár kicserélődése egy másikra a DNS-ben.
+6|Beltenyésztés|Rokon egyedek közötti szaporodás, amely növeli a homozigozitás valószínűségét.
+6|Bél–agy tengely|A bél és az idegrendszer kétirányú kommunikációja idegi, hormonális és immunológiai utakon.
+6|Bimbózás|Burkos vírusok kijutása a sejtből: a virion a sejtmembránba csomagolódva lefűződik.
