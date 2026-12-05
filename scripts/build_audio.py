@@ -16,11 +16,11 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "audio"
 MODELS = {"HU": "hu_HU-imre-medium", "EN": "en_US-joe-medium", "DE": "de_DE-thorsten-medium"}
 # Public-facing character name, independent of the underlying speech model.
-VOICE_NAMES = {"HU": "Dominik", "EN": "Dominic", "DE": "Dominik"}
+VOICE_NAMES = {"HU": "BioBenny", "EN": "BioBenny", "DE": "BioBenny"}
 GREET = {
-    "HU": "Szia! Bájobíver vagyok! Hallasz engem? Miben segíthetek?",
-    "EN": "Hello! I am BioBeaver. Can you hear me? How can I help you?",
-    "DE": "Hallo! Ich bin BioBeaver. Kannst du mich hören? Wie kann ich dir helfen?",
+    "HU": "Szia! Benny vagyok, az Orvosi Biológiai Intézet biológus hódja! Miben segíthetek?",
+    "EN": "Hi! I'm Benny, your friendly biology beaver! How can I help you?",
+    "DE": "Hallo! Ich bin Benny, dein freundlicher Biologie-Biber! Wie kann ich dir helfen?",
 }
 EXTRA = {
     "HU": ["Miben segíthetek a tantárggyal kapcsolatban?", "Nincs ellenőrzött válasz ehhez a kérdéshez. Kérjük, nézd meg a CooSpace-t, vagy keresd az intézetet."],
