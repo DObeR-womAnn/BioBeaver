@@ -1,0 +1,85 @@
+7|Biofilm és EPS|A sejtek által termelt extracelluláris polimer mátrixba (EPS: poliszacharidok, fehérjék, DNS) ágyazott mikrobiális közösség.
+7|Biomarker|Mérhető biológiai jelző, amely állapotra, folyamatra vagy kezelésre adott válaszra utal.
+7|Bivalens (tetrád)|Meiózis I profázisában párosodott homológ kromoszómapár, négy kromatidával.
+7|Burkos és csupasz vírus|A burkos vírus lipidmembránt is hordoz a kapszidon kívül, a csupasz vírus nem.
+7|Cajal-test|Sejtmagbeli, membrán nélküli struktúra, amely több RNP-komplex érésében vesz részt.
+7|Cargo és cargo receptor|A cargo a szállított molekula, a cargo receptor pedig annak felismerését és csomagolását segíti.
+7|Cdk-inhibitorok (CDKI)|A cdk–ciklin komplexeket gátló fehérjék (pl. p21, p16, p27), amelyek megállítják a sejtciklust.
+7|Celluláris szeneszcencia|A sejt végleg kilép a sejtciklusból, él, de többé nem osztódik.
+7|Centimorgan (cM)|A genetikai távolság egysége: 1 cM = a gaméták 1%-a rekombináns.
+7|Centromer|A kromoszóma befűződése, amelyen a kinetokor kialakul; itt tapadnak össze legtovább a testvérkromatidák.
+7|Centroszóma|Centriólumpárból és pericentrioláris anyagból álló mikrotubulus-szervező központ; az S fázisban megkettőződik.
+7|Célhely-primált reverz transzkripció (TPRT)|A LINE-elemek beépülésekor a cél-DNS hasított vége indítja a reverz transzkripciót.
+7|Chaperon|Fehérje, amely segíti más fehérjék helyes feltekeredését, és megakadályozza aggregációjukat.
+7|Chargaff-szabály|Kettős szálú DNS-ben az adenin és timin, illetve a guanin és citozin mennyisége megegyezik.
+8|Ciklinek|Szakaszosan képződő és lebomló fehérjék, amelyek kötődve aktiválják a cdk-kat.
+8|Ciklin-dependens kinázok (cdk)|Csak ciklinnel aktív szerin/treonin-kinázok, a sejtciklus motorjai.
+8|Cilium és flagellum|Mikrotubulusokból álló, 9+2 szerkezetű mozgó sejtnyúlványok; a csilló sok és rövid, az ostor egy és hosszú.
+8|Cisz-elem|Szabályozó DNS-szakasz, amely ugyanazon a DNS-molekulán lévő gént szabályozza (pl. promóter, enhanszer).
+8|Citokinézis|A citoplazma kettéválása a mitózis végén a kontraktilis gyűrű összehúzódásával.
+8|Citoplazma|A sejtmagon kívüli sejttartalom: citoszól, sejtszervecskék és sejtváz.
+8|Citoszkeleton|A sejt dinamikus fehérjeváza: aktinfilamentumok, intermedier filamentumok, mikrotubulusok.
+8|Citoszól|A citoplazma folyadékfázisa, a sejtszervecskék nélkül.
+8|Coccus, bacillus, vibrio és spirális forma|Gömb, pálca, hajlott pálca és csavarodott baktériumforma.
+8|CpG-sziget|CpG-dinukleotidokban gazdag DNS-régió, gyakran gének promóterei közelében.
+8|CRISPR-spacer|Idegen genetikai elemből származó DNS-szakasz, amely a CRISPR-lókusz ismétlődései közé épül be.
+8|CRISPR–Cas rendszer|Adaptív védekezés idegen nukleinsavak ellen: spacer-felvétel, crRNS-képzés és célzott interferencia.
+8|Crossing over és kiazma|A homológ kromoszómák nem testvér kromatidái közti szakaszcsere meiózis I-ben; a kiazma a csere látható helye.
+8|CTD-foszforiláció (Ser2/Ser5)|Az RNS-polimeráz II C-terminális doménjének foszforilációja összehangolja a transzkripciót és az RNS-feldolgozást.
+8|C-érték paradoxon|A genom mérete nem arányos az élőlény bonyolultságával.
+9|Cseppfertőzés|Légúti váladékcseppekkel történő kórokozó-átadás, jellemzően belégzés vagy nyálkahártyára jutás révén.
+9|Csíraelmélet|Weismann elmélete szerint az öröklődő információ a csíravonalban adódik tovább, elkülönülve a testi sejtektől.
+9|Csíravonal-mozaikosság|A csírasejtek egy részében jelen lévő genetikai változat, amely a testi sejtekből akár hiányozhat.
+9|Csomagolási (pakolási) szignál|Vírusgenombeli jel, amely elősegíti a nukleinsav beépítését az új vírusrészecskébe.
+9|Darwini evolúció|Evolúció öröklődő változatosság, túltermelés és természetes szelekció révén.
+9|Deadeniláció és decapping|Az mRNS poli(A)-farkának rövidülése és 5’ sapkájának eltávolítása, gyakori lebontási lépések.
+9|Degenerált (redundáns) genetikai kód|Egy aminosavat több kodon is kódolhat.
+9|Degron|A fehérje lebontását jelző szekvencia vagy szerkezeti elem.
+9|Dekódolóközpont|A riboszóma kis alegységének régiója, amely ellenőrzi a kodon–antikodon párosodást.
+9|Deléció, duplikáció, inverzió, transzlokáció|Kromoszóma-szerkezeti eltérések: szakasz kiesése, megkettőződése, megfordulása, illetve áthelyeződése másik kromoszómára.
+9|Denaturáció|A fehérje térszerkezetének felbomlása (hő, pH, vegyszerek), amely működésvesztéssel jár.
+9|Depurináció és dezamináció|A depurináció purinbázis elvesztése, a dezamináció pedig aminocsoport kémiai eltávolítása egy bázisról.
+9|Deszenzitizáció|Tartós jel hatására a sejt csökkenti érzékenységét (pl. receptor-foszforiláció, arresztin).
+9|Dezmoszóma|Pontszerű sejt–sejt kapcsolat (kadherinek + intermedier filamentumok), amely mechanikai teherbírást ad.
+10|De novo és fenntartó metiláció (hemimetilált hely)|A de novo metiláció új mintát hoz létre, a fenntartó metiláció a DNS-replikáció után helyreállítja azt.
+10|De novo mutáció|Újonnan keletkező mutáció, amely a szülők vizsgált testi genomjában nem volt jelen.
+10|Dinamikus instabilitás|A mikrotubulusok gyors növekedési és zsugorodási szakaszainak váltakozása.
+10|Diploid, haploid|Két (2n), illetve egy (n) kromoszómakészlettel rendelkező sejt.
+10|Diszbiózis|A mikrobiális közösség összetételének vagy működésének referenciaállapothoz viszonyított zavara; nem bizonyít önmagában betegségi okságot.
+10|Diszulfidhíd|Két cisztein közti kovalens S–S kötés, amely stabilizálja a fehérje szerkezetét.
+10|DNS-chip (microarray)|Hordozón rögzített sok ezer ismert próba, amelyekhez a jelölt minta nukleinsavai hibridizálnak; génexpresszió vagy SNP-k párhuzamos vizsgálatára.
+10|DNS-károsodási válasz (DDR)|A DNS-sérülésre adott sejtválasz: ciklusleállítás, javítás, szükség esetén szeneszcencia vagy apoptózis.
+10|DNS-kötő domének (HTH, cinkujj, leucin-cipzár, bHLH)|Transzkripciós faktorok jellegzetes szerkezeti motívumai, amelyek a DNS-felismerést támogatják.
+10|DNS-ligáz|Enzim, amely foszfodiészter-kötéssel összekapcsolja a szomszédos 3’-OH és 5’-foszfát DNS-végeket (pl. Okazaki-fragmentumok, klónozás).
+10|DNS-metiláció|Metilcsoport kapcsolása a citozinra (főként CpG-ben), ami jellemzően a gén elnémításával jár.
+10|DNS-szekvenálás|A DNS nukleotidsorrendjének meghatározása (pl. Sanger-féle láncterminációs módszer, újgenerációs szekvenálás).
+10|DNS-transzpozon|„Kivágás–beillesztés” módon, transzpozáz segítségével mozgó genetikai elem.
+10|Domesztikáció (transzpozonoké)|Transzpozoneredetű szekvencia vagy fehérje gazdaszervezeti funkcióra történő evolúciós hasznosítása.
+11|Domén|A fehérje önállóan feltekeredő, saját funkciójú része.
+11|Domináns, recesszív|A domináns allél heterozigóta állapotban is megnyilvánul, a recesszív csak homozigótában (vagy hemizigótában).
+11|Effektor (primer, szekunder)|A jelátvitelben a receptor után aktiválódó enzim (primer), illetve a másodlagos hírvivő által aktivált fehérje (szekunder).
+11|Efflux|Anyagok, például antibiotikumok aktív eltávolítása a sejtből.
+11|Egyszerű diffúzió|Kis, apoláris molekulák spontán átjutása a membránon, a koncentrációgradiens mentén.
+11|Elektrokémiai gradiens|Egy ion koncentrációkülönbségéből és membránpotenciálból származó összesített hajtóerő.
+11|Elektronegativitás|Az atom elektronvonzó képessége egy kémiai kötésben; különbsége a kötés polaritását befolyásolja.
+11|Elsődleges és másodlagos aktív transzport|Az elsődleges közvetlen energiaforrást, a másodlagos egy másik ion elektrokémiai gradiensét használja.
+11|Elsődleges és másodlagos válaszgének|Az elsődlegeseket a jel közvetlenül kapcsolja be, a másodlagosokat az elsődleges gének termékei.
+11|Endémia|Egy betegség egy területen folyamatosan, viszonylag állandó gyakorisággal van jelen.
+11|Endocitózis|Anyagfelvétel a sejtmembrán betűrődésével és lefűződő vezikulummal (pinocitózis, fagocitózis, receptor-mediált endocitózis).
+11|Endogén virális elem (EVE)|Ősi vírusfertőzésből a gazda örökítőanyagába beépült, öröklődő víruseredetű szekvencia.
+11|Endokrin kommunikáció|A hormon a vérárammal jut el távoli célsejtekhez.
+12|Endomembránrendszer|Az ER, a Golgi, a transzportvezikulumok és a lizoszómák összefüggő rendszere.
+12|Endoplazmatikus retikulum (ER)|Membránhálózat: a durva ER fehérjéket szintetizál és érlel, a sima ER lipideket, méregtelenít és Ca²+-ot raktároz.
+12|Endospóra|Egyes baktériumok rendkívül ellenálló, nyugalmi túlélő formája; nem szaporodási forma.
+12|Endoszimbiózis|Egy sejt egy másikat bekebelezve tartósan együtt él vele; így keletkezett a mitokondrium és a kloroplasztisz.
+12|Endoszóma|Endocitózisból származó membránkompartment, amely felvett anyagokat válogat és továbbít.
+12|Endotoxin|A Gram-negatív baktériumok LPS-e, amelynek toxikus része a lipid A.
+12|Enhanszer|Szabályozó DNS-szakasz, amely akár távolról is fokozza egy gén átírását.
+12|Enzim|Biológiai katalizátor, amely csökkenti az aktivációs energiát, és maga változatlan marad.
+12|Enzim–szubsztrát komplex|Az enzimhez átmenetileg kapcsolódott szubsztrát állapota a katalízis során.
+12|Epidemiológiai háromszög|A fertőző betegség kialakulásának három tényezője: kórokozó, gazdaszervezet, környezet.
+12|Epidémia|Járvány: egy betegség a vártnál lényegesen gyakrabban fordul elő egy területen.
+12|Epigenetikai sejtemlékezet|Sejtosztódáson át fennmaradó génexpressziós állapot epigenetikai mechanizmusok révén.
+12|Epigenomszerkesztés (dCas9)|Katalitikusan inaktív Cas9-hez kapcsolt szabályozó enzimekkel célzott epigenetikai módosítás hozható létre.
+12|Episzóma|A kromoszómától elkülönülten fennmaradó, gyakran körkörös DNS-molekula a sejtben.
+12|Epitranszkriptom / epitranszkriptomika|Az RNS-ek kémiai módosításainak összessége, illetve ezek vizsgálata.
