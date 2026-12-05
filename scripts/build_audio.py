@@ -9,7 +9,7 @@ import sys
 import tempfile
 import wave
 from pathlib import Path
-from urllib.request import urlopen
+from urllib.request import urlopen, urlretrieve
 from piper import PiperVoice
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,9 +33,9 @@ def speech_text(text, lang):
         text = re.sub("CooSpace", "kúszpész", text, flags=re.I)
     return text
 
-def model_card(model):
+def model_card(model, revision):
     locale, name, quality = model.split("-")
-    url = f"https://huggingface.co/rhasspy/piper-voices/raw/main/{locale[:2]}/{locale}/{name}/{quality}/MODEL_CARD"
+    url = f"https://huggingface.co/rhasspy/piper-voices/raw/{revision}/{locale[:2]}/{locale}/{name}/{quality}/MODEL_CARD"
     with urlopen(url, timeout=60) as response:
         card = response.read().decode("utf-8")
     # Do not silently use older lessac-derived models.
@@ -43,26 +43,40 @@ def model_card(model):
         raise RuntimeError(f"Unverified model provenance for {model}; inspect {url}")
     return card
 
+def download_model(model, revision, folder):
+    locale, name, quality = model.split("-")
+    base = f"https://huggingface.co/rhasspy/piper-voices/resolve/{revision}/{locale[:2]}/{locale}/{name}/{quality}/"
+    for suffix in (".onnx", ".onnx.json"):
+        urlretrieve(base + model + suffix, folder / (model + suffix))
+    return folder / (model + ".onnx")
+
+def schedule_text(course, lang):
+    note = course.get("notes3", {}).get(lang, "")
+    return ((note + "\n") if note else "") + "\n".join(" – ".join(row.split("|")) for row in course.get("schedule", "").split(";"))
+
 def main():
     source = (ROOT / "index.html").read_text(encoding="utf-8")
     courses = json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>', source, re.S).group(1))
-    manifest = {"schema": 1, "voices": MODELS, "voice_names": VOICE_NAMES, "audio_processing": {"target_lufs": -18, "true_peak_dbtp": -2, "compression_ratio": 2}, "clips": {}}
+    with urlopen("https://huggingface.co/api/models/rhasspy/piper-voices", timeout=60) as response:
+        revision = json.load(response)["sha"]
+    if not re.fullmatch(r"[a-f0-9]{40}", revision):
+        raise RuntimeError("Cannot pin the model repository revision")
+    manifest = {"schema": 1, "model_revision": revision, "voices": MODELS, "voice_names": VOICE_NAMES, "audio_processing": {"target_lufs": -18, "true_peak_dbtp": -2, "compression_ratio": 2}, "clips": {}}
     with tempfile.TemporaryDirectory() as temp:
         tmp = Path(temp)
         bank = tmp / "audio"
         bank.mkdir()
         for lang, model in MODELS.items():
-            card = model_card(model)
+            card = model_card(model, revision)
             (bank / f"{model}-MODEL_CARD.txt").write_text(card, encoding="utf-8")
-            subprocess.run([sys.executable, "-m", "piper.download_voices", "--data-dir", str(tmp), model], check=True)
-            voice = PiperVoice.load(str(tmp / (model + ".onnx")))
-            texts = dict.fromkeys([GREET[lang], *EXTRA[lang], *(r["a"] for c in courses if c["lang"] == lang for r in c["translations"][lang])])
+            voice = PiperVoice.load(str(download_model(model, revision, tmp)))
+            texts = dict.fromkeys([GREET[lang], *EXTRA[lang], *(r["a"] for c in courses if c["lang"] == lang for r in c["translations"][lang]), *(schedule_text(c, lang) for c in courses if c["lang"] == lang and c.get("schedule"))])
             folder = bank / lang
             folder.mkdir()
             manifest["clips"][lang] = {}
             for text in texts:
                 spoken = speech_text(text, lang)
-                key = hashlib.sha256((model + "\n" + spoken).encode()).hexdigest()[:24]
+                key = hashlib.sha256((revision + "\n" + model + "\nnormalization-v1\n" + spoken).encode()).hexdigest()[:24]
                 wav = tmp / "clip.wav"
                 mp3 = folder / (key + ".mp3")
                 with wave.open(str(wav), "wb") as file:
@@ -70,10 +84,16 @@ def main():
                 subprocess.run(["ffmpeg","-v","error","-y","-i",str(wav),"-af", "acompressor=threshold=0.125:ratio=2:attack=20:release=250,loudnorm=I=-18:LRA=7:TP=-2","-ar","44100","-ac","1","-codec:a","libmp3lame","-b:a","64k",str(mp3)],check=True)
                 if mp3.stat().st_size < 1000:
                     raise RuntimeError("Empty clip")
+                duration = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=noprint_wrappers=1:nokey=1", str(mp3)], text=True).strip())
+                if duration <= 0:
+                    raise RuntimeError("Invalid audio duration")
                 manifest["clips"][lang][text] = f"audio/{lang}/{key}.mp3"
             print(f"{lang}: {len(texts)} clips")
         (bank / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
         (bank / "manifest.js").write_text("window.BIOBEAVER_AUDIO="+json.dumps(manifest,ensure_ascii=False)+";\n", encoding="utf-8")
+        for lang, clips in manifest["clips"].items():
+            if GREET[lang] not in clips or not all((bank / Path(p).relative_to("audio")).is_file() for p in clips.values()):
+                raise RuntimeError(f"Incomplete audio bank for {lang}")
         if OUT.exists():
             shutil.rmtree(OUT)
         shutil.copytree(bank, OUT)
