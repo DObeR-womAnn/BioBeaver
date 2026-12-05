@@ -15,6 +15,8 @@ from piper import PiperVoice
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "audio"
 MODELS = {"HU": "hu_HU-imre-medium", "EN": "en_US-joe-medium", "DE": "de_DE-thorsten-medium"}
+# Public-facing character name, independent of the underlying speech model.
+VOICE_NAMES = {"HU": "Dominik", "EN": "Dominic", "DE": "Dominik"}
 GREET = {
     "HU": "Szia! Bájobíver vagyok! Hallasz engem? Miben segíthetek?",
     "EN": "Hello! I am BioBeaver. Can you hear me? How can I help you?",
@@ -44,7 +46,7 @@ def model_card(model):
 def main():
     source = (ROOT / "index.html").read_text(encoding="utf-8")
     courses = json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>', source, re.S).group(1))
-    manifest = {"schema": 1, "voices": MODELS, "clips": {}}
+    manifest = {"schema": 1, "voices": MODELS, "voice_names": VOICE_NAMES, "clips": {}}
     with tempfile.TemporaryDirectory() as temp:
         tmp = Path(temp)
         bank = tmp / "audio"
