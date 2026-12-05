@@ -1,0 +1,87 @@
+19|Igen/nem és fokozatos válasz|A jelátvitel küszöb felett kapcsolószerű vagy a jel erősségével arányos sejtválaszt válthat ki.
+19|Ikerion|Olyan molekula, amelyen egyszerre van pozitív és negatív töltés (pl. aminosav semleges pH-n).
+19|Ikozaéderes és helikális szimmetria|Két gyakori kapszidszerveződési elv: húsz háromszöglapú poliéder, illetve spirális elrendeződés.
+19|Immunhisztokémia|Fehérjék (antigének) kimutatása szövetmetszetekben jelölt antitestekkel, jellemzően enzimes színreakcióval, a szöveti elhelyezkedés megőrzésével.
+19|Imprintingkontroll-régió (ICR)|Szülői eredettől függően metilált szabályozó DNS-régió, amely imprintált gének expresszióját irányítja.
+19|INDEL és kereteltolódás (frameshift)|Nukleotidok beillesztése vagy kiesése, amely nem hárommal osztható változás esetén eltolja a leolvasási keretet.
+19|Indukált illeszkedés|A szubsztrát kötődése során az enzim aktív helye alakot vált és ráilleszkedik.
+19|Induktor|Kismolekula, amely a represszort inaktiválva bekapcsolja a gént (pl. allolaktóz a lac operonnál).
+19|Induktorkizárás|Baktériumokban a kedvező szénforrás jelenléte gátolhatja más cukrok felvételét és hasznosítását.
+19|Iniciáció, elongáció, termináció (transzláció)|A fehérjeszintézis kezdete, a polipeptidlánc hosszabbítása és a stopkodonhoz kötött befejezése.
+19|Inszulátor|Szabályozó DNS-elem, amely például elkülönítheti az enhanszer és promóter kölcsönhatását.
+19|Integráns és perifériás membránfehérje|Az integráns fehérje a lipidrétegbe ágyazódik, a perifériás lazábban kapcsolódik a membránfelszínhez.
+19|Interfázis|A sejtciklus G1-, S- és G2-fázisát magában foglaló, két mitózis közötti szakasz.
+19|Interferonrendszer|Vírusfertőzésre adott citokinjelzés, amely antivirális gének expresszióját serkenti.
+19|Intermedier filamentum|Mechanikai stabilitást adó, kötélszerű sejtvázfilamentumok családja.
+20|Intermedier öröklődés (hiányos dominancia)|A heterozigóta fenotípusa a két homozigóta fenotípusa között helyezkedik el.
+20|Inter- és transzgenerációs hatás|Az intergenerációs hatás közvetlenül érintett nemzedékekben jelentkezik, a transzgenerációs ezeken túl is fennmarad.
+20|Intragénikus rekombináció|Ugyanazon gén különböző helyei között bekövetkező genetikai szakaszcsere.
+20|Intronretenció|Alternatív RNS-feldolgozás, amelyben egy intron megmarad az érett RNS-ben.
+20|Ioncsatorna|Ionok gyors, passzív átjutását biztosító membránfehérje (feszültség-, ligand- vagy stresszvezérelt).
+20|Ionotróp és metabotróp receptor|Az ionotróp maga ioncsatorna, a metabotróp jelátviteli kaszkádon (pl. G-fehérjén) keresztül hat.
+20|IRES|Belső riboszóma-belépési hely, amely sapkától független transzlációindítást tesz lehetővé.
+20|Ismétlődés-expanzió és anticipáció|Ismétlődő DNS-szakasz megnyúlása, amely egyes betegségekben korábbi vagy súlyosabb generációs megjelenéssel járhat.
+20|Ivari szelekció|Szelekció a párzási és megtermékenyítési sikerre (párválasztás, versengés).
+20|Író–olvasó–törlő elv|Az epigenetikai jelöléseket létrehozó, felismerő és eltávolító fehérjék funkcionális rendszere.
+20|JAK–STAT jelút|Citokinreceptorhoz kötött JAK-kináz foszforilálja a STAT-ot, amely a sejtmagban génátírást indít.
+20|Járványgörbe|Az új esetek időbeli eloszlását ábrázoló grafikon.
+20|Jeldivergencia és jelkonvergencia|Egy jel több útvonalra ágazhat, illetve több különböző jel közös célpontra futhat össze.
+21|Jelerősítés (amplifikáció)|Egyetlen receptoraktiváció sok downstream molekulát aktiválhat, felerősítve a sejtválaszt.
+21|Jelmoduláció|Jelátviteli válasz erősségének, időtartamának vagy jellegének szabályozása.
+21|Juxtakrin hatás|Jelátvitel közvetlen sejt–sejt érintkezéssel, membránhoz kötött ligandon keresztül.
+21|Kapcsolt transzkripció és transzláció|A transzláció már a bakteriális mRNS átírásának befejezése előtt megkezdődhet.
+21|Kapcsoltság|Ugyanazon kromoszómán közel lévő gének együtt öröklődése.
+21|Kapszid|A vírus genomját védő fehérjeburok, kapszomerekből épül fel.
+21|Kapszomer|A vírus kapszidjának ismétlődő, fehérjékből álló szerkezeti egysége.
+21|Kaszpázkaszkád (indító és végrehajtó kaszpázok)|Az iniciátor kaszpázok aktiválják az effektor kaszpázokat, amelyek lebontják a sejt kulcsfehérjéit.
+21|Katabolitrepresszió|Egy előnyben részesített tápanyag jelenléte visszaszorítja más tápanyagok hasznosításához szükséges gének expresszióját.
+21|Kemotaxis (RUN és TUMBLE)|Kémiai gradiensre adott mozgásválasz; az E. coli az egyenes úszás és a véletlen irányváltás arányát módosítja.
+21|Keresztfoszforiláció|Dimerizált receptorok vagy kinázok egymás aminosavmaradékait foszforilálják.
+21|Kereszthatás (cross-talk)|Különböző jelutak kölcsönösen befolyásolják egymást.
+21|Kétkomponensű jelátviteli rendszer|Szenzor hisztidin-kináz és válaszregulátor rendszere; a foszfát hisztidinről aszpartátra kerül.
+21|Kettéosztódás (bináris hasadás)|DNS-replikációt és kromoszóma-elkülönülést követő sejtosztódás, két utódsejt képződésével.
+22|Kettős hélix|A DNS szerkezete: két antiparallel, egymás köré csavarodó szál, belül párosodó bázisokkal.
+22|Keveredő öröklődés|Történeti, téves modell, amely szerint a szülői örökítőanyag az utódban tartósan összeolvad.
+22|Kémiai mutagének (alkilező, interkaláló, bázisanalóg)|DNS-károsító anyagok, amelyek bázismódosítással, beékelődéssel vagy hibás bázisbeépüléssel okozhatnak mutációt.
+22|Kiegyensúlyozott kromoszóma-átrendeződés|A kromoszómák szerkezeti átalakulása lényeges genetikai anyagnyereség vagy -vesztés nélkül.
+22|Kimérizmus|Egy egyedben két különböző zigótából származó sejtvonalak vannak.
+22|Kinázok és foszfatázok|A kinázok foszfátot kapcsolnak a fehérjékre, a foszfatázok eltávolítják azt.
+22|Kinetokor|A centromeren kialakuló fehérjekomplex, amelyhez az orsó mikrotubulusai kapcsolódnak.
+22|Kiralitás (L- és D-aminosavak)|Az aminosavak tükörképi térizomériája; a riboszomális fehérjék többnyire L-aminosavakból állnak.
+22|Klonális (daganat)evolúció|Sejtvonalak öröklődő eltérések és szelekció révén történő változása egy daganatban.
+22|Klónozóplazmid (klónozóvektor)|Mesterségesen kialakított plazmid replikációs origóval, szelekciós markerrel és klónozóhellyel, idegen DNS bevitelére és sokszorosítására.
+22|Kloroplasztisz és fotoszintézis|A kloroplasztisz a növényi és algasejtek fotoszintézist végző plasztisza, amely fényenergiával szerves anyagot állít elő.
+22|Koaktivátor és korepresszor|DNS-hez kötött faktorokkal együttműködő fehérjék, amelyek fokozzák vagy csökkentik a transzkripciót.
+22|Kodominancia|Heterozigótában mindkét allél teljes mértékben megnyilvánul (pl. AB vércsoport).
+22|Kodon|Az mRNS három nukleotidja, amely egy aminosavat vagy stopjelet kódol.
+22|Koevolúció|Egymással kölcsönhatásban álló fajok kölcsönös evolúciós változása.
+23|Kofaktor és koenzim|Az enzim működéséhez szükséges nem fehérjetermészetű segédkomponens; a koenzim szerves kofaktor.
+23|Kohezin|A testvérkromatidákat az anafázisig összetartó fehérjekomplex.
+23|Koincidenciadetektor|Olyan molekuláris rendszer, amely több jel egyidejű jelenlétére válaszol.
+23|Kolonizációs rezisztencia|A mikrobiota korlátozza a kórokozók megtelepedését és elszaporodását.
+23|Kompartmentalizáció|A sejt membránnal határolt terekre tagolódása, amely elkülöníti a folyamatokat.
+23|Kompetitív gátlás|Az inhibitor az aktív helyért versenyez a szubsztráttal (Km nő, Vmax változatlan).
+23|Komplementer bázispárosodás|Specifikus hidrogénkötéseken alapuló bázispárosodás: DNS-ben A–T és G–C, RNS-ben gyakran A–U és G–C.
+23|Konjugáció és transzdukció|Közvetlen sejtkapcsolattal, illetve bakteriofág közvetítésével történő genetikai anyagátadás.
+23|Konkatamer|Egymáshoz kapcsolódó, ismétlődő genom- vagy DNS-egységekből álló hosszú molekula.
+23|Konstitutív és fakultatív heterokromatin|A konstitutív heterokromatin tartósan tömör, a fakultatív sejttípustól és állapottól függően változhat.
+23|Kontraktilis gyűrű|Aktin–miozin gyűrű, amely a citokinézis során kettéfűzi a sejtet.
+23|Konvergens evolúció|Független leszármazási vonalakban hasonló tulajdonságok alakulnak ki.
+23|Kooperativitás|Egy alegység ligandkötése megkönnyíti a többi alegység kötését (pl. hemoglobin–O₂).
+23|Kornberg-féle in vitro DNS-szintézis|Tisztított DNS-polimerázzal demonstrálta a DNS templátfüggő szintézisét sejten kívül.
+23|Kotranszport|Két vagy több anyag összekapcsolt, közös transzporter által végzett szállítása.
+23|Kozak-szekvencia|Eukarióta startkodon körüli nukleotidkörnyezet, amely befolyásolja a transzlációindítás hatékonyságát.
+24|Kódoló (szensz) szál és templátszál|A templátszálról íródik át az RNS; a kódoló szál sorrendje megegyezik az RNS-ével (T helyett U).
+24|Kölcsönös altruizmus|Nem rokonok közötti, viszonzáson alapuló együttműködés.
+24|Köpenyfehérjék és vezikulumtípusok (COPI, COPII, klatrin)|A köpenyfehérjék segítik a különböző útvonalakon szállító vezikulumok kialakulását.
+24|Középtest (midbody)|A citokinézis végén az utódsejtek közötti hídban kialakuló szerkezet, amely segíti a végső szétválást.
+24|Köztes gazda|Olyan gazdafaj, amely a kórokozó életciklusában vagy átadásában köztes szerepet játszik.
+24|Közvetett védelem|A fertőzés terjedésének csökkenése révén nem immunizált személyek is részesülhetnek védelemben.
+24|Kriszták és mitokondriális mátrix|A kriszták a belső membrán betüremkedései, a mátrix pedig a belső membrán által körülzárt tér.
+24|Kromatin|A DNS és a hozzá kötődő fehérjék (főként hisztonok) komplexe.
+24|Kromatinátalakító komplex|ATP-felhasználással nukleoszómákat mozgató vagy eltávolító fehérjekomplex.
+24|Kromatinszerveződési szintek (30 nm-es rost, hurok)|A kromatin nukleoszómákból és hurkokból álló térbeli szerveződése; az egységes 30 nm-es rost nem általános.
+24|Kromoszóma-kondenzáció|A kromatin mitózisban vagy meiózisban tömörebb kromoszómaszerkezetbe rendeződése.
+24|K-stratégia és r-stratégia|Kevés utód nagy befektetéssel, illetve sok utód kis befektetéssel.
+24|Lac operon|A laktózhasznosítás génjeinek (lacZ, lacY, lacA) közös szabályozása allolaktóz és glükóz függvényében.
+24|Lamarckizmus (szerzett tulajdonságok öröklődése)|A szerzett tulajdonságok utódokra való átörökítését általános evolúciós elvként tételező történeti elképzelés.
