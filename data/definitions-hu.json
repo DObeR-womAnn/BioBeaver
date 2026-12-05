@@ -8,13 +8,50 @@
       "readablePages": 36,
       "importedPages": [
         1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
         36
-      ]
+      ],
+      "count": 507,
+      "transcription": "A sérült PDF megmaradt 36 oldalának vektoros betűalakjaiból visszafejtett szöveg, javított átírási hibákkal; oktatói szöveghűségi ellenőrzés szükséges."
     },
     "extra": {
       "partial": false,
       "sourcePages": 19,
-      "transcription": "kézi átírás a PDF oldalairól; ellenőrzés javasolt"
+      "transcription": "kézi átírás a PDF oldalairól; ellenőrzés javasolt",
+      "count": 245
     }
   },
   "entries": [
@@ -94,6 +131,3387 @@
       "term": "Agaróz-gélelektroforézis",
       "definition": "Nagyobb DNS- és RNS-darabok elválasztása agarózgélben; a negatív töltésű nukleinsav az anód felé vándorol, a kisebb darab gyorsabban.",
       "page": 1
+    },
+    {
+      "id": "core:Aggregáció",
+      "group": "core",
+      "term": "Aggregáció",
+      "definition": "Molekulák, például fehérjék összetapadása nagyobb csoportokba vagy halmazokba.",
+      "page": 2
+    },
+    {
+      "id": "core:Akceleráció (szekuláris trend)",
+      "group": "core",
+      "term": "Akceleráció (szekuláris trend)",
+      "definition": "A fejlődési vagy növekedési mutatók nemzedékek közötti, környezeti hatásokkal is összefüggő változása.",
+      "page": 2
+    },
+    {
+      "id": "core:Aktinfilamentum (mikrofilamentum)",
+      "group": "core",
+      "term": "Aktinfilamentum (mikrofilamentum)",
+      "definition": "Aktinpolimerekből felépülő sejtvázelem, amely a sejt alakját és mozgását támogatja.",
+      "page": 2
+    },
+    {
+      "id": "core:Aktivációs energia",
+      "group": "core",
+      "term": "Aktivációs energia",
+      "definition": "Az az energiagát, amelyet egy reakciónak le kell küzdenie; az enzimek ezt csökkentik.",
+      "page": 2
+    },
+    {
+      "id": "core:Aktiváló és gátló foszforiláció",
+      "group": "core",
+      "term": "Aktiváló és gátló foszforiláció",
+      "definition": "A cdk-k szabályozása: a CAK aktiváló, a Wee1 gátló foszfátot tesz a cdk-ra; a gátló foszfátot a cdc25 távolítja el.",
+      "page": 2
+    },
+    {
+      "id": "core:Aktív és passzív demetiláció",
+      "group": "core",
+      "term": "Aktív és passzív demetiláció",
+      "definition": "A DNS-metiláció enzimatikus eltávolítása, illetve sejtosztódások során történő felhígulása.",
+      "page": 2
+    },
+    {
+      "id": "core:Aktív hely",
+      "group": "core",
+      "term": "Aktív hely",
+      "definition": "Az enzim azon része, ahol a szubsztrát kötődik és a kémiai átalakítás történik.",
+      "page": 2
+    },
+    {
+      "id": "core:Aktív transzport",
+      "group": "core",
+      "term": "Aktív transzport",
+      "definition": "Anyagszállítás a koncentrációgradiens ellenében, energia (ATP vagy iongradiens) felhasználásával.",
+      "page": 2
+    },
+    {
+      "id": "core:Alapítóhatás",
+      "group": "core",
+      "term": "Alapítóhatás",
+      "definition": "Kevés egyedből induló új populáció génkészlete véletlenszerűen eltér a kiindulási populációétól.",
+      "page": 2
+    },
+    {
+      "id": "core:Aldóz és ketóz",
+      "group": "core",
+      "term": "Aldóz és ketóz",
+      "definition": "Aldehid-, illetve ketoncsoportot tartalmazó monoszacharidok.",
+      "page": 2
+    },
+    {
+      "id": "core:Allél",
+      "group": "core",
+      "term": "Allél",
+      "definition": "Egy gén egyik változata.",
+      "page": 2
+    },
+    {
+      "id": "core:Allélgyakoriság",
+      "group": "core",
+      "term": "Allélgyakoriság",
+      "definition": "Egy adott allél aránya az adott lókusz valamennyi allélmásolata között egy populációban.",
+      "page": 2
+    },
+    {
+      "id": "core:Allosztéria",
+      "group": "core",
+      "term": "Allosztéria",
+      "definition": "Szabályozó molekula kötődése az aktív helytől eltérő helyen, ami megváltoztatja a fehérje alakját és aktivitását.",
+      "page": 2
+    },
+    {
+      "id": "core:Alternatív poliadeniláció",
+      "group": "core",
+      "term": "Alternatív poliadeniláció",
+      "definition": "Különböző 3’ végképzési helyek használata ugyanazon gén RNS-eiben.",
+      "page": 2
+    },
+    {
+      "id": "core:Alternatív promóterhasználat",
+      "group": "core",
+      "term": "Alternatív promóterhasználat",
+      "definition": "Egy gén átírása több különböző promóterről, eltérő 5’ végű transzkriptumokat eredményezve.",
+      "page": 2
+    },
+    {
+      "id": "core:Alternatív splicing",
+      "group": "core",
+      "term": "Alternatív splicing",
+      "definition": "Ugyanabból a pre-mRNS-ből különböző exonkombinációk összeillesztésével több mRNS és fehérje készülhet.",
+      "page": 3
+    },
+    {
+      "id": "core:Alu-elem",
+      "group": "core",
+      "term": "Alu-elem",
+      "definition": "Kb. 300 bázispáros, a genomban mintegy egymillió kópiában jelen lévő SINE retrotranszpozon.",
+      "page": 3
+    },
+    {
+      "id": "core:Amfipatikus",
+      "group": "core",
+      "term": "Amfipatikus",
+      "definition": "Olyan molekula, amelynek van vízkedvelő és víztaszító része is (pl. foszfolipidek); vízben kettősréteget vagy micellát képez.",
+      "page": 3
+    },
+    {
+      "id": "core:Amfoter jelleg",
+      "group": "core",
+      "term": "Amfoter jelleg",
+      "definition": "Egy molekula savként és bázisként is képes viselkedni.",
+      "page": 3
+    },
+    {
+      "id": "core:Aminoacilezés (a tRNS feltöltése)",
+      "group": "core",
+      "term": "Aminoacilezés (a tRNS feltöltése)",
+      "definition": "Aminosav kapcsolása a megfelelő tRNS 3’ végéhez aminoacil-tRNS-szintetáz segítségével.",
+      "page": 3
+    },
+    {
+      "id": "core:Aminoacil-tRNS",
+      "group": "core",
+      "term": "Aminoacil-tRNS",
+      "definition": "Aminosavval „feltöltött” tRNS, amely a riboszómához szállítja az aminosavat.",
+      "page": 3
+    },
+    {
+      "id": "core:Aminoacil-tRNS-szintetáz",
+      "group": "core",
+      "term": "Aminoacil-tRNS-szintetáz",
+      "definition": "Enzim, amely minden aminosavat ATP felhasználásával a hozzá tartozó tRNS-hez kapcsol – ez a genetikai kód tényleges „fordítója”.",
+      "page": 3
+    },
+    {
+      "id": "core:Anafázis",
+      "group": "core",
+      "term": "Anafázis",
+      "definition": "A mitózis szakasza, amelyben a testvérkromatidák szétválnak (A), és az orsó megnyúlik (B).",
+      "page": 3
+    },
+    {
+      "id": "core:Anafázis-promótáló komplex (APC)",
+      "group": "core",
+      "term": "Anafázis-promótáló komplex (APC)",
+      "definition": "A metafázis–anafázis átmenetet indító komplex: lebontásra jelöli a szekurint és a ciklin B-t.",
+      "page": 3
+    },
+    {
+      "id": "core:Aneuploidia",
+      "group": "core",
+      "term": "Aneuploidia",
+      "definition": "Egy vagy néhány kromoszóma hiánya vagy többlete (pl. triszómia, monoszómia).",
+      "page": 3
+    },
+    {
+      "id": "core:Anterográd és retrográd transzport",
+      "group": "core",
+      "term": "Anterográd és retrográd transzport",
+      "definition": "Sejten belüli előre-, illetve visszairányú anyagszállítás kompartmentek között.",
+      "page": 3
+    },
+    {
+      "id": "core:Antibiotikum",
+      "group": "core",
+      "term": "Antibiotikum",
+      "definition": "Baktériumok szaporodását gátló vagy azokat elpusztító szer.",
+      "page": 3
+    },
+    {
+      "id": "core:Antibiotikum-rezisztencia mechanizmusai",
+      "group": "core",
+      "term": "Antibiotikum-rezisztencia mechanizmusai",
+      "definition": "Az antibiotikum inaktiválása, a célpont módosítása, a bejutás csökkentése és az aktív kiáramoltatás (efflux).",
+      "page": 3
+    },
+    {
+      "id": "core:Antibiotikum-rezisztencia, tolerancia és perzisztencia",
+      "group": "core",
+      "term": "Antibiotikum-rezisztencia, tolerancia és perzisztencia",
+      "definition": "Rezisztencia: növekedés magasabb antibiotikum-koncentrációnál; tolerancia: lassabb pusztulás; perzisztencia: egy szubpopuláció hosszabb túlélése. Utóbbi kettőnél a MIC nem emelkedik.",
+      "page": 3
+    },
+    {
+      "id": "core:Antigén",
+      "group": "core",
+      "term": "Antigén",
+      "definition": "Olyan molekula, amelyet az immunrendszer felismer, és amely ellen immunválasz indul.",
+      "page": 4
+    },
+    {
+      "id": "core:Antigénprezentáció",
+      "group": "core",
+      "term": "Antigénprezentáció",
+      "definition": "Antigénből származó peptidek bemutatása MHC-molekulákon a T-sejtek számára.",
+      "page": 4
+    },
+    {
+      "id": "core:Antikodon",
+      "group": "core",
+      "term": "Antikodon",
+      "definition": "A tRNS három nukleotidja, amely bázispárosodással felismeri az mRNS kodonját.",
+      "page": 4
+    },
+    {
+      "id": "core:Antiparallel",
+      "group": "core",
+      "term": "Antiparallel",
+      "definition": "A DNS két szála ellentétes irányban (5’→3’ és 3’→5’) fut.",
+      "page": 4
+    },
+    {
+      "id": "core:Antiretrovirális kezelés",
+      "group": "core",
+      "term": "Antiretrovirális kezelés",
+      "definition": "Retrovírus (pl. HIV) szaporodását több ponton gátló gyógyszer-kombináció.",
+      "page": 4
+    },
+    {
+      "id": "core:Antiszenz oligonukleotid (ASO)",
+      "group": "core",
+      "term": "Antiszenz oligonukleotid (ASO)",
+      "definition": "Rövid, mesterséges nukleinsavlánc, amely cél-RNS-hez kötődve gátolja annak működését vagy módosítja splicingját.",
+      "page": 4
+    },
+    {
+      "id": "core:Antiszenz RNS (cisz, transz)",
+      "group": "core",
+      "term": "Antiszenz RNS (cisz, transz)",
+      "definition": "Más RNS-sel komplementer RNS; cisz esetben ugyanarról a lókuszról, transz esetben máshonnan íródik át.",
+      "page": 4
+    },
+    {
+      "id": "core:Anyai életkor hatása (aneuploidia)",
+      "group": "core",
+      "term": "Anyai életkor hatása (aneuploidia)",
+      "definition": "Az anyai életkor előrehaladtával nő a petesejtek kromoszómaszegregációs hibáinak gyakorisága.",
+      "page": 4
+    },
+    {
+      "id": "core:Anyai hatás",
+      "group": "core",
+      "term": "Anyai hatás",
+      "definition": "Az utód korai fenotípusát az anya által a petesejtbe juttatott termékek is meghatározzák.",
+      "page": 4
+    },
+    {
+      "id": "core:Apoptózis",
+      "group": "core",
+      "term": "Apoptózis",
+      "definition": "Programozott, szabályozott sejthalál.",
+      "page": 4
+    },
+    {
+      "id": "core:Archaikus introgresszió",
+      "group": "core",
+      "term": "Archaikus introgresszió",
+      "definition": "Kihalt emberfélékből (neandervölgyi, gyenyiszovai) kereszteződéssel a mai ember genomjába került DNS-szakaszok.",
+      "page": 4
+    },
+    {
+      "id": "core:ARG (antibiotikum-rezisztenciagén)",
+      "group": "core",
+      "term": "ARG (antibiotikum-rezisztenciagén)",
+      "definition": "Antibiotikum-rezisztenciához hozzájáruló gén; kimutatása önmagában nem igazol fenotípusos rezisztenciát.",
+      "page": 4
+    },
+    {
+      "id": "core:Asztrális, kinetokor- és interpoláris mikrotubulusok",
+      "group": "core",
+      "term": "Asztrális, kinetokor- és interpoláris mikrotubulusok",
+      "definition": "Az orsó különböző mikrotubulusai a kéreghez, kromoszómákhoz vagy az ellenoldali orsófélhez kapcsolódnak.",
+      "page": 4
+    },
+    {
+      "id": "core:Attenuáció",
+      "group": "core",
+      "term": "Attenuáció",
+      "definition": "Prokarióta szabályozás, amelyben a transzkripció korai leállítása a transzláció sebességétől függ (pl. triptofánoperon).",
+      "page": 4
+    },
+    {
+      "id": "core:Autofágia",
+      "group": "core",
+      "term": "Autofágia",
+      "definition": "A sejt saját alkotórészeinek lebontása lizoszómában.",
+      "page": 5
+    },
+    {
+      "id": "core:Autoinduktor",
+      "group": "core",
+      "term": "Autoinduktor",
+      "definition": "A quorum sensing során termelt és érzékelt kémiai jel.",
+      "page": 5
+    },
+    {
+      "id": "core:Autokrin hatás",
+      "group": "core",
+      "term": "Autokrin hatás",
+      "definition": "A jelmolekula arra a sejtre hat, amely kibocsátotta.",
+      "page": 5
+    },
+    {
+      "id": "core:Autonóm és nem autonóm mobilis elem",
+      "group": "core",
+      "term": "Autonóm és nem autonóm mobilis elem",
+      "definition": "Az autonóm elem saját mobilizációs fehérjéit kódolja, a nem autonóm más elemek gépezetét használja.",
+      "page": 5
+    },
+    {
+      "id": "core:Autoszomális domináns és recesszív öröklésmenet",
+      "group": "core",
+      "term": "Autoszomális domináns és recesszív öröklésmenet",
+      "definition": "A domináns jelleg egy, a recesszív jellemzően két érintett autoszomális allél esetén nyilvánul meg.",
+      "page": 5
+    },
+    {
+      "id": "core:Autoszóma és nemi kromoszóma",
+      "group": "core",
+      "term": "Autoszóma és nemi kromoszóma",
+      "definition": "Az autoszómák nem az ivari kromoszómák, míg az utóbbiak az ivarmeghatározáshoz kapcsolódhatnak.",
+      "page": 5
+    },
+    {
+      "id": "core:AU-gazdag elem (ARE)",
+      "group": "core",
+      "term": "AU-gazdag elem (ARE)",
+      "definition": "Sok mRNS 3’ UTR-jében található, stabilitását és lebontását szabályozó AU-gazdag szekvencia.",
+      "page": 5
+    },
+    {
+      "id": "core:Autotróf és heterotróf",
+      "group": "core",
+      "term": "Autotróf és heterotróf",
+      "definition": "Szervetlen, illetve szerves szénforrást hasznosító élőlény.",
+      "page": 5
+    },
+    {
+      "id": "core:Avery–MacLeod–McCarty-kísérlet",
+      "group": "core",
+      "term": "Avery–MacLeod–McCarty-kísérlet",
+      "definition": "Kimutatta, hogy a pneumococcusok transzformáló örökítőanyaga a DNS.",
+      "page": 5
+    },
+    {
+      "id": "core:A Golgi cisz és transz oldala",
+      "group": "core",
+      "term": "A Golgi cisz és transz oldala",
+      "definition": "A cisz oldal fogadja az ER-ből érkező szállítmányt, a transz oldal válogatja és továbbítja a termékeket.",
+      "page": 5
+    },
+    {
+      "id": "core:A nukleinsavlánc polaritása (5’→3’)",
+      "group": "core",
+      "term": "A nukleinsavlánc polaritása (5’→3’)",
+      "definition": "A nukleinsavlánc két vége eltérő, és a polimerázok jellemzően 5’→3’ irányban hosszabbítanak.",
+      "page": 5
+    },
+    {
+      "id": "core:A vírusok eredetének hipotézisei (regresszív, progresszív/szökési, vírus-először, kevert)",
+      "group": "core",
+      "term": "A vírusok eredetének hipotézisei (regresszív, progresszív/szökési, vírus-először, kevert)",
+      "definition": "A vírusok származását sejtes egyszerűsödéssel, genetikai elemek kiszabadulásával vagy ősi replikátorokkal magyarázó modellek.",
+      "page": 5
+    },
+    {
+      "id": "core:A, P és E hely",
+      "group": "core",
+      "term": "A, P és E hely",
+      "definition": "A riboszóma három tRNS-kötőhelye: az A-ba érkezik az aminoacil-tRNS, a P-ben ül a peptidil-tRNS, az E-n távozik az üres tRNS.",
+      "page": 5
+    },
+    {
+      "id": "core:Állványfehérje (scaffold)",
+      "group": "core",
+      "term": "Állványfehérje (scaffold)",
+      "definition": "Jelfehérjéket egy komplexbe gyűjtő fehérje, amely gyorsítja és pontosítja a jelátvitelt.",
+      "page": 5
+    },
+    {
+      "id": "core:Átmeneti állapot",
+      "group": "core",
+      "term": "Átmeneti állapot",
+      "definition": "A kémiai reakció nagyenergiájú, rövid életű konfigurációja, amelyet az enzim stabilizálhat.",
+      "page": 6
+    },
+    {
+      "id": "core:Bakteriális genom",
+      "group": "core",
+      "term": "Bakteriális genom",
+      "definition": "Jellemzően kompakt, nagy génsűrűségű, többnyire körkörös kromoszómából és esetenként plazmidokból álló genetikai állomány.",
+      "page": 6
+    },
+    {
+      "id": "core:Bakteriális növekedési görbe",
+      "group": "core",
+      "term": "Bakteriális növekedési görbe",
+      "definition": "Zárt tenyészet négy növekedési szakasza: lag (alkalmazkodás), exponenciális növekedés, stacioner és pusztulási fázis.",
+      "page": 6
+    },
+    {
+      "id": "core:Bakteriális ostor (flagellum)",
+      "group": "core",
+      "term": "Bakteriális ostor (flagellum)",
+      "definition": "Ionhajtású forgómotorral működő, mozgást biztosító fehérjestruktúra.",
+      "page": 6
+    },
+    {
+      "id": "core:Baktericid és bakteriosztatikus hatás",
+      "group": "core",
+      "term": "Baktericid és bakteriosztatikus hatás",
+      "definition": "A baktériumok elpusztítása, illetve szaporodásuk gátlása.",
+      "page": 6
+    },
+    {
+      "id": "core:Bakteriofág",
+      "group": "core",
+      "term": "Bakteriofág",
+      "definition": "Baktériumot fertőző vírus.",
+      "page": 6
+    },
+    {
+      "id": "core:Baltimore-rendszer",
+      "group": "core",
+      "term": "Baltimore-rendszer",
+      "definition": "A vírusok csoportosítása aszerint, hogy genomjukról milyen úton készül mRNS (I–VII. csoport).",
+      "page": 6
+    },
+    {
+      "id": "core:Bazolaterális membrán",
+      "group": "core",
+      "term": "Bazolaterális membrán",
+      "definition": "A hámsejt alapi és oldalsó felszíne, amely összetételében eltér az apikálistól.",
+      "page": 6
+    },
+    {
+      "id": "core:Báziskivágó javítás (BER)",
+      "group": "core",
+      "term": "Báziskivágó javítás (BER)",
+      "definition": "Egyetlen sérült bázis eltávolítása és pótlása (DNS-glikoziláz, AP-endonukleáz).",
+      "page": 6
+    },
+    {
+      "id": "core:Bázisszubsztitúció (pontmutáció)",
+      "group": "core",
+      "term": "Bázisszubsztitúció (pontmutáció)",
+      "definition": "Egy nukleotidpár kicserélődése egy másikra a DNS-ben.",
+      "page": 6
+    },
+    {
+      "id": "core:Beltenyésztés",
+      "group": "core",
+      "term": "Beltenyésztés",
+      "definition": "Rokon egyedek közötti szaporodás, amely növeli a homozigozitás valószínűségét.",
+      "page": 6
+    },
+    {
+      "id": "core:Bél–agy tengely",
+      "group": "core",
+      "term": "Bél–agy tengely",
+      "definition": "A bél és az idegrendszer kétirányú kommunikációja idegi, hormonális és immunológiai utakon.",
+      "page": 6
+    },
+    {
+      "id": "core:Bimbózás",
+      "group": "core",
+      "term": "Bimbózás",
+      "definition": "Burkos vírusok kijutása a sejtből: a virion a sejtmembránba csomagolódva lefűződik.",
+      "page": 6
+    },
+    {
+      "id": "core:Biofilm és EPS",
+      "group": "core",
+      "term": "Biofilm és EPS",
+      "definition": "A sejtek által termelt extracelluláris polimer mátrixba (EPS: poliszacharidok, fehérjék, DNS) ágyazott mikrobiális közösség.",
+      "page": 7
+    },
+    {
+      "id": "core:Biomarker",
+      "group": "core",
+      "term": "Biomarker",
+      "definition": "Mérhető biológiai jelző, amely állapotra, folyamatra vagy kezelésre adott válaszra utal.",
+      "page": 7
+    },
+    {
+      "id": "core:Bivalens (tetrád)",
+      "group": "core",
+      "term": "Bivalens (tetrád)",
+      "definition": "Meiózis I profázisában párosodott homológ kromoszómapár, négy kromatidával.",
+      "page": 7
+    },
+    {
+      "id": "core:Burkos és csupasz vírus",
+      "group": "core",
+      "term": "Burkos és csupasz vírus",
+      "definition": "A burkos vírus lipidmembránt is hordoz a kapszidon kívül, a csupasz vírus nem.",
+      "page": 7
+    },
+    {
+      "id": "core:Cajal-test",
+      "group": "core",
+      "term": "Cajal-test",
+      "definition": "Sejtmagbeli, membrán nélküli struktúra, amely több RNP-komplex érésében vesz részt.",
+      "page": 7
+    },
+    {
+      "id": "core:Cargo és cargo receptor",
+      "group": "core",
+      "term": "Cargo és cargo receptor",
+      "definition": "A cargo a szállított molekula, a cargo receptor pedig annak felismerését és csomagolását segíti.",
+      "page": 7
+    },
+    {
+      "id": "core:Cdk-inhibitorok (CDKI)",
+      "group": "core",
+      "term": "Cdk-inhibitorok (CDKI)",
+      "definition": "A cdk–ciklin komplexeket gátló fehérjék (pl. p21, p16, p27), amelyek megállítják a sejtciklust.",
+      "page": 7
+    },
+    {
+      "id": "core:Celluláris szeneszcencia",
+      "group": "core",
+      "term": "Celluláris szeneszcencia",
+      "definition": "A sejt végleg kilép a sejtciklusból, él, de többé nem osztódik.",
+      "page": 7
+    },
+    {
+      "id": "core:Centimorgan (cM)",
+      "group": "core",
+      "term": "Centimorgan (cM)",
+      "definition": "A genetikai távolság egysége: 1 cM = a gaméták 1%-a rekombináns.",
+      "page": 7
+    },
+    {
+      "id": "core:Centromer",
+      "group": "core",
+      "term": "Centromer",
+      "definition": "A kromoszóma befűződése, amelyen a kinetokor kialakul; itt tapadnak össze legtovább a testvérkromatidák.",
+      "page": 7
+    },
+    {
+      "id": "core:Centroszóma",
+      "group": "core",
+      "term": "Centroszóma",
+      "definition": "Centriólumpárból és pericentrioláris anyagból álló mikrotubulus-szervező központ; az S fázisban megkettőződik.",
+      "page": 7
+    },
+    {
+      "id": "core:Célhely-primált reverz transzkripció (TPRT)",
+      "group": "core",
+      "term": "Célhely-primált reverz transzkripció (TPRT)",
+      "definition": "A LINE-elemek beépülésekor a cél-DNS hasított vége indítja a reverz transzkripciót.",
+      "page": 7
+    },
+    {
+      "id": "core:Chaperon",
+      "group": "core",
+      "term": "Chaperon",
+      "definition": "Fehérje, amely segíti más fehérjék helyes feltekeredését, és megakadályozza aggregációjukat.",
+      "page": 7
+    },
+    {
+      "id": "core:Chargaff-szabály",
+      "group": "core",
+      "term": "Chargaff-szabály",
+      "definition": "Kettős szálú DNS-ben az adenin és timin, illetve a guanin és citozin mennyisége megegyezik.",
+      "page": 7
+    },
+    {
+      "id": "core:Ciklinek",
+      "group": "core",
+      "term": "Ciklinek",
+      "definition": "Szakaszosan képződő és lebomló fehérjék, amelyek kötődve aktiválják a cdk-kat.",
+      "page": 8
+    },
+    {
+      "id": "core:Ciklin-dependens kinázok (cdk)",
+      "group": "core",
+      "term": "Ciklin-dependens kinázok (cdk)",
+      "definition": "Csak ciklinnel aktív szerin/treonin-kinázok, a sejtciklus motorjai.",
+      "page": 8
+    },
+    {
+      "id": "core:Cilium és flagellum",
+      "group": "core",
+      "term": "Cilium és flagellum",
+      "definition": "Mikrotubulusokból álló, 9+2 szerkezetű mozgó sejtnyúlványok; a csilló sok és rövid, az ostor egy és hosszú.",
+      "page": 8
+    },
+    {
+      "id": "core:Cisz-elem",
+      "group": "core",
+      "term": "Cisz-elem",
+      "definition": "Szabályozó DNS-szakasz, amely ugyanazon a DNS-molekulán lévő gént szabályozza (pl. promóter, enhanszer).",
+      "page": 8
+    },
+    {
+      "id": "core:Citokinézis",
+      "group": "core",
+      "term": "Citokinézis",
+      "definition": "A citoplazma kettéválása a mitózis végén a kontraktilis gyűrű összehúzódásával.",
+      "page": 8
+    },
+    {
+      "id": "core:Citoplazma",
+      "group": "core",
+      "term": "Citoplazma",
+      "definition": "A sejtmagon kívüli sejttartalom: citoszól, sejtszervecskék és sejtváz.",
+      "page": 8
+    },
+    {
+      "id": "core:Citoszkeleton",
+      "group": "core",
+      "term": "Citoszkeleton",
+      "definition": "A sejt dinamikus fehérjeváza: aktinfilamentumok, intermedier filamentumok, mikrotubulusok.",
+      "page": 8
+    },
+    {
+      "id": "core:Citoszól",
+      "group": "core",
+      "term": "Citoszól",
+      "definition": "A citoplazma folyadékfázisa, a sejtszervecskék nélkül.",
+      "page": 8
+    },
+    {
+      "id": "core:Coccus, bacillus, vibrio és spirális forma",
+      "group": "core",
+      "term": "Coccus, bacillus, vibrio és spirális forma",
+      "definition": "Gömb, pálca, hajlott pálca és csavarodott baktériumforma.",
+      "page": 8
+    },
+    {
+      "id": "core:CpG-sziget",
+      "group": "core",
+      "term": "CpG-sziget",
+      "definition": "CpG-dinukleotidokban gazdag DNS-régió, gyakran gének promóterei közelében.",
+      "page": 8
+    },
+    {
+      "id": "core:CRISPR-spacer",
+      "group": "core",
+      "term": "CRISPR-spacer",
+      "definition": "Idegen genetikai elemből származó DNS-szakasz, amely a CRISPR-lókusz ismétlődései közé épül be.",
+      "page": 8
+    },
+    {
+      "id": "core:CRISPR–Cas rendszer",
+      "group": "core",
+      "term": "CRISPR–Cas rendszer",
+      "definition": "Adaptív védekezés idegen nukleinsavak ellen: spacer-felvétel, crRNS-képzés és célzott interferencia.",
+      "page": 8
+    },
+    {
+      "id": "core:Crossing over és kiazma",
+      "group": "core",
+      "term": "Crossing over és kiazma",
+      "definition": "A homológ kromoszómák nem testvér kromatidái közti szakaszcsere meiózis I-ben; a kiazma a csere látható helye.",
+      "page": 8
+    },
+    {
+      "id": "core:CTD-foszforiláció (Ser2/Ser5)",
+      "group": "core",
+      "term": "CTD-foszforiláció (Ser2/Ser5)",
+      "definition": "Az RNS-polimeráz II C-terminális doménjének foszforilációja összehangolja a transzkripciót és az RNS-feldolgozást.",
+      "page": 8
+    },
+    {
+      "id": "core:C-érték paradoxon",
+      "group": "core",
+      "term": "C-érték paradoxon",
+      "definition": "A genom mérete nem arányos az élőlény bonyolultságával.",
+      "page": 8
+    },
+    {
+      "id": "core:Cseppfertőzés",
+      "group": "core",
+      "term": "Cseppfertőzés",
+      "definition": "Légúti váladékcseppekkel történő kórokozó-átadás, jellemzően belégzés vagy nyálkahártyára jutás révén.",
+      "page": 9
+    },
+    {
+      "id": "core:Csíraelmélet",
+      "group": "core",
+      "term": "Csíraelmélet",
+      "definition": "Weismann elmélete szerint az öröklődő információ a csíravonalban adódik tovább, elkülönülve a testi sejtektől.",
+      "page": 9
+    },
+    {
+      "id": "core:Csíravonal-mozaikosság",
+      "group": "core",
+      "term": "Csíravonal-mozaikosság",
+      "definition": "A csírasejtek egy részében jelen lévő genetikai változat, amely a testi sejtekből akár hiányozhat.",
+      "page": 9
+    },
+    {
+      "id": "core:Csomagolási (pakolási) szignál",
+      "group": "core",
+      "term": "Csomagolási (pakolási) szignál",
+      "definition": "Vírusgenombeli jel, amely elősegíti a nukleinsav beépítését az új vírusrészecskébe.",
+      "page": 9
+    },
+    {
+      "id": "core:Darwini evolúció",
+      "group": "core",
+      "term": "Darwini evolúció",
+      "definition": "Evolúció öröklődő változatosság, túltermelés és természetes szelekció révén.",
+      "page": 9
+    },
+    {
+      "id": "core:Deadeniláció és decapping",
+      "group": "core",
+      "term": "Deadeniláció és decapping",
+      "definition": "Az mRNS poli(A)-farkának rövidülése és 5’ sapkájának eltávolítása, gyakori lebontási lépések.",
+      "page": 9
+    },
+    {
+      "id": "core:Degenerált (redundáns) genetikai kód",
+      "group": "core",
+      "term": "Degenerált (redundáns) genetikai kód",
+      "definition": "Egy aminosavat több kodon is kódolhat.",
+      "page": 9
+    },
+    {
+      "id": "core:Degron",
+      "group": "core",
+      "term": "Degron",
+      "definition": "A fehérje lebontását jelző szekvencia vagy szerkezeti elem.",
+      "page": 9
+    },
+    {
+      "id": "core:Dekódolóközpont",
+      "group": "core",
+      "term": "Dekódolóközpont",
+      "definition": "A riboszóma kis alegységének régiója, amely ellenőrzi a kodon–antikodon párosodást.",
+      "page": 9
+    },
+    {
+      "id": "core:Deléció, duplikáció, inverzió, transzlokáció",
+      "group": "core",
+      "term": "Deléció, duplikáció, inverzió, transzlokáció",
+      "definition": "Kromoszóma-szerkezeti eltérések: szakasz kiesése, megkettőződése, megfordulása, illetve áthelyeződése másik kromoszómára.",
+      "page": 9
+    },
+    {
+      "id": "core:Denaturáció",
+      "group": "core",
+      "term": "Denaturáció",
+      "definition": "A fehérje térszerkezetének felbomlása (hő, pH, vegyszerek), amely működésvesztéssel jár.",
+      "page": 9
+    },
+    {
+      "id": "core:Depurináció és dezamináció",
+      "group": "core",
+      "term": "Depurináció és dezamináció",
+      "definition": "A depurináció purinbázis elvesztése, a dezamináció pedig aminocsoport kémiai eltávolítása egy bázisról.",
+      "page": 9
+    },
+    {
+      "id": "core:Deszenzitizáció",
+      "group": "core",
+      "term": "Deszenzitizáció",
+      "definition": "Tartós jel hatására a sejt csökkenti érzékenységét (pl. receptor-foszforiláció, arresztin).",
+      "page": 9
+    },
+    {
+      "id": "core:Dezmoszóma",
+      "group": "core",
+      "term": "Dezmoszóma",
+      "definition": "Pontszerű sejt–sejt kapcsolat (kadherinek + intermedier filamentumok), amely mechanikai teherbírást ad.",
+      "page": 9
+    },
+    {
+      "id": "core:De novo és fenntartó metiláció (hemimetilált hely)",
+      "group": "core",
+      "term": "De novo és fenntartó metiláció (hemimetilált hely)",
+      "definition": "A de novo metiláció új mintát hoz létre, a fenntartó metiláció a DNS-replikáció után helyreállítja azt.",
+      "page": 10
+    },
+    {
+      "id": "core:De novo mutáció",
+      "group": "core",
+      "term": "De novo mutáció",
+      "definition": "Újonnan keletkező mutáció, amely a szülők vizsgált testi genomjában nem volt jelen.",
+      "page": 10
+    },
+    {
+      "id": "core:Dinamikus instabilitás",
+      "group": "core",
+      "term": "Dinamikus instabilitás",
+      "definition": "A mikrotubulusok gyors növekedési és zsugorodási szakaszainak váltakozása.",
+      "page": 10
+    },
+    {
+      "id": "core:Diploid, haploid",
+      "group": "core",
+      "term": "Diploid, haploid",
+      "definition": "Két (2n), illetve egy (n) kromoszómakészlettel rendelkező sejt.",
+      "page": 10
+    },
+    {
+      "id": "core:Diszbiózis",
+      "group": "core",
+      "term": "Diszbiózis",
+      "definition": "A mikrobiális közösség összetételének vagy működésének referenciaállapothoz viszonyított zavara; nem bizonyít önmagában betegségi okságot.",
+      "page": 10
+    },
+    {
+      "id": "core:Diszulfidhíd",
+      "group": "core",
+      "term": "Diszulfidhíd",
+      "definition": "Két cisztein közti kovalens S–S kötés, amely stabilizálja a fehérje szerkezetét.",
+      "page": 10
+    },
+    {
+      "id": "core:DNS-chip (microarray)",
+      "group": "core",
+      "term": "DNS-chip (microarray)",
+      "definition": "Hordozón rögzített sok ezer ismert próba, amelyekhez a jelölt minta nukleinsavai hibridizálnak; génexpresszió vagy SNP-k párhuzamos vizsgálatára.",
+      "page": 10
+    },
+    {
+      "id": "core:DNS-károsodási válasz (DDR)",
+      "group": "core",
+      "term": "DNS-károsodási válasz (DDR)",
+      "definition": "A DNS-sérülésre adott sejtválasz: ciklusleállítás, javítás, szükség esetén szeneszcencia vagy apoptózis.",
+      "page": 10
+    },
+    {
+      "id": "core:DNS-kötő domének (HTH, cinkujj, leucin-cipzár, bHLH)",
+      "group": "core",
+      "term": "DNS-kötő domének (HTH, cinkujj, leucin-cipzár, bHLH)",
+      "definition": "Transzkripciós faktorok jellegzetes szerkezeti motívumai, amelyek a DNS-felismerést támogatják.",
+      "page": 10
+    },
+    {
+      "id": "core:DNS-ligáz",
+      "group": "core",
+      "term": "DNS-ligáz",
+      "definition": "Enzim, amely foszfodiészter-kötéssel összekapcsolja a szomszédos 3’-OH és 5’-foszfát DNS-végeket (pl. Okazaki-fragmentumok, klónozás).",
+      "page": 10
+    },
+    {
+      "id": "core:DNS-metiláció",
+      "group": "core",
+      "term": "DNS-metiláció",
+      "definition": "Metilcsoport kapcsolása a citozinra (főként CpG-ben), ami jellemzően a gén elnémításával jár.",
+      "page": 10
+    },
+    {
+      "id": "core:DNS-szekvenálás",
+      "group": "core",
+      "term": "DNS-szekvenálás",
+      "definition": "A DNS nukleotidsorrendjének meghatározása (pl. Sanger-féle láncterminációs módszer, újgenerációs szekvenálás).",
+      "page": 10
+    },
+    {
+      "id": "core:DNS-transzpozon",
+      "group": "core",
+      "term": "DNS-transzpozon",
+      "definition": "„Kivágás–beillesztés” módon, transzpozáz segítségével mozgó genetikai elem.",
+      "page": 10
+    },
+    {
+      "id": "core:Domesztikáció (transzpozonoké)",
+      "group": "core",
+      "term": "Domesztikáció (transzpozonoké)",
+      "definition": "Transzpozoneredetű szekvencia vagy fehérje gazdaszervezeti funkcióra történő evolúciós hasznosítása.",
+      "page": 10
+    },
+    {
+      "id": "core:Domén",
+      "group": "core",
+      "term": "Domén",
+      "definition": "A fehérje önállóan feltekeredő, saját funkciójú része.",
+      "page": 11
+    },
+    {
+      "id": "core:Domináns, recesszív",
+      "group": "core",
+      "term": "Domináns, recesszív",
+      "definition": "A domináns allél heterozigóta állapotban is megnyilvánul, a recesszív csak homozigótában (vagy hemizigótában).",
+      "page": 11
+    },
+    {
+      "id": "core:Effektor (primer, szekunder)",
+      "group": "core",
+      "term": "Effektor (primer, szekunder)",
+      "definition": "A jelátvitelben a receptor után aktiválódó enzim (primer), illetve a másodlagos hírvivő által aktivált fehérje (szekunder).",
+      "page": 11
+    },
+    {
+      "id": "core:Efflux",
+      "group": "core",
+      "term": "Efflux",
+      "definition": "Anyagok, például antibiotikumok aktív eltávolítása a sejtből.",
+      "page": 11
+    },
+    {
+      "id": "core:Egyszerű diffúzió",
+      "group": "core",
+      "term": "Egyszerű diffúzió",
+      "definition": "Kis, apoláris molekulák spontán átjutása a membránon, a koncentrációgradiens mentén.",
+      "page": 11
+    },
+    {
+      "id": "core:Elektrokémiai gradiens",
+      "group": "core",
+      "term": "Elektrokémiai gradiens",
+      "definition": "Egy ion koncentrációkülönbségéből és membránpotenciálból származó összesített hajtóerő.",
+      "page": 11
+    },
+    {
+      "id": "core:Elektronegativitás",
+      "group": "core",
+      "term": "Elektronegativitás",
+      "definition": "Az atom elektronvonzó képessége egy kémiai kötésben; különbsége a kötés polaritását befolyásolja.",
+      "page": 11
+    },
+    {
+      "id": "core:Elsődleges és másodlagos aktív transzport",
+      "group": "core",
+      "term": "Elsődleges és másodlagos aktív transzport",
+      "definition": "Az elsődleges közvetlen energiaforrást, a másodlagos egy másik ion elektrokémiai gradiensét használja.",
+      "page": 11
+    },
+    {
+      "id": "core:Elsődleges és másodlagos válaszgének",
+      "group": "core",
+      "term": "Elsődleges és másodlagos válaszgének",
+      "definition": "Az elsődlegeseket a jel közvetlenül kapcsolja be, a másodlagosokat az elsődleges gének termékei.",
+      "page": 11
+    },
+    {
+      "id": "core:Endémia",
+      "group": "core",
+      "term": "Endémia",
+      "definition": "Egy betegség egy területen folyamatosan, viszonylag állandó gyakorisággal van jelen.",
+      "page": 11
+    },
+    {
+      "id": "core:Endocitózis",
+      "group": "core",
+      "term": "Endocitózis",
+      "definition": "Anyagfelvétel a sejtmembrán betűrődésével és lefűződő vezikulummal (pinocitózis, fagocitózis, receptor-mediált endocitózis).",
+      "page": 11
+    },
+    {
+      "id": "core:Endogén virális elem (EVE)",
+      "group": "core",
+      "term": "Endogén virális elem (EVE)",
+      "definition": "Ősi vírusfertőzésből a gazda örökítőanyagába beépült, öröklődő víruseredetű szekvencia.",
+      "page": 11
+    },
+    {
+      "id": "core:Endokrin kommunikáció",
+      "group": "core",
+      "term": "Endokrin kommunikáció",
+      "definition": "A hormon a vérárammal jut el távoli célsejtekhez.",
+      "page": 11
+    },
+    {
+      "id": "core:Endomembránrendszer",
+      "group": "core",
+      "term": "Endomembránrendszer",
+      "definition": "Az ER, a Golgi, a transzportvezikulumok és a lizoszómák összefüggő rendszere.",
+      "page": 12
+    },
+    {
+      "id": "core:Endoplazmatikus retikulum (ER)",
+      "group": "core",
+      "term": "Endoplazmatikus retikulum (ER)",
+      "definition": "Membránhálózat: a durva ER fehérjéket szintetizál és érlel, a sima ER lipideket, méregtelenít és Ca²+-ot raktároz.",
+      "page": 12
+    },
+    {
+      "id": "core:Endospóra",
+      "group": "core",
+      "term": "Endospóra",
+      "definition": "Egyes baktériumok rendkívül ellenálló, nyugalmi túlélő formája; nem szaporodási forma.",
+      "page": 12
+    },
+    {
+      "id": "core:Endoszimbiózis",
+      "group": "core",
+      "term": "Endoszimbiózis",
+      "definition": "Egy sejt egy másikat bekebelezve tartósan együtt él vele; így keletkezett a mitokondrium és a kloroplasztisz.",
+      "page": 12
+    },
+    {
+      "id": "core:Endoszóma",
+      "group": "core",
+      "term": "Endoszóma",
+      "definition": "Endocitózisból származó membránkompartment, amely felvett anyagokat válogat és továbbít.",
+      "page": 12
+    },
+    {
+      "id": "core:Endotoxin",
+      "group": "core",
+      "term": "Endotoxin",
+      "definition": "A Gram-negatív baktériumok LPS-e, amelynek toxikus része a lipid A.",
+      "page": 12
+    },
+    {
+      "id": "core:Enhanszer",
+      "group": "core",
+      "term": "Enhanszer",
+      "definition": "Szabályozó DNS-szakasz, amely akár távolról is fokozza egy gén átírását.",
+      "page": 12
+    },
+    {
+      "id": "core:Enzim",
+      "group": "core",
+      "term": "Enzim",
+      "definition": "Biológiai katalizátor, amely csökkenti az aktivációs energiát, és maga változatlan marad.",
+      "page": 12
+    },
+    {
+      "id": "core:Enzim–szubsztrát komplex",
+      "group": "core",
+      "term": "Enzim–szubsztrát komplex",
+      "definition": "Az enzimhez átmenetileg kapcsolódott szubsztrát állapota a katalízis során.",
+      "page": 12
+    },
+    {
+      "id": "core:Epidemiológiai háromszög",
+      "group": "core",
+      "term": "Epidemiológiai háromszög",
+      "definition": "A fertőző betegség kialakulásának három tényezője: kórokozó, gazdaszervezet, környezet.",
+      "page": 12
+    },
+    {
+      "id": "core:Epidémia",
+      "group": "core",
+      "term": "Epidémia",
+      "definition": "Járvány: egy betegség a vártnál lényegesen gyakrabban fordul elő egy területen.",
+      "page": 12
+    },
+    {
+      "id": "core:Epigenetikai sejtemlékezet",
+      "group": "core",
+      "term": "Epigenetikai sejtemlékezet",
+      "definition": "Sejtosztódáson át fennmaradó génexpressziós állapot epigenetikai mechanizmusok révén.",
+      "page": 12
+    },
+    {
+      "id": "core:Epigenomszerkesztés (dCas9)",
+      "group": "core",
+      "term": "Epigenomszerkesztés (dCas9)",
+      "definition": "Katalitikusan inaktív Cas9-hez kapcsolt szabályozó enzimekkel célzott epigenetikai módosítás hozható létre.",
+      "page": 12
+    },
+    {
+      "id": "core:Episzóma",
+      "group": "core",
+      "term": "Episzóma",
+      "definition": "A kromoszómától elkülönülten fennmaradó, gyakran körkörös DNS-molekula a sejtben.",
+      "page": 12
+    },
+    {
+      "id": "core:Epitranszkriptom / epitranszkriptomika",
+      "group": "core",
+      "term": "Epitranszkriptom / epitranszkriptomika",
+      "definition": "Az RNS-ek kémiai módosításainak összessége, illetve ezek vizsgálata.",
+      "page": 12
+    },
+    {
+      "id": "core:ER-stressz és UPR (kitekeredett fehérjékre adott válasz)",
+      "group": "core",
+      "term": "ER-stressz és UPR (kitekeredett fehérjékre adott válasz)",
+      "definition": "Hibásan feltekeredett fehérjék ER-beli felhalmozódása aktiválja a fehérjeérési kapacitást helyreállító UPR-t.",
+      "page": 13
+    },
+    {
+      "id": "core:Esszenciális aminosav",
+      "group": "core",
+      "term": "Esszenciális aminosav",
+      "definition": "Olyan aminosav, amelyet az ember nem termel elegendő mennyiségben, ezért táplálékkal kell bevinni.",
+      "page": 13
+    },
+    {
+      "id": "core:Eu- és heterokromatin",
+      "group": "core",
+      "term": "Eu- és heterokromatin",
+      "definition": "Az eukromatin laza és többnyire aktív, a heterokromatin tömör és csendes kromatin.",
+      "page": 13
+    },
+    {
+      "id": "core:Evolúció",
+      "group": "core",
+      "term": "Evolúció",
+      "definition": "Az élőlények populációinak öröklődő változása nemzedékek során.",
+      "page": 13
+    },
+    {
+      "id": "core:Evo-devo",
+      "group": "core",
+      "term": "Evo-devo",
+      "definition": "Az evolúció és az egyedfejlődés kapcsolatát vizsgáló terület.",
+      "page": 13
+    },
+    {
+      "id": "core:Exocitózis",
+      "group": "core",
+      "term": "Exocitózis",
+      "definition": "Vezikulum tartalmának kiürítése a sejten kívülre a membránnal való fúzió révén (konstitutív vagy szabályozott).",
+      "page": 13
+    },
+    {
+      "id": "core:Exon, intron",
+      "group": "core",
+      "term": "Exon, intron",
+      "definition": "Az exon az érett RNS-ben megmaradó szakasz, az intron a splicing során kivágódó szakasz.",
+      "page": 13
+    },
+    {
+      "id": "core:Expresszivitás",
+      "group": "core",
+      "term": "Expresszivitás",
+      "definition": "Egy genotípus megnyilvánulásának mértéke, súlyossága egyénenként.",
+      "page": 13
+    },
+    {
+      "id": "core:Extracelluláris mátrix (ECM)",
+      "group": "core",
+      "term": "Extracelluláris mátrix (ECM)",
+      "definition": "A sejtek közötti fehérjék és poliszacharidok hálózata, amely mechanikai és jelátviteli feladatokat lát el.",
+      "page": 13
+    },
+    {
+      "id": "core:Észterkötés",
+      "group": "core",
+      "term": "Észterkötés",
+      "definition": "Karbonsav és alkohol reakciójával létrejövő kovalens kötés, például a trigliceridekben.",
+      "page": 13
+    },
+    {
+      "id": "core:Facilitált diffúzió",
+      "group": "core",
+      "term": "Facilitált diffúzió",
+      "definition": "Anyagszállítás a gradiens mentén, csatorna vagy transzporter segítségével, energia nélkül.",
+      "page": 13
+    },
+    {
+      "id": "core:Fagocitózis",
+      "group": "core",
+      "term": "Fagocitózis",
+      "definition": "Nagy részecskék (kórokozók, sejttörmelék) bekebelezése.",
+      "page": 13
+    },
+    {
+      "id": "core:Fehérje szerkezeti szintjei",
+      "group": "core",
+      "term": "Fehérje szerkezeti szintjei",
+      "definition": "Elsődleges: aminosavsorrend; másodlagos: α-hélix, β-lemez; harmadlagos: teljes térszerkezet; negyedleges: alegységek kapcsolódása.",
+      "page": 13
+    },
+    {
+      "id": "core:Fehérjék célba juttatása (protein targeting)",
+      "group": "core",
+      "term": "Fehérjék célba juttatása (protein targeting)",
+      "definition": "A fehérjék szignáljai által irányított szállítás a megfelelő sejtbeli helyre.",
+      "page": 14
+    },
+    {
+      "id": "core:Felület–térfogat arány",
+      "group": "core",
+      "term": "Felület–térfogat arány",
+      "definition": "A kis sejtméret nagy relatív felszínt biztosít, ami elősegíti az anyagcserét.",
+      "page": 14
+    },
+    {
+      "id": "core:Fenotípus",
+      "group": "core",
+      "term": "Fenotípus",
+      "definition": "Az egyed megfigyelhető tulajdonságai.",
+      "page": 14
+    },
+    {
+      "id": "core:Fermentáció (erjesztés)",
+      "group": "core",
+      "term": "Fermentáció (erjesztés)",
+      "definition": "Külső végső elektronakceptort nem igénylő energiatermelő folyamat.",
+      "page": 14
+    },
+    {
+      "id": "core:Feromon",
+      "group": "core",
+      "term": "Feromon",
+      "definition": "Egyedek közötti kémiai jelzőanyag, amely azonos faj egyedeinek viselkedését vagy fiziológiáját befolyásolja.",
+      "page": 14
+    },
+    {
+      "id": "core:Fertilitási (F) plazmid",
+      "group": "core",
+      "term": "Fertilitási (F) plazmid",
+      "definition": "Konjugációs plazmid, amely a pilus kialakításához és a DNS-átadáshoz szükséges géneket hordozza (F+ sejtből F- sejtbe).",
+      "page": 14
+    },
+    {
+      "id": "core:Fertilizáció",
+      "group": "core",
+      "term": "Fertilizáció",
+      "definition": "Megtermékenyítés; a zigóta centriólumát a spermium, a pericentrioláris anyagot a petesejt adja.",
+      "page": 14
+    },
+    {
+      "id": "core:Fimbria és konjugációs pilus",
+      "group": "core",
+      "term": "Fimbria és konjugációs pilus",
+      "definition": "A fimbria főként tapadást, a konjugációs pilus a DNS-átadáshoz szükséges sejtkapcsolatot segíti.",
+      "page": 14
+    },
+    {
+      "id": "core:Fisher–Muller-hatás",
+      "group": "core",
+      "term": "Fisher–Muller-hatás",
+      "definition": "Az ivaros szaporodás előnye: a különböző egyedekben keletkező előnyös mutációk egy vonalban egyesülhetnek.",
+      "page": 14
+    },
+    {
+      "id": "core:Fixáció",
+      "group": "core",
+      "term": "Fixáció",
+      "definition": "Egy allél gyakorisága a populációban eléri a 100%-ot.",
+      "page": 14
+    },
+    {
+      "id": "core:Fluid mozaik modell",
+      "group": "core",
+      "term": "Fluid mozaik modell",
+      "definition": "A membrán folyékony lipid kettősréteg, amelyben fehérjék oldalirányban mozoghatnak.",
+      "page": 14
+    },
+    {
+      "id": "core:Fokális adhézió",
+      "group": "core",
+      "term": "Fokális adhézió",
+      "definition": "Integrineken keresztüli sejt–mátrix kapcsolat, amely az aktinvázhoz és jelátviteli fehérjékhez kapcsolódik.",
+      "page": 14
+    },
+    {
+      "id": "core:Fomit",
+      "group": "core",
+      "term": "Fomit",
+      "definition": "Kórokozót közvetítő tárgy vagy felület.",
+      "page": 14
+    },
+    {
+      "id": "core:Foszfodiészter kötés, cukor–foszfát gerinc",
+      "group": "core",
+      "term": "Foszfodiészter kötés, cukor–foszfát gerinc",
+      "definition": "Két nukleotid cukoregységét foszfát révén összekapcsoló kötés, amely a nukleinsavlánc gerincét alkotja.",
+      "page": 14
+    },
+    {
+      "id": "core:Foszforilációs kaszkád",
+      "group": "core",
+      "term": "Foszforilációs kaszkád",
+      "definition": "Kinázok egymást sorban foszforilálják és aktiválják, ami erősíti a jelet.",
+      "page": 14
+    },
+    {
+      "id": "core:Fototróf és kemotróf",
+      "group": "core",
+      "term": "Fototróf és kemotróf",
+      "definition": "Fényből, illetve kémiai reakciókból energiát nyerő élőlény.",
+      "page": 15
+    },
+    {
+      "id": "core:Funkcióvesztő és funkciónyerő mutáció",
+      "group": "core",
+      "term": "Funkcióvesztő és funkciónyerő mutáció",
+      "definition": "Az előbbi csökkenti vagy megszünteti a géntermék működését, az utóbbi új vagy fokozott működést okoz.",
+      "page": 15
+    },
+    {
+      "id": "core:Független öröklődés törvénye",
+      "group": "core",
+      "term": "Független öröklődés törvénye",
+      "definition": "Különböző kromoszómán (vagy legalább 50 cM-re) lévő gének egymástól függetlenül kerülnek a gamétákba.",
+      "page": 15
+    },
+    {
+      "id": "core:Gap junction (réskapcsolat)",
+      "group": "core",
+      "term": "Gap junction (réskapcsolat)",
+      "definition": "Connexonokból álló csatorna, amelyen ionok és kis molekulák jutnak át szomszédos sejtek között.",
+      "page": 15
+    },
+    {
+      "id": "core:Gazdaváltás (spillover)",
+      "group": "core",
+      "term": "Gazdaváltás (spillover)",
+      "definition": "Kórokozó átjutása egy korábbi gazdafajból egy másik faj egyedeibe.",
+      "page": 15
+    },
+    {
+      "id": "core:GEF és GAP",
+      "group": "core",
+      "term": "GEF és GAP",
+      "definition": "A GEF a GDP-t GTP-re cseréli (bekapcsol), a GAP fokozza a GTP bontását (kikapcsol) a G-fehérjéken.",
+      "page": 15
+    },
+    {
+      "id": "core:Gélelektroforézis",
+      "group": "core",
+      "term": "Gélelektroforézis",
+      "definition": "Töltött makromolekulák (nukleinsavak, fehérjék) méret szerinti elválasztása gélben, elektromos térben.",
+      "page": 15
+    },
+    {
+      "id": "core:Generációs idő",
+      "group": "core",
+      "term": "Generációs idő",
+      "definition": "A populáció megduplázódásához szükséges idő.",
+      "page": 15
+    },
+    {
+      "id": "core:Genetikai diverzitás (heterozigozitás)",
+      "group": "core",
+      "term": "Genetikai diverzitás (heterozigozitás)",
+      "definition": "A populáció örökletes változatossága; a heterozigozitás az eltérő allélek együttes jelenlétét méri.",
+      "page": 15
+    },
+    {
+      "id": "core:Genetikai kód",
+      "group": "core",
+      "term": "Genetikai kód",
+      "definition": "A kodonok és aminosavak megfeleltetése: tripletekből álló, degenerált, nem átfedő, folyamatos, csaknem univerzális.",
+      "page": 15
+    },
+    {
+      "id": "core:Genetikai rekombináció",
+      "group": "core",
+      "term": "Genetikai rekombináció",
+      "definition": "Az allélok új kombinációinak kialakulása (crossing over, a homológok véletlenszerű szétválása).",
+      "page": 15
+    },
+    {
+      "id": "core:Genetikai sodródás",
+      "group": "core",
+      "term": "Genetikai sodródás",
+      "definition": "Allélgyakoriságok véletlenszerű ingadozása, különösen kis populációkban.",
+      "page": 15
+    },
+    {
+      "id": "core:Genomika",
+      "group": "core",
+      "term": "Genomika",
+      "definition": "Teljes genomok szerkezetének, működésének és evolúciójának vizsgálata.",
+      "page": 15
+    },
+    {
+      "id": "core:Genomikus instabilitás",
+      "group": "core",
+      "term": "Genomikus instabilitás",
+      "definition": "A genom fokozott hajlama mutációkra és kromoszómaeltérésekre; a daganatok jellemzője.",
+      "page": 15
+    },
+    {
+      "id": "core:Genomi imprinting",
+      "group": "core",
+      "term": "Genomi imprinting",
+      "definition": "Egyes gének csak az anyai vagy csak az apai alléljukról fejeződnek ki, szülői eredetű epigenetikai jel alapján.",
+      "page": 16
+    },
+    {
+      "id": "core:Genomplaszticitás",
+      "group": "core",
+      "term": "Genomplaszticitás",
+      "definition": "A genom szerkezetének és tartalmának evolúciós vagy sejtes változékonysága.",
+      "page": 16
+    },
+    {
+      "id": "core:Genotípus",
+      "group": "core",
+      "term": "Genotípus",
+      "definition": "Az egyed allélösszetétele egy adott génre vagy génekre.",
+      "page": 16
+    },
+    {
+      "id": "core:Gén",
+      "group": "core",
+      "term": "Gén",
+      "definition": "Az öröklődés egysége: funkcionális terméket (fehérjét vagy RNS-t) kódoló DNS-szakasz.",
+      "page": 16
+    },
+    {
+      "id": "core:Génexpresszió",
+      "group": "core",
+      "term": "Génexpresszió",
+      "definition": "A gén információjának működő RNS- vagy fehérjetermékké alakítása.",
+      "page": 16
+    },
+    {
+      "id": "core:Génfragmens",
+      "group": "core",
+      "term": "Génfragmens",
+      "definition": "Egy génből származó, nem feltétlenül teljes vagy működő DNS-szakasz.",
+      "page": 16
+    },
+    {
+      "id": "core:Glikokálix",
+      "group": "core",
+      "term": "Glikokálix",
+      "definition": "A sejtfelszín szénhidrátbevonata (glikoproteinek, glikolipidek).",
+      "page": 16
+    },
+    {
+      "id": "core:Glikozidos kötés",
+      "group": "core",
+      "term": "Glikozidos kötés",
+      "definition": "A cukor anomer szénatomján létrejövő kovalens kötés, amely például monoszacharidokat kapcsol össze.",
+      "page": 16
+    },
+    {
+      "id": "core:Glikoziláció",
+      "group": "core",
+      "term": "Glikoziláció",
+      "definition": "Cukorláncok kapcsolása fehérjékhez vagy lipidekhez (N- és O-glikoziláció).",
+      "page": 16
+    },
+    {
+      "id": "core:Golgi-készülék",
+      "group": "core",
+      "term": "Golgi-készülék",
+      "definition": "Membránzsákokból álló sejtszervecske, amely módosítja, válogatja és célba juttatja a fehérjéket.",
+      "page": 16
+    },
+    {
+      "id": "core:Gördülő gyűrű (σ) és théta (θ) replikáció",
+      "group": "core",
+      "term": "Gördülő gyűrű (σ) és théta (θ) replikáció",
+      "definition": "Körkörös vírusgenomok replikációs módjai; a gördülő gyűrű hosszú konkatamereket termel.",
+      "page": 16
+    },
+    {
+      "id": "core:Gram-festés",
+      "group": "core",
+      "term": "Gram-festés",
+      "definition": "A sejtburok eltérésein alapuló differenciáló festés; a Gram-pozitív sejtek lilák, a Gram-negatívak rózsaszínűek.",
+      "page": 16
+    },
+    {
+      "id": "core:Gram-pozitív és Gram-negatív baktérium",
+      "group": "core",
+      "term": "Gram-pozitív és Gram-negatív baktérium",
+      "definition": "Előbbire vastag peptidoglikánréteg, utóbbira vékony peptidoglikánréteg és LPS-tartalmú külső membrán jellemző.",
+      "page": 16
+    },
+    {
+      "id": "core:GU–AG szabály",
+      "group": "core",
+      "term": "GU–AG szabály",
+      "definition": "A legtöbb spliceoszomális intron 5’ vége GU, 3’ vége AG dinukleotiddal határolt.",
+      "page": 16
+    },
+    {
+      "id": "core:G-protein-kapcsolt receptor (GPCR)",
+      "group": "core",
+      "term": "G-protein-kapcsolt receptor (GPCR)",
+      "definition": "Hét transzmembrán szegmensű receptor, amely trimer G-fehérjét aktivál.",
+      "page": 16
+    },
+    {
+      "id": "core:G0 fázis",
+      "group": "core",
+      "term": "G0 fázis",
+      "definition": "A sejtciklusból kilépett, de aktívan működő állapot; nem nyugalmi állapot.",
+      "page": 17
+    },
+    {
+      "id": "core:G1, S, G2, M fázis",
+      "group": "core",
+      "term": "G1, S, G2, M fázis",
+      "definition": "A sejtciklus szakaszai: növekedés, DNS-replikáció, felkészülés az osztódásra, osztódás.",
+      "page": 17
+    },
+    {
+      "id": "core:Gyenge (leaky) szkennelés",
+      "group": "core",
+      "term": "Gyenge (leaky) szkennelés",
+      "definition": "A riboszóma egyes startkodonokat átugorva későbbi AUG-nál indíthatja a transzlációt.",
+      "page": 17
+    },
+    {
+      "id": "core:Gyűrűkromoszóma és izokromoszóma",
+      "group": "core",
+      "term": "Gyűrűkromoszóma és izokromoszóma",
+      "definition": "A gyűrűkromoszóma körkörös átrendeződés, az izokromoszóma két azonos kromoszómakart hordoz.",
+      "page": 17
+    },
+    {
+      "id": "core:Hajtű (szár–hurok) szerkezet",
+      "group": "core",
+      "term": "Hajtű (szár–hurok) szerkezet",
+      "definition": "Egy nukleinsavszál önmagával komplementer szakaszai által kialakított párosított szár és párosítatlan hurok.",
+      "page": 17
+    },
+    {
+      "id": "core:Hamilton-szabály",
+      "group": "core",
+      "term": "Hamilton-szabály",
+      "definition": "Az önzetlen viselkedés akkor terjed, ha rB > C (rokonsági fok × haszon > költség).",
+      "page": 17
+    },
+    {
+      "id": "core:Haploinszufficiencia",
+      "group": "core",
+      "term": "Haploinszufficiencia",
+      "definition": "Egy működő allél nem elég a normális fenotípushoz, ezért a funkcióvesztés domináns módon öröklődik.",
+      "page": 17
+    },
+    {
+      "id": "core:Hayflick-limit",
+      "group": "core",
+      "term": "Hayflick-limit",
+      "definition": "A testi sejtek korlátozott osztódási képessége, amelyet a telomerrövidülés szab meg.",
+      "page": 17
+    },
+    {
+      "id": "core:Hemidezmoszóma",
+      "group": "core",
+      "term": "Hemidezmoszóma",
+      "definition": "A hámsejtet az alaphártyához rögzítő, intermedier filamentumokhoz kapcsolt adhéziós szerkezet.",
+      "page": 17
+    },
+    {
+      "id": "core:Hemizigóta",
+      "group": "core",
+      "term": "Hemizigóta",
+      "definition": "Egy génnek csak egy példánya van jelen (pl. X-kromoszómás gének férfiban).",
+      "page": 17
+    },
+    {
+      "id": "core:Hershey–Chase-kísérlet",
+      "group": "core",
+      "term": "Hershey–Chase-kísérlet",
+      "definition": "Radioaktívan jelölt bakteriofágokkal kimutatta, hogy a DNS jut be a fertőzött baktériumba örökítőanyagként.",
+      "page": 17
+    },
+    {
+      "id": "core:Heterokrónia",
+      "group": "core",
+      "term": "Heterokrónia",
+      "definition": "Fejlődési folyamatok időzítésének vagy ütemének evolúciós változása.",
+      "page": 17
+    },
+    {
+      "id": "core:Heteroplazmia",
+      "group": "core",
+      "term": "Heteroplazmia",
+      "definition": "Ugyanabban a sejtben vagy egyénben többféle mtDNS-változat van jelen.",
+      "page": 17
+    },
+    {
+      "id": "core:Heterotópia",
+      "group": "core",
+      "term": "Heterotópia",
+      "definition": "Egy fejlődési folyamat térbeli helyének evolúciós megváltozása.",
+      "page": 17
+    },
+    {
+      "id": "core:Hibás párosodás javítása (MMR)",
+      "group": "core",
+      "term": "Hibás párosodás javítása (MMR)",
+      "definition": "A replikáció során tévesen beépült nukleotidok kijavítása.",
+      "page": 18
+    },
+    {
+      "id": "core:Hidrofób hatás",
+      "group": "core",
+      "term": "Hidrofób hatás",
+      "definition": "Az apoláris részek vízben összetömörülnek; a fehérjék feltekeredésének fő hajtóereje.",
+      "page": 18
+    },
+    {
+      "id": "core:Hidrogénkötés",
+      "group": "core",
+      "term": "Hidrogénkötés",
+      "definition": "Gyenge, irányított kölcsönhatás egy elektronegatív atomhoz kötött hidrogén és egy másik elektronegatív atom között.",
+      "page": 18
+    },
+    {
+      "id": "core:Hidrolízis és kondenzáció",
+      "group": "core",
+      "term": "Hidrolízis és kondenzáció",
+      "definition": "A hidrolízis víz felhasználásával bont kötést, a kondenzáció kötésképzés közben kis molekulát, gyakran vizet szabadít fel.",
+      "page": 18
+    },
+    {
+      "id": "core:Hidrotermális kürtő-hipotézis",
+      "group": "core",
+      "term": "Hidrotermális kürtő-hipotézis",
+      "definition": "Az élet eredetét a tengerfenék kémiai és energia-grádienseket biztosító hidrotermális rendszereihez köti.",
+      "page": 18
+    },
+    {
+      "id": "core:Hiperparazita",
+      "group": "core",
+      "term": "Hiperparazita",
+      "definition": "Olyan parazita, amely más parazitán élősködik.",
+      "page": 18
+    },
+    {
+      "id": "core:Homológ kromoszómák",
+      "group": "core",
+      "term": "Homológ kromoszómák",
+      "definition": "Azonos génsorrendű, apai és anyai eredetű kromoszómapár.",
+      "page": 18
+    },
+    {
+      "id": "core:Homológ rekombinációs javítás",
+      "group": "core",
+      "term": "Homológ rekombinációs javítás",
+      "definition": "DNS-kettősszál-törés helyreállítása homológ DNS-szekvencia templátként használatával.",
+      "page": 18
+    },
+    {
+      "id": "core:Homoplazmia",
+      "group": "core",
+      "term": "Homoplazmia",
+      "definition": "Egy sejt vagy egyed mitokondriális DNS-populációjában azonos variáns dominál vagy kizárólagosan van jelen.",
+      "page": 18
+    },
+    {
+      "id": "core:Homozigóta, heterozigóta",
+      "group": "core",
+      "term": "Homozigóta, heterozigóta",
+      "definition": "Egy génre két azonos, illetve két különböző allélt hordozó egyed.",
+      "page": 18
+    },
+    {
+      "id": "core:Horizontális géntranszfer",
+      "group": "core",
+      "term": "Horizontális géntranszfer",
+      "definition": "Gének átadása nem szülő–utód irányban (transzformáció, konjugáció, transzdukció).",
+      "page": 18
+    },
+    {
+      "id": "core:Hox-gének",
+      "group": "core",
+      "term": "Hox-gének",
+      "definition": "Egyedfejlődési szabályozó gének, amelyek a test elülső–hátulsó tengelye mentén határozzák meg a testtájakat; sorrendjük a klaszterben követi a kifejeződésük helyét (kolinearitás).",
+      "page": 18
+    },
+    {
+      "id": "core:Humán Genom Projekt (HGP)",
+      "group": "core",
+      "term": "Humán Genom Projekt (HGP)",
+      "definition": "Az emberi genom teljes szekvenciájának meghatározására indult nemzetközi program (1990–2003).",
+      "page": 18
+    },
+    {
+      "id": "core:Igen/nem és fokozatos válasz",
+      "group": "core",
+      "term": "Igen/nem és fokozatos válasz",
+      "definition": "A jelátvitel küszöb felett kapcsolószerű vagy a jel erősségével arányos sejtválaszt válthat ki.",
+      "page": 19
+    },
+    {
+      "id": "core:Ikerion",
+      "group": "core",
+      "term": "Ikerion",
+      "definition": "Olyan molekula, amelyen egyszerre van pozitív és negatív töltés (pl. aminosav semleges pH-n).",
+      "page": 19
+    },
+    {
+      "id": "core:Ikozaéderes és helikális szimmetria",
+      "group": "core",
+      "term": "Ikozaéderes és helikális szimmetria",
+      "definition": "Két gyakori kapszidszerveződési elv: húsz háromszöglapú poliéder, illetve spirális elrendeződés.",
+      "page": 19
+    },
+    {
+      "id": "core:Immunhisztokémia",
+      "group": "core",
+      "term": "Immunhisztokémia",
+      "definition": "Fehérjék (antigének) kimutatása szövetmetszetekben jelölt antitestekkel, jellemzően enzimes színreakcióval, a szöveti elhelyezkedés megőrzésével.",
+      "page": 19
+    },
+    {
+      "id": "core:Imprintingkontroll-régió (ICR)",
+      "group": "core",
+      "term": "Imprintingkontroll-régió (ICR)",
+      "definition": "Szülői eredettől függően metilált szabályozó DNS-régió, amely imprintált gének expresszióját irányítja.",
+      "page": 19
+    },
+    {
+      "id": "core:INDEL és kereteltolódás (frameshift)",
+      "group": "core",
+      "term": "INDEL és kereteltolódás (frameshift)",
+      "definition": "Nukleotidok beillesztése vagy kiesése, amely nem hárommal osztható változás esetén eltolja a leolvasási keretet.",
+      "page": 19
+    },
+    {
+      "id": "core:Indukált illeszkedés",
+      "group": "core",
+      "term": "Indukált illeszkedés",
+      "definition": "A szubsztrát kötődése során az enzim aktív helye alakot vált és ráilleszkedik.",
+      "page": 19
+    },
+    {
+      "id": "core:Induktor",
+      "group": "core",
+      "term": "Induktor",
+      "definition": "Kismolekula, amely a represszort inaktiválva bekapcsolja a gént (pl. allolaktóz a lac operonnál).",
+      "page": 19
+    },
+    {
+      "id": "core:Induktorkizárás",
+      "group": "core",
+      "term": "Induktorkizárás",
+      "definition": "Baktériumokban a kedvező szénforrás jelenléte gátolhatja más cukrok felvételét és hasznosítását.",
+      "page": 19
+    },
+    {
+      "id": "core:Iniciáció, elongáció, termináció (transzláció)",
+      "group": "core",
+      "term": "Iniciáció, elongáció, termináció (transzláció)",
+      "definition": "A fehérjeszintézis kezdete, a polipeptidlánc hosszabbítása és a stopkodonhoz kötött befejezése.",
+      "page": 19
+    },
+    {
+      "id": "core:Inszulátor",
+      "group": "core",
+      "term": "Inszulátor",
+      "definition": "Szabályozó DNS-elem, amely például elkülönítheti az enhanszer és promóter kölcsönhatását.",
+      "page": 19
+    },
+    {
+      "id": "core:Integráns és perifériás membránfehérje",
+      "group": "core",
+      "term": "Integráns és perifériás membránfehérje",
+      "definition": "Az integráns fehérje a lipidrétegbe ágyazódik, a perifériás lazábban kapcsolódik a membránfelszínhez.",
+      "page": 19
+    },
+    {
+      "id": "core:Interfázis",
+      "group": "core",
+      "term": "Interfázis",
+      "definition": "A sejtciklus G1-, S- és G2-fázisát magában foglaló, két mitózis közötti szakasz.",
+      "page": 19
+    },
+    {
+      "id": "core:Interferonrendszer",
+      "group": "core",
+      "term": "Interferonrendszer",
+      "definition": "Vírusfertőzésre adott citokinjelzés, amely antivirális gének expresszióját serkenti.",
+      "page": 19
+    },
+    {
+      "id": "core:Intermedier filamentum",
+      "group": "core",
+      "term": "Intermedier filamentum",
+      "definition": "Mechanikai stabilitást adó, kötélszerű sejtvázfilamentumok családja.",
+      "page": 19
+    },
+    {
+      "id": "core:Intermedier öröklődés (hiányos dominancia)",
+      "group": "core",
+      "term": "Intermedier öröklődés (hiányos dominancia)",
+      "definition": "A heterozigóta fenotípusa a két homozigóta fenotípusa között helyezkedik el.",
+      "page": 20
+    },
+    {
+      "id": "core:Inter- és transzgenerációs hatás",
+      "group": "core",
+      "term": "Inter- és transzgenerációs hatás",
+      "definition": "Az intergenerációs hatás közvetlenül érintett nemzedékekben jelentkezik, a transzgenerációs ezeken túl is fennmarad.",
+      "page": 20
+    },
+    {
+      "id": "core:Intragénikus rekombináció",
+      "group": "core",
+      "term": "Intragénikus rekombináció",
+      "definition": "Ugyanazon gén különböző helyei között bekövetkező genetikai szakaszcsere.",
+      "page": 20
+    },
+    {
+      "id": "core:Intronretenció",
+      "group": "core",
+      "term": "Intronretenció",
+      "definition": "Alternatív RNS-feldolgozás, amelyben egy intron megmarad az érett RNS-ben.",
+      "page": 20
+    },
+    {
+      "id": "core:Ioncsatorna",
+      "group": "core",
+      "term": "Ioncsatorna",
+      "definition": "Ionok gyors, passzív átjutását biztosító membránfehérje (feszültség-, ligand- vagy stresszvezérelt).",
+      "page": 20
+    },
+    {
+      "id": "core:Ionotróp és metabotróp receptor",
+      "group": "core",
+      "term": "Ionotróp és metabotróp receptor",
+      "definition": "Az ionotróp maga ioncsatorna, a metabotróp jelátviteli kaszkádon (pl. G-fehérjén) keresztül hat.",
+      "page": 20
+    },
+    {
+      "id": "core:IRES",
+      "group": "core",
+      "term": "IRES",
+      "definition": "Belső riboszóma-belépési hely, amely sapkától független transzlációindítást tesz lehetővé.",
+      "page": 20
+    },
+    {
+      "id": "core:Ismétlődés-expanzió és anticipáció",
+      "group": "core",
+      "term": "Ismétlődés-expanzió és anticipáció",
+      "definition": "Ismétlődő DNS-szakasz megnyúlása, amely egyes betegségekben korábbi vagy súlyosabb generációs megjelenéssel járhat.",
+      "page": 20
+    },
+    {
+      "id": "core:Ivari szelekció",
+      "group": "core",
+      "term": "Ivari szelekció",
+      "definition": "Szelekció a párzási és megtermékenyítési sikerre (párválasztás, versengés).",
+      "page": 20
+    },
+    {
+      "id": "core:Író–olvasó–törlő elv",
+      "group": "core",
+      "term": "Író–olvasó–törlő elv",
+      "definition": "Az epigenetikai jelöléseket létrehozó, felismerő és eltávolító fehérjék funkcionális rendszere.",
+      "page": 20
+    },
+    {
+      "id": "core:JAK–STAT jelút",
+      "group": "core",
+      "term": "JAK–STAT jelút",
+      "definition": "Citokinreceptorhoz kötött JAK-kináz foszforilálja a STAT-ot, amely a sejtmagban génátírást indít.",
+      "page": 20
+    },
+    {
+      "id": "core:Járványgörbe",
+      "group": "core",
+      "term": "Járványgörbe",
+      "definition": "Az új esetek időbeli eloszlását ábrázoló grafikon.",
+      "page": 20
+    },
+    {
+      "id": "core:Jeldivergencia és jelkonvergencia",
+      "group": "core",
+      "term": "Jeldivergencia és jelkonvergencia",
+      "definition": "Egy jel több útvonalra ágazhat, illetve több különböző jel közös célpontra futhat össze.",
+      "page": 20
+    },
+    {
+      "id": "core:Jelerősítés (amplifikáció)",
+      "group": "core",
+      "term": "Jelerősítés (amplifikáció)",
+      "definition": "Egyetlen receptoraktiváció sok downstream molekulát aktiválhat, felerősítve a sejtválaszt.",
+      "page": 21
+    },
+    {
+      "id": "core:Jelmoduláció",
+      "group": "core",
+      "term": "Jelmoduláció",
+      "definition": "Jelátviteli válasz erősségének, időtartamának vagy jellegének szabályozása.",
+      "page": 21
+    },
+    {
+      "id": "core:Juxtakrin hatás",
+      "group": "core",
+      "term": "Juxtakrin hatás",
+      "definition": "Jelátvitel közvetlen sejt–sejt érintkezéssel, membránhoz kötött ligandon keresztül.",
+      "page": 21
+    },
+    {
+      "id": "core:Kapcsolt transzkripció és transzláció",
+      "group": "core",
+      "term": "Kapcsolt transzkripció és transzláció",
+      "definition": "A transzláció már a bakteriális mRNS átírásának befejezése előtt megkezdődhet.",
+      "page": 21
+    },
+    {
+      "id": "core:Kapcsoltság",
+      "group": "core",
+      "term": "Kapcsoltság",
+      "definition": "Ugyanazon kromoszómán közel lévő gének együtt öröklődése.",
+      "page": 21
+    },
+    {
+      "id": "core:Kapszid",
+      "group": "core",
+      "term": "Kapszid",
+      "definition": "A vírus genomját védő fehérjeburok, kapszomerekből épül fel.",
+      "page": 21
+    },
+    {
+      "id": "core:Kapszomer",
+      "group": "core",
+      "term": "Kapszomer",
+      "definition": "A vírus kapszidjának ismétlődő, fehérjékből álló szerkezeti egysége.",
+      "page": 21
+    },
+    {
+      "id": "core:Kaszpázkaszkád (indító és végrehajtó kaszpázok)",
+      "group": "core",
+      "term": "Kaszpázkaszkád (indító és végrehajtó kaszpázok)",
+      "definition": "Az iniciátor kaszpázok aktiválják az effektor kaszpázokat, amelyek lebontják a sejt kulcsfehérjéit.",
+      "page": 21
+    },
+    {
+      "id": "core:Katabolitrepresszió",
+      "group": "core",
+      "term": "Katabolitrepresszió",
+      "definition": "Egy előnyben részesített tápanyag jelenléte visszaszorítja más tápanyagok hasznosításához szükséges gének expresszióját.",
+      "page": 21
+    },
+    {
+      "id": "core:Kemotaxis (RUN és TUMBLE)",
+      "group": "core",
+      "term": "Kemotaxis (RUN és TUMBLE)",
+      "definition": "Kémiai gradiensre adott mozgásválasz; az E. coli az egyenes úszás és a véletlen irányváltás arányát módosítja.",
+      "page": 21
+    },
+    {
+      "id": "core:Keresztfoszforiláció",
+      "group": "core",
+      "term": "Keresztfoszforiláció",
+      "definition": "Dimerizált receptorok vagy kinázok egymás aminosavmaradékait foszforilálják.",
+      "page": 21
+    },
+    {
+      "id": "core:Kereszthatás (cross-talk)",
+      "group": "core",
+      "term": "Kereszthatás (cross-talk)",
+      "definition": "Különböző jelutak kölcsönösen befolyásolják egymást.",
+      "page": 21
+    },
+    {
+      "id": "core:Kétkomponensű jelátviteli rendszer",
+      "group": "core",
+      "term": "Kétkomponensű jelátviteli rendszer",
+      "definition": "Szenzor hisztidin-kináz és válaszregulátor rendszere; a foszfát hisztidinről aszpartátra kerül.",
+      "page": 21
+    },
+    {
+      "id": "core:Kettéosztódás (bináris hasadás)",
+      "group": "core",
+      "term": "Kettéosztódás (bináris hasadás)",
+      "definition": "DNS-replikációt és kromoszóma-elkülönülést követő sejtosztódás, két utódsejt képződésével.",
+      "page": 21
+    },
+    {
+      "id": "core:Kettős hélix",
+      "group": "core",
+      "term": "Kettős hélix",
+      "definition": "A DNS szerkezete: két antiparallel, egymás köré csavarodó szál, belül párosodó bázisokkal.",
+      "page": 22
+    },
+    {
+      "id": "core:Keveredő öröklődés",
+      "group": "core",
+      "term": "Keveredő öröklődés",
+      "definition": "Történeti, téves modell, amely szerint a szülői örökítőanyag az utódban tartósan összeolvad.",
+      "page": 22
+    },
+    {
+      "id": "core:Kémiai mutagének (alkilező, interkaláló, bázisanalóg)",
+      "group": "core",
+      "term": "Kémiai mutagének (alkilező, interkaláló, bázisanalóg)",
+      "definition": "DNS-károsító anyagok, amelyek bázismódosítással, beékelődéssel vagy hibás bázisbeépüléssel okozhatnak mutációt.",
+      "page": 22
+    },
+    {
+      "id": "core:Kiegyensúlyozott kromoszóma-átrendeződés",
+      "group": "core",
+      "term": "Kiegyensúlyozott kromoszóma-átrendeződés",
+      "definition": "A kromoszómák szerkezeti átalakulása lényeges genetikai anyagnyereség vagy -vesztés nélkül.",
+      "page": 22
+    },
+    {
+      "id": "core:Kimérizmus",
+      "group": "core",
+      "term": "Kimérizmus",
+      "definition": "Egy egyedben két különböző zigótából származó sejtvonalak vannak.",
+      "page": 22
+    },
+    {
+      "id": "core:Kinázok és foszfatázok",
+      "group": "core",
+      "term": "Kinázok és foszfatázok",
+      "definition": "A kinázok foszfátot kapcsolnak a fehérjékre, a foszfatázok eltávolítják azt.",
+      "page": 22
+    },
+    {
+      "id": "core:Kinetokor",
+      "group": "core",
+      "term": "Kinetokor",
+      "definition": "A centromeren kialakuló fehérjekomplex, amelyhez az orsó mikrotubulusai kapcsolódnak.",
+      "page": 22
+    },
+    {
+      "id": "core:Kiralitás (L- és D-aminosavak)",
+      "group": "core",
+      "term": "Kiralitás (L- és D-aminosavak)",
+      "definition": "Az aminosavak tükörképi térizomériája; a riboszomális fehérjék többnyire L-aminosavakból állnak.",
+      "page": 22
+    },
+    {
+      "id": "core:Klonális (daganat)evolúció",
+      "group": "core",
+      "term": "Klonális (daganat)evolúció",
+      "definition": "Sejtvonalak öröklődő eltérések és szelekció révén történő változása egy daganatban.",
+      "page": 22
+    },
+    {
+      "id": "core:Klónozóplazmid (klónozóvektor)",
+      "group": "core",
+      "term": "Klónozóplazmid (klónozóvektor)",
+      "definition": "Mesterségesen kialakított plazmid replikációs origóval, szelekciós markerrel és klónozóhellyel, idegen DNS bevitelére és sokszorosítására.",
+      "page": 22
+    },
+    {
+      "id": "core:Kloroplasztisz és fotoszintézis",
+      "group": "core",
+      "term": "Kloroplasztisz és fotoszintézis",
+      "definition": "A kloroplasztisz a növényi és algasejtek fotoszintézist végző plasztisza, amely fényenergiával szerves anyagot állít elő.",
+      "page": 22
+    },
+    {
+      "id": "core:Koaktivátor és korepresszor",
+      "group": "core",
+      "term": "Koaktivátor és korepresszor",
+      "definition": "DNS-hez kötött faktorokkal együttműködő fehérjék, amelyek fokozzák vagy csökkentik a transzkripciót.",
+      "page": 22
+    },
+    {
+      "id": "core:Kodominancia",
+      "group": "core",
+      "term": "Kodominancia",
+      "definition": "Heterozigótában mindkét allél teljes mértékben megnyilvánul (pl. AB vércsoport).",
+      "page": 22
+    },
+    {
+      "id": "core:Kodon",
+      "group": "core",
+      "term": "Kodon",
+      "definition": "Az mRNS három nukleotidja, amely egy aminosavat vagy stopjelet kódol.",
+      "page": 22
+    },
+    {
+      "id": "core:Koevolúció",
+      "group": "core",
+      "term": "Koevolúció",
+      "definition": "Egymással kölcsönhatásban álló fajok kölcsönös evolúciós változása.",
+      "page": 22
+    },
+    {
+      "id": "core:Kofaktor és koenzim",
+      "group": "core",
+      "term": "Kofaktor és koenzim",
+      "definition": "Az enzim működéséhez szükséges nem fehérjetermészetű segédkomponens; a koenzim szerves kofaktor.",
+      "page": 23
+    },
+    {
+      "id": "core:Kohezin",
+      "group": "core",
+      "term": "Kohezin",
+      "definition": "A testvérkromatidákat az anafázisig összetartó fehérjekomplex.",
+      "page": 23
+    },
+    {
+      "id": "core:Koincidenciadetektor",
+      "group": "core",
+      "term": "Koincidenciadetektor",
+      "definition": "Olyan molekuláris rendszer, amely több jel egyidejű jelenlétére válaszol.",
+      "page": 23
+    },
+    {
+      "id": "core:Kolonizációs rezisztencia",
+      "group": "core",
+      "term": "Kolonizációs rezisztencia",
+      "definition": "A mikrobiota korlátozza a kórokozók megtelepedését és elszaporodását.",
+      "page": 23
+    },
+    {
+      "id": "core:Kompartmentalizáció",
+      "group": "core",
+      "term": "Kompartmentalizáció",
+      "definition": "A sejt membránnal határolt terekre tagolódása, amely elkülöníti a folyamatokat.",
+      "page": 23
+    },
+    {
+      "id": "core:Kompetitív gátlás",
+      "group": "core",
+      "term": "Kompetitív gátlás",
+      "definition": "Az inhibitor az aktív helyért versenyez a szubsztráttal (Km nő, Vmax változatlan).",
+      "page": 23
+    },
+    {
+      "id": "core:Komplementer bázispárosodás",
+      "group": "core",
+      "term": "Komplementer bázispárosodás",
+      "definition": "Specifikus hidrogénkötéseken alapuló bázispárosodás: DNS-ben A–T és G–C, RNS-ben gyakran A–U és G–C.",
+      "page": 23
+    },
+    {
+      "id": "core:Konjugáció és transzdukció",
+      "group": "core",
+      "term": "Konjugáció és transzdukció",
+      "definition": "Közvetlen sejtkapcsolattal, illetve bakteriofág közvetítésével történő genetikai anyagátadás.",
+      "page": 23
+    },
+    {
+      "id": "core:Konkatamer",
+      "group": "core",
+      "term": "Konkatamer",
+      "definition": "Egymáshoz kapcsolódó, ismétlődő genom- vagy DNS-egységekből álló hosszú molekula.",
+      "page": 23
+    },
+    {
+      "id": "core:Konstitutív és fakultatív heterokromatin",
+      "group": "core",
+      "term": "Konstitutív és fakultatív heterokromatin",
+      "definition": "A konstitutív heterokromatin tartósan tömör, a fakultatív sejttípustól és állapottól függően változhat.",
+      "page": 23
+    },
+    {
+      "id": "core:Kontraktilis gyűrű",
+      "group": "core",
+      "term": "Kontraktilis gyűrű",
+      "definition": "Aktin–miozin gyűrű, amely a citokinézis során kettéfűzi a sejtet.",
+      "page": 23
+    },
+    {
+      "id": "core:Konvergens evolúció",
+      "group": "core",
+      "term": "Konvergens evolúció",
+      "definition": "Független leszármazási vonalakban hasonló tulajdonságok alakulnak ki.",
+      "page": 23
+    },
+    {
+      "id": "core:Kooperativitás",
+      "group": "core",
+      "term": "Kooperativitás",
+      "definition": "Egy alegység ligandkötése megkönnyíti a többi alegység kötését (pl. hemoglobin–O₂).",
+      "page": 23
+    },
+    {
+      "id": "core:Kornberg-féle in vitro DNS-szintézis",
+      "group": "core",
+      "term": "Kornberg-féle in vitro DNS-szintézis",
+      "definition": "Tisztított DNS-polimerázzal demonstrálta a DNS templátfüggő szintézisét sejten kívül.",
+      "page": 23
+    },
+    {
+      "id": "core:Kotranszport",
+      "group": "core",
+      "term": "Kotranszport",
+      "definition": "Két vagy több anyag összekapcsolt, közös transzporter által végzett szállítása.",
+      "page": 23
+    },
+    {
+      "id": "core:Kozak-szekvencia",
+      "group": "core",
+      "term": "Kozak-szekvencia",
+      "definition": "Eukarióta startkodon körüli nukleotidkörnyezet, amely befolyásolja a transzlációindítás hatékonyságát.",
+      "page": 23
+    },
+    {
+      "id": "core:Kódoló (szensz) szál és templátszál",
+      "group": "core",
+      "term": "Kódoló (szensz) szál és templátszál",
+      "definition": "A templátszálról íródik át az RNS; a kódoló szál sorrendje megegyezik az RNS-ével (T helyett U).",
+      "page": 24
+    },
+    {
+      "id": "core:Kölcsönös altruizmus",
+      "group": "core",
+      "term": "Kölcsönös altruizmus",
+      "definition": "Nem rokonok közötti, viszonzáson alapuló együttműködés.",
+      "page": 24
+    },
+    {
+      "id": "core:Köpenyfehérjék és vezikulumtípusok (COPI, COPII, klatrin)",
+      "group": "core",
+      "term": "Köpenyfehérjék és vezikulumtípusok (COPI, COPII, klatrin)",
+      "definition": "A köpenyfehérjék segítik a különböző útvonalakon szállító vezikulumok kialakulását.",
+      "page": 24
+    },
+    {
+      "id": "core:Középtest (midbody)",
+      "group": "core",
+      "term": "Középtest (midbody)",
+      "definition": "A citokinézis végén az utódsejtek közötti hídban kialakuló szerkezet, amely segíti a végső szétválást.",
+      "page": 24
+    },
+    {
+      "id": "core:Köztes gazda",
+      "group": "core",
+      "term": "Köztes gazda",
+      "definition": "Olyan gazdafaj, amely a kórokozó életciklusában vagy átadásában köztes szerepet játszik.",
+      "page": 24
+    },
+    {
+      "id": "core:Közvetett védelem",
+      "group": "core",
+      "term": "Közvetett védelem",
+      "definition": "A fertőzés terjedésének csökkenése révén nem immunizált személyek is részesülhetnek védelemben.",
+      "page": 24
+    },
+    {
+      "id": "core:Kriszták és mitokondriális mátrix",
+      "group": "core",
+      "term": "Kriszták és mitokondriális mátrix",
+      "definition": "A kriszták a belső membrán betüremkedései, a mátrix pedig a belső membrán által körülzárt tér.",
+      "page": 24
+    },
+    {
+      "id": "core:Kromatin",
+      "group": "core",
+      "term": "Kromatin",
+      "definition": "A DNS és a hozzá kötődő fehérjék (főként hisztonok) komplexe.",
+      "page": 24
+    },
+    {
+      "id": "core:Kromatinátalakító komplex",
+      "group": "core",
+      "term": "Kromatinátalakító komplex",
+      "definition": "ATP-felhasználással nukleoszómákat mozgató vagy eltávolító fehérjekomplex.",
+      "page": 24
+    },
+    {
+      "id": "core:Kromatinszerveződési szintek (30 nm-es rost, hurok)",
+      "group": "core",
+      "term": "Kromatinszerveződési szintek (30 nm-es rost, hurok)",
+      "definition": "A kromatin nukleoszómákból és hurkokból álló térbeli szerveződése; az egységes 30 nm-es rost nem általános.",
+      "page": 24
+    },
+    {
+      "id": "core:Kromoszóma-kondenzáció",
+      "group": "core",
+      "term": "Kromoszóma-kondenzáció",
+      "definition": "A kromatin mitózisban vagy meiózisban tömörebb kromoszómaszerkezetbe rendeződése.",
+      "page": 24
+    },
+    {
+      "id": "core:K-stratégia és r-stratégia",
+      "group": "core",
+      "term": "K-stratégia és r-stratégia",
+      "definition": "Kevés utód nagy befektetéssel, illetve sok utód kis befektetéssel.",
+      "page": 24
+    },
+    {
+      "id": "core:Lac operon",
+      "group": "core",
+      "term": "Lac operon",
+      "definition": "A laktózhasznosítás génjeinek (lacZ, lacY, lacA) közös szabályozása allolaktóz és glükóz függvényében.",
+      "page": 24
+    },
+    {
+      "id": "core:Lamarckizmus (szerzett tulajdonságok öröklődése)",
+      "group": "core",
+      "term": "Lamarckizmus (szerzett tulajdonságok öröklődése)",
+      "definition": "A szerzett tulajdonságok utódokra való átörökítését általános evolúciós elvként tételező történeti elképzelés.",
+      "page": 24
+    },
+    {
+      "id": "core:Lappangási idő",
+      "group": "core",
+      "term": "Lappangási idő",
+      "definition": "A fertőződés és a tünetek megjelenése közti idő.",
+      "page": 25
+    },
+    {
+      "id": "core:Lasszó (lariát)",
+      "group": "core",
+      "term": "Lasszó (lariát)",
+      "definition": "A splicing során az intronból képződő hurokszerű, 2’–5’ kötéssel elágazó RNS-közti termék.",
+      "page": 25
+    },
+    {
+      "id": "core:Laterális diffúzió",
+      "group": "core",
+      "term": "Laterális diffúzió",
+      "definition": "Molekulák oldalirányú mozgása a membrán síkjában.",
+      "page": 25
+    },
+    {
+      "id": "core:Látens fertőzés",
+      "group": "core",
+      "term": "Látens fertőzés",
+      "definition": "A vírus a sejtben nyugvó állapotban marad, és később újraaktiválódhat.",
+      "page": 25
+    },
+    {
+      "id": "core:Leolvasási keret",
+      "group": "core",
+      "term": "Leolvasási keret",
+      "definition": "A kodonok olvasási kerete, amelyet a startkodon jelöl ki.",
+      "page": 25
+    },
+    {
+      "id": "core:Ligand",
+      "group": "core",
+      "term": "Ligand",
+      "definition": "Receptorhoz specifikusan kötődő molekula.",
+      "page": 25
+    },
+    {
+      "id": "core:LINE",
+      "group": "core",
+      "term": "LINE",
+      "definition": "Hosszú, önállóan mozogni képes nem-LTR retrotranszpozon (pl. LINE-1).",
+      "page": 25
+    },
+    {
+      "id": "core:Linker DNS",
+      "group": "core",
+      "term": "Linker DNS",
+      "definition": "A nukleoszómák között elhelyezkedő DNS-szakasz.",
+      "page": 25
+    },
+    {
+      "id": "core:Lipid kettősréteg",
+      "group": "core",
+      "term": "Lipid kettősréteg",
+      "definition": "Amfipatikus lipidek két egymás felé forduló hidrofób rétegből álló membránszerkezete.",
+      "page": 25
+    },
+    {
+      "id": "core:Lipid raft",
+      "group": "core",
+      "term": "Lipid raft",
+      "definition": "Koleszterinben és szfingolipidekben gazdag, dinamikus membránmikrodomén.",
+      "page": 25
+    },
+    {
+      "id": "core:Lítikus és lizogén ciklus",
+      "group": "core",
+      "term": "Lítikus és lizogén ciklus",
+      "definition": "A lítikus ciklus új fágok képződésével és lízissel jár; lizogéniában a temperált fág genomja tartósan fennmarad, és később aktiválódhat.",
+      "page": 25
+    },
+    {
+      "id": "core:Lizogén konverzió",
+      "group": "core",
+      "term": "Lizogén konverzió",
+      "definition": "A profág génjei új bakteriális tulajdonságot, például toxintermelést biztosítanak.",
+      "page": 25
+    },
+    {
+      "id": "core:Lizoszóma",
+      "group": "core",
+      "term": "Lizoszóma",
+      "definition": "Savas belsejű, hidrolitikus enzimeket tartalmazó lebontó sejtszervecske.",
+      "page": 25
+    },
+    {
+      "id": "core:Logisztikus növekedés (r és K)",
+      "group": "core",
+      "term": "Logisztikus növekedés (r és K)",
+      "definition": "A populáció növekedése a környezet eltartóképességéhez (K) közeledve lelassul; r a növekedési paraméter.",
+      "page": 25
+    },
+    {
+      "id": "core:Lókusz",
+      "group": "core",
+      "term": "Lókusz",
+      "definition": "Egy gén vagy DNS-szakasz meghatározott kromoszómabeli helye.",
+      "page": 25
+    },
+    {
+      "id": "core:Lókuszkontroll-régió (LCR)",
+      "group": "core",
+      "term": "Lókuszkontroll-régió (LCR)",
+      "definition": "Távoli szabályozó DNS-régió, amely több gén összehangolt és sejtspecifikus expresszióját segíti.",
+      "page": 26
+    },
+    {
+      "id": "core:LTR-retrotranszpozon és HERV",
+      "group": "core",
+      "term": "LTR-retrotranszpozon és HERV",
+      "definition": "Hosszú terminális ismétlődésekkel határolt retroelemek; a HERV-ek ősi retrovírus-fertőzések maradványai.",
+      "page": 26
+    },
+    {
+      "id": "core:LUCA",
+      "group": "core",
+      "term": "LUCA",
+      "definition": "A ma élő összes sejtes élőlény utolsó közös őse.",
+      "page": 26
+    },
+    {
+      "id": "core:Magpórus-komplex",
+      "group": "core",
+      "term": "Magpórus-komplex",
+      "definition": "A maghártyán át zajló szelektív makromolekula-szállítást szabályozó fehérjekomplex.",
+      "page": 26
+    },
+    {
+      "id": "core:Magpromóter (core promóter)",
+      "group": "core",
+      "term": "Magpromóter (core promóter)",
+      "definition": "A transzkripcióindítás alapapparátusának kötődését és starthelyét meghatározó promóterrégió.",
+      "page": 26
+    },
+    {
+      "id": "core:MAP-kináz-kaszkád",
+      "group": "core",
+      "term": "MAP-kináz-kaszkád",
+      "definition": "Három kináz (MAPKKK → MAPKK → MAPK) egymást aktiváló sora, a Ras után.",
+      "page": 26
+    },
+    {
+      "id": "core:Másodlagos endoszimbiózis (nukleomorf, apikoplasztisz)",
+      "group": "core",
+      "term": "Másodlagos endoszimbiózis (nukleomorf, apikoplasztisz)",
+      "definition": "Eukarióta sejt bekebelez egy másik fotoszintetizáló eukariótát, amelynek plasztisza vagy egyéb maradványa fennmaradhat.",
+      "page": 26
+    },
+    {
+      "id": "core:Másodlagos hírvivő",
+      "group": "core",
+      "term": "Másodlagos hírvivő",
+      "definition": "A receptoraktiváció után a sejtben képződő kis jelmolekula (pl. cAMP, Ca²+, IP₃, DAG).",
+      "page": 26
+    },
+    {
+      "id": "core:Mediátor-komplex",
+      "group": "core",
+      "term": "Mediátor-komplex",
+      "definition": "Az enhanszerekhez kötött aktivátorokat az RNS-polimeráz II-vel összekapcsoló fehérjekomplex.",
+      "page": 26
+    },
+    {
+      "id": "core:Meiotikus drive",
+      "group": "core",
+      "term": "Meiotikus drive",
+      "definition": "Önző genetikai elem, amely 50%-nál nagyobb arányban jut a gamétákba.",
+      "page": 26
+    },
+    {
+      "id": "core:Meiózis",
+      "group": "core",
+      "term": "Meiózis",
+      "definition": "Számfelező osztódás: egy diploid sejtből négy haploid sejt keletkezik (nőben egy petesejt).",
+      "page": 26
+    },
+    {
+      "id": "core:Membránpotenciál",
+      "group": "core",
+      "term": "Membránpotenciál",
+      "definition": "A membrán két oldala közötti elektromos potenciálkülönbség.",
+      "page": 26
+    },
+    {
+      "id": "core:Membránváz (kortikális aktin)",
+      "group": "core",
+      "term": "Membránváz (kortikális aktin)",
+      "definition": "A plazmamembrán alatti aktinháló, amely a sejt alakját és felszíni folyamatait szabályozza.",
+      "page": 26
+    },
+    {
+      "id": "core:Membrán-aszimmetria",
+      "group": "core",
+      "term": "Membrán-aszimmetria",
+      "definition": "A lipid kettősréteg két oldalának eltérő lipid- és fehérjeösszetétele.",
+      "page": 26
+    },
+    {
+      "id": "core:Memóriasejtek",
+      "group": "core",
+      "term": "Memóriasejtek",
+      "definition": "Hosszú életű immunsejtek, amelyek ismételt találkozáskor gyors választ adnak.",
+      "page": 27
+    },
+    {
+      "id": "core:Meselson–Stahl-kísérlet (konzervatív, diszperzív modell)",
+      "group": "core",
+      "term": "Meselson–Stahl-kísérlet (konzervatív, diszperzív modell)",
+      "definition": "Nitrogénizotópos jelöléssel igazolta a DNS szemikonzervatív replikációját az alternatív modellekkel szemben.",
+      "page": 27
+    },
+    {
+      "id": "core:Metafázis",
+      "group": "core",
+      "term": "Metafázis",
+      "definition": "A mitózis szakasza: a kétoldalról kapcsolódó kromoszómák az egyenlítői síkba rendeződnek.",
+      "page": 27
+    },
+    {
+      "id": "core:Metafázis ellenőrző pont (SAC)",
+      "group": "core",
+      "term": "Metafázis ellenőrző pont (SAC)",
+      "definition": "Az anafázist addig gátolja, amíg minden kromoszóma két oldalról nem kapcsolódik az orsóhoz.",
+      "page": 27
+    },
+    {
+      "id": "core:Metagenom",
+      "group": "core",
+      "term": "Metagenom",
+      "definition": "Egy közösség (pl. bélflóra) összes mikrobájának együttes genetikai anyaga.",
+      "page": 27
+    },
+    {
+      "id": "core:Metagenomika, metatranszkriptomika és metabolomika",
+      "group": "core",
+      "term": "Metagenomika, metatranszkriptomika és metabolomika",
+      "definition": "A közösség génkészletének, RNS-állományának, illetve a mintában jelen lévő metabolitoknak a vizsgálata.",
+      "page": 27
+    },
+    {
+      "id": "core:MIC (minimális gátló koncentráció)",
+      "group": "core",
+      "term": "MIC (minimális gátló koncentráció)",
+      "definition": "A látható növekedést meghatározott körülmények között gátló legkisebb antibiotikum-koncentráció.",
+      "page": 27
+    },
+    {
+      "id": "core:Michaelis–Menten-modell, Km és Vmax",
+      "group": "core",
+      "term": "Michaelis–Menten-modell, Km és Vmax",
+      "definition": "Az enzimsebesség szubsztrátfüggése; Vmax a maximális sebesség, Km az a szubsztrátkoncentráció, ahol a sebesség Vmax fele.",
+      "page": 27
+    },
+    {
+      "id": "core:Mikrobiom",
+      "group": "core",
+      "term": "Mikrobiom",
+      "definition": "Egy élőhely mikroorganizmusainak és azok genetikai állományának összessége.",
+      "page": 27
+    },
+    {
+      "id": "core:Mikrobiota",
+      "group": "core",
+      "term": "Mikrobiota",
+      "definition": "Egy élőhely élő mikroorganizmusainak közössége.",
+      "page": 27
+    },
+    {
+      "id": "core:Mikroprocesszor (Drosha–DGCR8)",
+      "group": "core",
+      "term": "Mikroprocesszor (Drosha–DGCR8)",
+      "definition": "A primer miRNS-ekből a sejtmagban pre-miRNS-t kivágó fehérjekomplex.",
+      "page": 27
+    },
+    {
+      "id": "core:MikroRNS (miRNS)",
+      "group": "core",
+      "term": "MikroRNS (miRNS)",
+      "definition": "Kb. 22 nukleotidos RNS, amely részleges párosodással gátolja cél-mRNS-ek transzlációját és csökkenti stabilitásukat.",
+      "page": 27
+    },
+    {
+      "id": "core:Mikroszatellit (STR)",
+      "group": "core",
+      "term": "Mikroszatellit (STR)",
+      "definition": "1–6 bázispáros egységek rövid tandemismétlődése.",
+      "page": 27
+    },
+    {
+      "id": "core:Mikrotubulus",
+      "group": "core",
+      "term": "Mikrotubulus",
+      "definition": "Tubulinból épülő, polarizált csőszerű sejtvázelem, amely szállítást és kromoszómamozgást segít.",
+      "page": 27
+    },
+    {
+      "id": "core:Mikrotubulus-szervező központ (MTOC)",
+      "group": "core",
+      "term": "Mikrotubulus-szervező központ (MTOC)",
+      "definition": "A mikrotubulusok kiindulási helye (centroszóma, alapi test).",
+      "page": 27
+    },
+    {
+      "id": "core:Miller–Urey-kísérlet",
+      "group": "core",
+      "term": "Miller–Urey-kísérlet",
+      "definition": "Egyszerű gázok és elektromos kisülés felhasználásával szerves molekulák abiotikus képződését mutatta be.",
+      "page": 28
+    },
+    {
+      "id": "core:Miniszatellit (VNTR)",
+      "group": "core",
+      "term": "Miniszatellit (VNTR)",
+      "definition": "Hosszabb egységek változó számú tandemismétlődése.",
+      "page": 28
+    },
+    {
+      "id": "core:Minőségkontroll az ER-ben",
+      "group": "core",
+      "term": "Minőségkontroll az ER-ben",
+      "definition": "A hibásan feltekeredett fehérjék felismerése, újrahajtogatása vagy lebontásra irányítása.",
+      "page": 28
+    },
+    {
+      "id": "core:Missense mutáció",
+      "group": "core",
+      "term": "Missense mutáció",
+      "definition": "Pontmutáció, amely aminosavcserét okoz.",
+      "page": 28
+    },
+    {
+      "id": "core:Mitokondriális genom (mtDNS)",
+      "group": "core",
+      "term": "Mitokondriális genom (mtDNS)",
+      "definition": "A mitokondrium saját, körkörös DNS-e; anyai ágon öröklődik.",
+      "page": 28
+    },
+    {
+      "id": "core:Mitokondriális öröklődés",
+      "group": "core",
+      "term": "Mitokondriális öröklődés",
+      "definition": "A mitokondriális genom emberben általában anyai ágon öröklődik.",
+      "page": 28
+    },
+    {
+      "id": "core:Mitokondrium",
+      "group": "core",
+      "term": "Mitokondrium",
+      "definition": "Kettős membránú sejtszervecske, amely az aerob ATP-termelés fontos helye.",
+      "page": 28
+    },
+    {
+      "id": "core:Mitotikus (osztódási) orsó",
+      "group": "core",
+      "term": "Mitotikus (osztódási) orsó",
+      "definition": "Mikrotubulusokból és kapcsolt fehérjékből felépülő apparátus, amely szétválasztja a kromoszómákat.",
+      "page": 28
+    },
+    {
+      "id": "core:Mitózis",
+      "group": "core",
+      "term": "Mitózis",
+      "definition": "Számtartó magosztódás: két, genetikailag azonos utódsejtmag keletkezik.",
+      "page": 28
+    },
+    {
+      "id": "core:Modellorganizmus",
+      "group": "core",
+      "term": "Modellorganizmus",
+      "definition": "Olyan élőlény, amelynek vizsgálata jól kezelhetően segít megérteni egy biológiai folyamatot.",
+      "page": 28
+    },
+    {
+      "id": "core:Modern szintézis",
+      "group": "core",
+      "term": "Modern szintézis",
+      "definition": "A darwini szelekció és a mendeli genetika eredményeit egyesítő evolúcióelméleti keret.",
+      "page": 28
+    },
+    {
+      "id": "core:Molekuláris kapcsoló",
+      "group": "core",
+      "term": "Molekuláris kapcsoló",
+      "definition": "Két állapot között váltó fehérje (pl. GTP/GDP-kötés vagy foszforiláció révén).",
+      "page": 28
+    },
+    {
+      "id": "core:Molekuláris óra",
+      "group": "core",
+      "term": "Molekuláris óra",
+      "definition": "Genetikai változások felhalmozódására épülő módszer evolúciós elválások idejének becslésére.",
+      "page": 28
+    },
+    {
+      "id": "core:Monomer (kis) G-fehérjék",
+      "group": "core",
+      "term": "Monomer (kis) G-fehérjék",
+      "definition": "Egy alegységből álló, GTP-kötéssel aktívvá váló molekuláris kapcsolók, például a Ras.",
+      "page": 28
+    },
+    {
+      "id": "core:Monoszómia, triszómia",
+      "group": "core",
+      "term": "Monoszómia, triszómia",
+      "definition": "Egy kromoszóma hiánya (2n–1), illetve többlete (2n+1).",
+      "page": 28
+    },
+    {
+      "id": "core:Morfogén",
+      "group": "core",
+      "term": "Morfogén",
+      "definition": "Koncentrációgradiensével a sejtek fejlődési sorsát meghatározó jelmolekula.",
+      "page": 28
+    },
+    {
+      "id": "core:Motorfehérjék és a filamentumok polaritása (+/– vég)",
+      "group": "core",
+      "term": "Motorfehérjék és a filamentumok polaritása (+/– vég)",
+      "definition": "Az aktin- és mikrotubulusmotorok ATP-t használva gyakran meghatározott polaritású filamentumvég felé mozognak.",
+      "page": 29
+    },
+    {
+      "id": "core:Mozaikosság",
+      "group": "core",
+      "term": "Mozaikosság",
+      "definition": "Egy zigótából származó egyedben genetikailag eltérő sejtvonalak vannak.",
+      "page": 29
+    },
+    {
+      "id": "core:Módosított centrális dogma",
+      "group": "core",
+      "term": "Módosított centrális dogma",
+      "definition": "A genetikai információ átadásában a DNS→RNS→fehérje út mellett RNS→RNS és RNS→DNS folyamatok is előfordulnak.",
+      "page": 29
+    },
+    {
+      "id": "core:Módosító gének",
+      "group": "core",
+      "term": "Módosító gének",
+      "definition": "Más gének által meghatározott fenotípus erősségét vagy megjelenését befolyásoló gének.",
+      "page": 29
+    },
+    {
+      "id": "core:MPF (M-fázis promótáló faktor)",
+      "group": "core",
+      "term": "MPF (M-fázis promótáló faktor)",
+      "definition": "A cdk1 + ciklin B komplex, amely a mitózis kezdeti eseményeit váltja ki.",
+      "page": 29
+    },
+    {
+      "id": "core:mRNS-lokalizáció és lokális transzláció",
+      "group": "core",
+      "term": "mRNS-lokalizáció és lokális transzláció",
+      "definition": "Az mRNS sejten belüli célba juttatása, majd helyben történő fehérjeszintézise.",
+      "page": 29
+    },
+    {
+      "id": "core:mRNS-vakcina",
+      "group": "core",
+      "term": "mRNS-vakcina",
+      "definition": "A kórokozó fehérjéjét kódoló mRNS-t tartalmazó vakcina; a sejtek maguk állítják elő az antigént.",
+      "page": 29
+    },
+    {
+      "id": "core:Multifaktoriális (poligénes) öröklődés",
+      "group": "core",
+      "term": "Multifaktoriális (poligénes) öröklődés",
+      "definition": "A jelleg kialakításában sok gén és környezeti tényező együtt vesz részt.",
+      "page": 29
+    },
+    {
+      "id": "core:Mutáció",
+      "group": "core",
+      "term": "Mutáció",
+      "definition": "A DNS-szekvencia öröklődő megváltozása (szomatikus vagy csíravonalbeli).",
+      "page": 29
+    },
+    {
+      "id": "core:Mutációs hotspot és coldspot",
+      "group": "core",
+      "term": "Mutációs hotspot és coldspot",
+      "definition": "A genom olyan régiói, ahol a mutációk előfordulása különösen gyakori, illetve ritka.",
+      "page": 29
+    },
+    {
+      "id": "core:Nagy és kis árok",
+      "group": "core",
+      "term": "Nagy és kis árok",
+      "definition": "A DNS kettős hélixének eltérő szélességű felszíni barázdái, ahol fehérjék bázisinformációt ismerhetnek fel.",
+      "page": 29
+    },
+    {
+      "id": "core:Negatív és pozitív szabályozás; indukálhatóság és represszibilitás",
+      "group": "core",
+      "term": "Negatív és pozitív szabályozás; indukálhatóság és represszibilitás",
+      "definition": "A génátírás gátlással vagy serkentéssel, illetve külső jelre történő bekapcsolással vagy elnyomással szabályozható.",
+      "page": 29
+    },
+    {
+      "id": "core:Negatív és pozitív visszacsatolás",
+      "group": "core",
+      "term": "Negatív és pozitív visszacsatolás",
+      "definition": "A folyamat terméke gátolja, illetve erősíti saját képződését.",
+      "page": 29
+    },
+    {
+      "id": "core:Nemkompetitív gátlás",
+      "group": "core",
+      "term": "Nemkompetitív gátlás",
+      "definition": "A tiszta nemkompetitív inhibitor csökkenti a Vmax-ot, miközben a Km változatlan marad.",
+      "page": 30
+    },
+    {
+      "id": "core:Nem homológ végösszekapcsolás (NHEJ)",
+      "group": "core",
+      "term": "Nem homológ végösszekapcsolás (NHEJ)",
+      "definition": "DNS-kettősszál-törések végeinek közvetlen összekapcsolása, jelentős homológiaigény nélkül.",
+      "page": 30
+    },
+    {
+      "id": "core:Neofunkcionalizáció és szubfunkcionalizáció",
+      "group": "core",
+      "term": "Neofunkcionalizáció és szubfunkcionalizáció",
+      "definition": "Génkettőződés után az egyik kópia új funkciót kap, illetve a két kópia megosztja az eredeti funkciókat.",
+      "page": 30
+    },
+    {
+      "id": "core:Neoténia",
+      "group": "core",
+      "term": "Neoténia",
+      "definition": "Fiatalkori jellegek megmaradása kifejlett korban.",
+      "page": 30
+    },
+    {
+      "id": "core:Néma (szinonim) mutáció",
+      "group": "core",
+      "term": "Néma (szinonim) mutáció",
+      "definition": "A kodon megváltozik, de az általa kódolt aminosav azonos marad.",
+      "page": 30
+    },
+    {
+      "id": "core:NF-κB jelút",
+      "group": "core",
+      "term": "NF-κB jelút",
+      "definition": "Jel hatására az IKK lebontásra jelöli az IκB-t, így az NF-κB a sejtmagba jutva génátírást indít.",
+      "page": 30
+    },
+    {
+      "id": "core:Nondiszjunkció",
+      "group": "core",
+      "term": "Nondiszjunkció",
+      "definition": "A kromoszómák vagy kromatidák szét nem válása sejtosztódáskor.",
+      "page": 30
+    },
+    {
+      "id": "core:Nonszensz mutáció",
+      "group": "core",
+      "term": "Nonszensz mutáció",
+      "definition": "Pontmutáció, amely korai stopkodont hoz létre.",
+      "page": 30
+    },
+    {
+      "id": "core:Nonszensz-mediált lebontás (NMD)",
+      "group": "core",
+      "term": "Nonszensz-mediált lebontás (NMD)",
+      "definition": "Korai stopkodont tartalmazó mRNS-ek lebontása.",
+      "page": 30
+    },
+    {
+      "id": "core:Northern blot",
+      "group": "core",
+      "term": "Northern blot",
+      "definition": "Gélben elválasztott RNS membránra vitele és jelölt próbával történő kimutatása; egy adott RNS méretét és mennyiségét mutatja.",
+      "page": 30
+    },
+    {
+      "id": "core:Nukleáris lamina",
+      "group": "core",
+      "term": "Nukleáris lamina",
+      "definition": "Laminokból álló fehérjeháló a belső maghártya alatt.",
+      "page": 30
+    },
+    {
+      "id": "core:Nukleoid",
+      "group": "core",
+      "term": "Nukleoid",
+      "definition": "A prokarióta sejt DNS-ét tartalmazó, membrán nélküli régió.",
+      "page": 30
+    },
+    {
+      "id": "core:Nukleoplazma",
+      "group": "core",
+      "term": "Nukleoplazma",
+      "definition": "A sejtmag belső, kromatint és oldott molekulákat tartalmazó közege.",
+      "page": 30
+    },
+    {
+      "id": "core:Nukleoszkeleton",
+      "group": "core",
+      "term": "Nukleoszkeleton",
+      "definition": "A sejtmag alakját és belső szerveződését támogató fehérjeszerkezeti rendszer.",
+      "page": 30
+    },
+    {
+      "id": "core:Nukleoszóma",
+      "group": "core",
+      "term": "Nukleoszóma",
+      "definition": "A kromatin alapegysége: hisztonoktamer köré tekeredett DNS.",
+      "page": 30
+    },
+    {
+      "id": "core:Nukleotidkivágó javítás (NER)",
+      "group": "core",
+      "term": "Nukleotidkivágó javítás (NER)",
+      "definition": "Nagyobb, a hélixet torzító sérülések (pl. UV okozta timindimer) kivágása és pótlása.",
+      "page": 31
+    },
+    {
+      "id": "core:N- és C-terminus",
+      "group": "core",
+      "term": "N- és C-terminus",
+      "definition": "A fehérjelánc szabad aminocsoportot, illetve karboxilcsoportot hordozó vége.",
+      "page": 31
+    },
+    {
+      "id": "core:Nyájimmunitás",
+      "group": "core",
+      "term": "Nyájimmunitás",
+      "definition": "Ha a populáció nagy része védett, a kórokozó terjedése lelassul, így a nem védettek is védelmet kapnak.",
+      "page": 31
+    },
+    {
+      "id": "core:Nyílt leolvasási keret (ORF)",
+      "group": "core",
+      "term": "Nyílt leolvasási keret (ORF)",
+      "definition": "Start- és stopkodon által határolható nukleotidszakasz, amely potenciálisan polipeptidet kódol.",
+      "page": 31
+    },
+    {
+      "id": "core:Obligát aerob, obligát anaerob és fakultatív anaerob",
+      "group": "core",
+      "term": "Obligát aerob, obligát anaerob és fakultatív anaerob",
+      "definition": "Oxigént igénylő, oxigén nélkül növekvő, illetve mindkét körülmény között növekedni képes élőlény.",
+      "page": 31
+    },
+    {
+      "id": "core:Okazaki-fragmentumok",
+      "group": "core",
+      "term": "Okazaki-fragmentumok",
+      "definition": "A követő szálon szakaszosan szintetizálódó rövid DNS-darabok.",
+      "page": 31
+    },
+    {
+      "id": "core:Oogenezis és spermatogenezis (elsődleges oocita, spermatocita)",
+      "group": "core",
+      "term": "Oogenezis és spermatogenezis (elsődleges oocita, spermatocita)",
+      "definition": "A női, illetve férfi ivarsejtképzés folyamata, amely meiózissal haploid sejtekhez vezet.",
+      "page": 31
+    },
+    {
+      "id": "core:Operátor",
+      "group": "core",
+      "term": "Operátor",
+      "definition": "Prokarióta DNS-szakasz, amelyhez represszor vagy más szabályozó fehérje kötődhet.",
+      "page": 31
+    },
+    {
+      "id": "core:Operon",
+      "group": "core",
+      "term": "Operon",
+      "definition": "Prokarióta géncsoport, amely közös promóterről, egy mRNS-ként íródik át.",
+      "page": 31
+    },
+    {
+      "id": "core:Organoid, sejtkultúra mint modellrendszer",
+      "group": "core",
+      "term": "Organoid, sejtkultúra mint modellrendszer",
+      "definition": "A sejtkultúra in vitro fenntartott sejtek rendszere, az organoid pedig szervszerű, háromdimenziós sejttársulás.",
+      "page": 31
+    },
+    {
+      "id": "core:Origó-engedélyezés (licensing)",
+      "group": "core",
+      "term": "Origó-engedélyezés (licensing)",
+      "definition": "A replikációra való felkészítés, amely során az MCM-helikáz a replikációs origókra töltődik.",
+      "page": 31
+    },
+    {
+      "id": "core:Ortológ gén",
+      "group": "core",
+      "term": "Ortológ gén",
+      "definition": "Két faj közös ősében lévő génből fajképződés során leszármazott megfelelő gének.",
+      "page": 31
+    },
+    {
+      "id": "core:Ozmózis",
+      "group": "core",
+      "term": "Ozmózis",
+      "definition": "A víz átáramlása féligáteresztő membránon a nagyobb oldottanyag-koncentráció felé.",
+      "page": 31
+    },
+    {
+      "id": "core:Óriásvírus",
+      "group": "core",
+      "term": "Óriásvírus",
+      "definition": "Szokatlanul nagy genommal és/vagy részecskemérettel rendelkező vírusok gyűjtőneve.",
+      "page": 32
+    },
+    {
+      "id": "core:Önkivágó intronok, önhasító ribozimek",
+      "group": "core",
+      "term": "Önkivágó intronok, önhasító ribozimek",
+      "definition": "Olyan katalitikus RNS-ek, amelyek fehérjeenzim nélkül képesek saját hasításukra vagy kivágódásukra.",
+      "page": 32
+    },
+    {
+      "id": "core:Önszerveződés (szupramolekuláris szerkezet)",
+      "group": "core",
+      "term": "Önszerveződés (szupramolekuláris szerkezet)",
+      "definition": "Molekulák spontán rendeződése nagyobb komplexekké nemkovalens kölcsönhatások alapján.",
+      "page": 32
+    },
+    {
+      "id": "core:Önző genetikai elem",
+      "group": "core",
+      "term": "Önző genetikai elem",
+      "definition": "Olyan DNS-szakasz, amely saját terjedését segíti, akár a gazdaszervezet kárára (pl. transzpozon, meiotikus drive).",
+      "page": 32
+    },
+    {
+      "id": "core:Ősnemzés cáfolata",
+      "group": "core",
+      "term": "Ősnemzés cáfolata",
+      "definition": "Pasteur hattyúnyakú lombikos kísérlete igazolta, hogy élőlény nem keletkezik spontán élettelen anyagból.",
+      "page": 32
+    },
+    {
+      "id": "core:Pandémia",
+      "group": "core",
+      "term": "Pandémia",
+      "definition": "Több kontinensre kiterjedő, világméretű járvány.",
+      "page": 32
+    },
+    {
+      "id": "core:Pango-jelölés",
+      "group": "core",
+      "term": "Pango-jelölés",
+      "definition": "A SARS-CoV-2 evolúciós leszármazási vonalainak hierarchikus elnevezési rendszere.",
+      "page": 32
+    },
+    {
+      "id": "core:Paracelluláris útvonal",
+      "group": "core",
+      "term": "Paracelluláris útvonal",
+      "definition": "Anyagáramlás a sejtek között, amelyet a szoros kapcsolatok szabályoznak.",
+      "page": 32
+    },
+    {
+      "id": "core:Parakrin hatás",
+      "group": "core",
+      "term": "Parakrin hatás",
+      "definition": "A jelmolekula a közeli szomszédos sejtekre hat.",
+      "page": 32
+    },
+    {
+      "id": "core:Paraspeckle",
+      "group": "core",
+      "term": "Paraspeckle",
+      "definition": "NEAT1 lncRNS-re épülő magbeli test, amely RNS-ek és fehérjék működését szabályozza.",
+      "page": 32
+    },
+    {
+      "id": "core:PCR (polimeráz-láncreakció)",
+      "group": "core",
+      "term": "PCR (polimeráz-láncreakció)",
+      "definition": "Kiválasztott DNS-szakasz in vitro sokszorosítása hőstabil DNS-polimerázzal és két primerrel, ismétlődő denaturáció–anelláció–extenzió ciklusokban.",
+      "page": 32
+    },
+    {
+      "id": "core:Pedomorfózis",
+      "group": "core",
+      "term": "Pedomorfózis",
+      "definition": "Ősi fiatalkori jellegek megjelenése az utód faj kifejlett alakjában.",
+      "page": 33
+    },
+    {
+      "id": "core:Penetrancia",
+      "group": "core",
+      "term": "Penetrancia",
+      "definition": "Egy genotípust hordozók hányad részében nyilvánul meg a fenotípus.",
+      "page": 33
+    },
+    {
+      "id": "core:Peptidil-transzferáz",
+      "group": "core",
+      "term": "Peptidil-transzferáz",
+      "definition": "A riboszóma nagy alegységének rRNS-alapú (ribozim) katalitikus központja, amely a peptidkötést kialakítja.",
+      "page": 33
+    },
+    {
+      "id": "core:Peptidkötés",
+      "group": "core",
+      "term": "Peptidkötés",
+      "definition": "Két aminosav között kondenzációval létrejövő amidkötés.",
+      "page": 33
+    },
+    {
+      "id": "core:Peptidsík",
+      "group": "core",
+      "term": "Peptidsík",
+      "definition": "A peptidkötés részleges kettőskötés-jellege miatt közel sík és merev atomcsoport.",
+      "page": 33
+    },
+    {
+      "id": "core:Perinukleáris tér",
+      "group": "core",
+      "term": "Perinukleáris tér",
+      "definition": "A sejtmag külső és belső membránja közötti, az ER lumenével összefüggő tér.",
+      "page": 33
+    },
+    {
+      "id": "core:Periplazmatikus tér",
+      "group": "core",
+      "term": "Periplazmatikus tér",
+      "definition": "Gram-negatív baktériumok belső és külső membránja közötti tér.",
+      "page": 33
+    },
+    {
+      "id": "core:Peroxiszóma",
+      "group": "core",
+      "term": "Peroxiszóma",
+      "definition": "Oxidatív lebontást végző sejtszervecske; a keletkező H₂O₂-t kataláz bontja.",
+      "page": 33
+    },
+    {
+      "id": "core:PHEIC",
+      "group": "core",
+      "term": "PHEIC",
+      "definition": "A WHO által kihirdetett nemzetközi jelentőségű népegészségügyi vészhelyzet.",
+      "page": 33
+    },
+    {
+      "id": "core:Ping-pong erősítés (piRNS)",
+      "group": "core",
+      "term": "Ping-pong erősítés (piRNS)",
+      "definition": "Kölcsönös piRNS-irányított hasítási ciklus, amely új piRNS-eket termel és transzpozonokat csendesít.",
+      "page": 33
+    },
+    {
+      "id": "core:Pinocitózis",
+      "group": "core",
+      "term": "Pinocitózis",
+      "definition": "Folyadék és oldott anyagok felvétele kis vezikulumokkal.",
+      "page": 33
+    },
+    {
+      "id": "core:Piranóz és furanóz gyűrűforma",
+      "group": "core",
+      "term": "Piranóz és furanóz gyűrűforma",
+      "definition": "A monoszacharidok hat-, illetve öttagú gyűrűs alakjai.",
+      "page": 33
+    },
+    {
+      "id": "core:Plazmid",
+      "group": "core",
+      "term": "Plazmid",
+      "definition": "A kromoszómától függetlenül replikálódó, többnyire körkörös, kettős szálú DNS-molekula baktériumokban; nem létfontosságú, de előnyös géneket hordozhat.",
+      "page": 33
+    },
+    {
+      "id": "core:Pleiotrópia",
+      "group": "core",
+      "term": "Pleiotrópia",
+      "definition": "Egy gén több különböző fenotípusos tulajdonságot befolyásol.",
+      "page": 33
+    },
+    {
+      "id": "core:Poláris test",
+      "group": "core",
+      "term": "Poláris test",
+      "definition": "A női meiózis aszimmetrikus osztódásaiban leváló, elpusztuló kis sejt.",
+      "page": 33
+    },
+    {
+      "id": "core:Poliadenilációs jel",
+      "group": "core",
+      "term": "Poliadenilációs jel",
+      "definition": "A pre-mRNS 3’ végének hasítását és poli(A)-farok képződését irányító szekvencia, gyakran AAUAAA.",
+      "page": 34
+    },
+    {
+      "id": "core:Poliakrilamid-gélelektroforézis (PAGE)",
+      "group": "core",
+      "term": "Poliakrilamid-gélelektroforézis (PAGE)",
+      "definition": "Sűrűbb poliakrilamid gélben végzett elválasztás fehérjékre és kis nukleinsavakra; SDS-PAGE-ben a fehérjék molekulatömeg szerint válnak el.",
+      "page": 34
+    },
+    {
+      "id": "core:Policisztronos és monocisztronos mRNS",
+      "group": "core",
+      "term": "Policisztronos és monocisztronos mRNS",
+      "definition": "A policisztronos mRNS több, a monocisztronos rendszerint egy fehérjekódoló egységet tartalmaz.",
+      "page": 34
+    },
+    {
+      "id": "core:Polifiletikus eredet",
+      "group": "core",
+      "term": "Polifiletikus eredet",
+      "definition": "Olyan evolúciós eredet, amelyben egy csoport tagjai több különböző ősi vonalból származnak.",
+      "page": 34
+    },
+    {
+      "id": "core:Poliploidia",
+      "group": "core",
+      "term": "Poliploidia",
+      "definition": "A teljes haploid kromoszómakészlet kettőnél több példányának jelenléte.",
+      "page": 34
+    },
+    {
+      "id": "core:Poliszóma",
+      "group": "core",
+      "term": "Poliszóma",
+      "definition": "Egy mRNS-en egyszerre több riboszóma transzlál.",
+      "page": 34
+    },
+    {
+      "id": "core:Polycomb",
+      "group": "core",
+      "term": "Polycomb",
+      "definition": "Hisztonmódosítással (H3K27me3) géneket tartósan elnémító fehérjekomplexek.",
+      "page": 34
+    },
+    {
+      "id": "core:Populációs palacknyak",
+      "group": "core",
+      "term": "Populációs palacknyak",
+      "definition": "A populációlétszám átmeneti nagy csökkenése, amely genetikai változatosságvesztéshez vezethet.",
+      "page": 34
+    },
+    {
+      "id": "core:Poszttranszlációs módosítás",
+      "group": "core",
+      "term": "Poszttranszlációs módosítás",
+      "definition": "A kész fehérje kémiai módosítása (pl. foszforiláció, glikoziláció, ubikvitináció).",
+      "page": 34
+    },
+    {
+      "id": "core:Pozitív szelekció",
+      "group": "core",
+      "term": "Pozitív szelekció",
+      "definition": "Egy előnyös változat gyakoriságát növelő szelekció.",
+      "page": 34
+    },
+    {
+      "id": "core:Preiniciációs komplex",
+      "group": "core",
+      "term": "Preiniciációs komplex",
+      "definition": "A promóteren összeálló általános transzkripciós faktorok és RNS-polimeráz II együttese.",
+      "page": 34
+    },
+    {
+      "id": "core:Primer",
+      "group": "core",
+      "term": "Primer",
+      "definition": "Rövid RNS-szakasz, amelynek 3’-OH végéhez a DNS-polimeráz nukleotidokat kapcsol.",
+      "page": 34
+    },
+    {
+      "id": "core:Produktív és litikus fertőzés",
+      "group": "core",
+      "term": "Produktív és litikus fertőzés",
+      "definition": "Produktív fertőzésben új virionok képződnek, litikus fertőzésben a sejt lízise is bekövetkezik.",
+      "page": 34
+    },
+    {
+      "id": "core:Profág",
+      "group": "core",
+      "term": "Profág",
+      "definition": "A lizogén baktériumban tartósan fennmaradó fággenom.",
+      "page": 34
+    },
+    {
+      "id": "core:Prokarióta és eukarióta sejt",
+      "group": "core",
+      "term": "Prokarióta és eukarióta sejt",
+      "definition": "A prokariótának nincs sejtmagja és belső membránrendszere; az eukarióta sejt kompartmentalizált, valódi sejtmaggal.",
+      "page": 34
+    },
+    {
+      "id": "core:Prometafázis",
+      "group": "core",
+      "term": "Prometafázis",
+      "definition": "A mitózis szakasza, amikor a maghártya lebomlik és mikrotubulusok kapcsolódnak a kinetokorokhoz.",
+      "page": 35
+    },
+    {
+      "id": "core:Promóter",
+      "group": "core",
+      "term": "Promóter",
+      "definition": "A gén előtti DNS-szakasz, ahol az RNS-polimeráz kötődik és az átírás indul.",
+      "page": 35
+    },
+    {
+      "id": "core:Promóterközeli szünet",
+      "group": "core",
+      "term": "Promóterközeli szünet",
+      "definition": "Az RNS-polimeráz II az átírás elején megáll, és jelre indul tovább.",
+      "page": 35
+    },
+    {
+      "id": "core:Proofreading (korrektúra)",
+      "group": "core",
+      "term": "Proofreading (korrektúra)",
+      "definition": "A DNS-polimeráz 3’→5’ exonukleáz-aktivitással kijavítja a hibásan beépült nukleotidot.",
+      "page": 35
+    },
+    {
+      "id": "core:Proteaszóma",
+      "group": "core",
+      "term": "Proteaszóma",
+      "definition": "Ubikvitinnel jelölt fehérjéket lebontó fehérjekomplex.",
+      "page": 35
+    },
+    {
+      "id": "core:Proteomika",
+      "group": "core",
+      "term": "Proteomika",
+      "definition": "Egy sejt, szövet vagy élőlény összes fehérjéjének (proteomjának) vizsgálata: mennyiségük, módosításaik és kölcsönhatásaik.",
+      "page": 35
+    },
+    {
+      "id": "core:Protofilamentum",
+      "group": "core",
+      "term": "Protofilamentum",
+      "definition": "Tubulindimerek hosszanti sora, amely több társával együtt mikrotubulusfalat alkot.",
+      "page": 35
+    },
+    {
+      "id": "core:Protonhajtó erő",
+      "group": "core",
+      "term": "Protonhajtó erő",
+      "definition": "A membránon át fennálló protonkoncentráció-különbség és membránpotenciál együttes hajtóereje.",
+      "page": 35
+    },
+    {
+      "id": "core:Protoonkogének",
+      "group": "core",
+      "term": "Protoonkogének",
+      "definition": "A sejtosztódást elősegítő normális gének; domináns mutációval onkogénné válnak.",
+      "page": 35
+    },
+    {
+      "id": "core:Protosejt",
+      "group": "core",
+      "term": "Protosejt",
+      "definition": "Membránszerű határral elkülönített, kezdetleges életelőtti kémiai rendszer.",
+      "page": 35
+    },
+    {
+      "id": "core:Provírus",
+      "group": "core",
+      "term": "Provírus",
+      "definition": "A gazdasejt genomjába beépült vírus-DNS.",
+      "page": 35
+    },
+    {
+      "id": "core:Pszeudoautoszomális régió (PAR1, PAR2)",
+      "group": "core",
+      "term": "Pszeudoautoszomális régió (PAR1, PAR2)",
+      "definition": "Az X és Y kromoszómák homológ végi szakaszai, amelyek között meiózisban rekombináció történhet.",
+      "page": 35
+    },
+    {
+      "id": "core:Pszeudocsomó",
+      "group": "core",
+      "term": "Pszeudocsomó",
+      "definition": "RNS-szerkezet, amelyben egy hurok másik szekvenciával bázispárosodik, összetett térbeli hajtogatódást hozva létre.",
+      "page": 35
+    },
+    {
+      "id": "core:Pszeudogén",
+      "group": "core",
+      "term": "Pszeudogén",
+      "definition": "Működésképtelenné vált génmásolat (feldolgozott, duplikációs vagy unitary).",
+      "page": 35
+    },
+    {
+      "id": "core:Purin és pirimidin",
+      "group": "core",
+      "term": "Purin és pirimidin",
+      "definition": "A purinok kétgyűrűs, a pirimidinek egygyűrűs nitrogéntartalmú bázisok.",
+      "page": 35
     },
     {
       "id": "core:p53",
