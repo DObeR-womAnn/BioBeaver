@@ -36,9 +36,6 @@
       const opt = E('option', bt('BioBenny – magyar hang','BioBenny – English voice','BioBenny – deutsche Stimme'));
       opt.value = ''; sel.append(opt); sel.disabled = true;
     }
-    const info = $('beaverVoiceInfo');
-    if (info) info.textContent = bt('A telefonon Benny előre elkészített hangját használjuk.','This phone uses Benny’s recorded voice.','Dieses Gerät verwendet Bennys vorbereitete Stimme.');
-    const hint = $('beaverMaleHint'); if (hint) hint.hidden = true;
   };
   function play(clips, text, row, welcome) {
     if (!welcome) { welcomePending = false; welcomePrompt(false); }
