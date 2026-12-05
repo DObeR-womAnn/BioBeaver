@@ -10,7 +10,7 @@
   const btn=(txt,fn,cls)=>{const b=el('button',txt,cls);b.type='button';b.onclick=fn;return b;};
   const labelFor=x=>x.group==='core'?'Törzsanyag':'Extraanyag';
   function load(){
-    if(!dataPromise)dataPromise=fetch('data/definitions-hu.json?v=1',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json();}).then(x=>{
+    if(!dataPromise)dataPromise=fetch('data/definitions-hu.json?v=2',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json();}).then(x=>{
       if(x.schema!==1||!Array.isArray(x.entries)||!x.entries.length||x.entries.some(e=>!e.id||!e.term||!e.definition||!['core','extra'].includes(e.group)||!Number.isInteger(e.page)))throw Error('Érvénytelen adatbázis');
       if(new Set(x.entries.map(e=>e.id)).size!==x.entries.length)throw Error('Ismételt azonosító');
       data=x;return x;
@@ -30,7 +30,7 @@
   function draw(root){
     root.replaceChildren();
     root.append(el('h2','BioBenny Dictionary – Fogalomtár'),el('p','Sejtbiológia és molekuláris genetika I. · Magyar képzés'));
-    const warning=el('div','A törzsanyag jelenleg részleges: az eredeti 46 oldalas PDF-ből 36 oldal volt helyreállítható, és csak az 1. és 36. oldal ellenőrzött fogalmai kerültek be. Az extraanyag 19 oldalának kézi átírása ellenőrzésre vár. A teljes hivatalos listát továbbra is a CooSpace-en keresd.','notice');root.append(warning);
+    const warning=el('div','A törzsanyag a rendelkezésre álló PDF első 36 oldalának minden visszanyert fogalmát tartalmazza (507 definíció); a sérült fájl 37–46. oldala hiányzik. Az extraanyag mind a 19 oldala (245 definíció) szerepel. Az átírt szövegek oktatói ellenőrzésre várnak; a teljes hivatalos lista a CooSpace-en található.','notice');root.append(warning);
     const countCore=data.entries.filter(e=>e.group==='core').length, countExtra=data.entries.filter(e=>e.group==='extra').length;
     const nav=el('div',null,'study-nav');
     for(const [k,t] of [['dictionary','Fogalmak'],['cards','Tanulókártyák'],['quiz','Gyakorló teszt'],['progress','Haladás']])nav.append(btn(t,()=>{mode=k;revealed=false;question=null;draw(root);},mode===k?'active':''));
