@@ -1,0 +1,82 @@
+31|Nukleotidkivágó javítás (NER)|Nagyobb, a hélixet torzító sérülések (pl. UV okozta timindimer) kivágása és pótlása.
+31|N- és C-terminus|A fehérjelánc szabad aminocsoportot, illetve karboxilcsoportot hordozó vége.
+31|Nyájimmunitás|Ha a populáció nagy része védett, a kórokozó terjedése lelassul, így a nem védettek is védelmet kapnak.
+31|Nyílt leolvasási keret (ORF)|Start- és stopkodon által határolható nukleotidszakasz, amely potenciálisan polipeptidet kódol.
+31|Obligát aerob, obligát anaerob és fakultatív anaerob|Oxigént igénylő, oxigén nélkül növekvő, illetve mindkét körülmény között növekedni képes élőlény.
+31|Okazaki-fragmentumok|A követő szálon szakaszosan szintetizálódó rövid DNS-darabok.
+31|Oogenezis és spermatogenezis (elsődleges oocita, spermatocita)|A női, illetve férfi ivarsejtképzés folyamata, amely meiózissal haploid sejtekhez vezet.
+31|Operátor|Prokarióta DNS-szakasz, amelyhez represszor vagy más szabályozó fehérje kötődhet.
+31|Operon|Prokarióta géncsoport, amely közös promóterről, egy mRNS-ként íródik át.
+31|Organoid, sejtkultúra mint modellrendszer|A sejtkultúra in vitro fenntartott sejtek rendszere, az organoid pedig szervszerű, háromdimenziós sejttársulás.
+31|Origó-engedélyezés (licensing)|A replikációra való felkészítés, amely során az MCM-helikáz a replikációs origókra töltődik.
+31|Ortológ gén|Két faj közös ősében lévő génből fajképződés során leszármazott megfelelő gének.
+31|Ozmózis|A víz átáramlása féligáteresztő membránon a nagyobb oldottanyag-koncentráció felé.
+32|Óriásvírus|Szokatlanul nagy genommal és/vagy részecskemérettel rendelkező vírusok gyűjtőneve.
+32|Önkivágó intronok, önhasító ribozimek|Olyan katalitikus RNS-ek, amelyek fehérjeenzim nélkül képesek saját hasításukra vagy kivágódásukra.
+32|Önszerveződés (szupramolekuláris szerkezet)|Molekulák spontán rendeződése nagyobb komplexekké nemkovalens kölcsönhatások alapján.
+32|Önző genetikai elem|Olyan DNS-szakasz, amely saját terjedését segíti, akár a gazdaszervezet kárára (pl. transzpozon, meiotikus drive).
+32|Ősnemzés cáfolata|Pasteur hattyúnyakú lombikos kísérlete igazolta, hogy élőlény nem keletkezik spontán élettelen anyagból.
+32|Pandémia|Több kontinensre kiterjedő, világméretű járvány.
+32|Pango-jelölés|A SARS-CoV-2 evolúciós leszármazási vonalainak hierarchikus elnevezési rendszere.
+32|Paracelluláris útvonal|Anyagáramlás a sejtek között, amelyet a szoros kapcsolatok szabályoznak.
+32|Parakrin hatás|A jelmolekula a közeli szomszédos sejtekre hat.
+32|Paraspeckle|NEAT1 lncRNS-re épülő magbeli test, amely RNS-ek és fehérjék működését szabályozza.
+32|PCR (polimeráz-láncreakció)|Kiválasztott DNS-szakasz in vitro sokszorosítása hőstabil DNS-polimerázzal és két primerrel, ismétlődő denaturáció–anelláció–extenzió ciklusokban.
+33|Pedomorfózis|Ősi fiatalkori jellegek megjelenése az utód faj kifejlett alakjában.
+33|Penetrancia|Egy genotípust hordozók hányad részében nyilvánul meg a fenotípus.
+33|Peptidil-transzferáz|A riboszóma nagy alegységének rRNS-alapú (ribozim) katalitikus központja, amely a peptidkötést kialakítja.
+33|Peptidkötés|Két aminosav között kondenzációval létrejövő amidkötés.
+33|Peptidsík|A peptidkötés részleges kettőskötés-jellege miatt közel sík és merev atomcsoport.
+33|Perinukleáris tér|A sejtmag külső és belső membránja közötti, az ER lumenével összefüggő tér.
+33|Periplazmatikus tér|Gram-negatív baktériumok belső és külső membránja közötti tér.
+33|Peroxiszóma|Oxidatív lebontást végző sejtszervecske; a keletkező H₂O₂-t kataláz bontja.
+33|PHEIC|A WHO által kihirdetett nemzetközi jelentőségű népegészségügyi vészhelyzet.
+33|Ping-pong erősítés (piRNS)|Kölcsönös piRNS-irányított hasítási ciklus, amely új piRNS-eket termel és transzpozonokat csendesít.
+33|Pinocitózis|Folyadék és oldott anyagok felvétele kis vezikulumokkal.
+33|Piranóz és furanóz gyűrűforma|A monoszacharidok hat-, illetve öttagú gyűrűs alakjai.
+33|Plazmid|A kromoszómától függetlenül replikálódó, többnyire körkörös, kettős szálú DNS-molekula baktériumokban; nem létfontosságú, de előnyös géneket hordozhat.
+33|Pleiotrópia|Egy gén több különböző fenotípusos tulajdonságot befolyásol.
+33|Poláris test|A női meiózis aszimmetrikus osztódásaiban leváló, elpusztuló kis sejt.
+34|Poliadenilációs jel|A pre-mRNS 3’ végének hasítását és poli(A)-farok képződését irányító szekvencia, gyakran AAUAAA.
+34|Poliakrilamid-gélelektroforézis (PAGE)|Sűrűbb poliakrilamid gélben végzett elválasztás fehérjékre és kis nukleinsavakra; SDS-PAGE-ben a fehérjék molekulatömeg szerint válnak el.
+34|Policisztronos és monocisztronos mRNS|A policisztronos mRNS több, a monocisztronos rendszerint egy fehérjekódoló egységet tartalmaz.
+34|Polifiletikus eredet|Olyan evolúciós eredet, amelyben egy csoport tagjai több különböző ősi vonalból származnak.
+34|Poliploidia|A teljes haploid kromoszómakészlet kettőnél több példányának jelenléte.
+34|Poliszóma|Egy mRNS-en egyszerre több riboszóma transzlál.
+34|Polycomb|Hisztonmódosítással (H3K27me3) géneket tartósan elnémító fehérjekomplexek.
+34|Populációs palacknyak|A populációlétszám átmeneti nagy csökkenése, amely genetikai változatosságvesztéshez vezethet.
+34|Poszttranszlációs módosítás|A kész fehérje kémiai módosítása (pl. foszforiláció, glikoziláció, ubikvitináció).
+34|Pozitív szelekció|Egy előnyös változat gyakoriságát növelő szelekció.
+34|Preiniciációs komplex|A promóteren összeálló általános transzkripciós faktorok és RNS-polimeráz II együttese.
+34|Primer|Rövid RNS-szakasz, amelynek 3’-OH végéhez a DNS-polimeráz nukleotidokat kapcsol.
+34|Produktív és litikus fertőzés|Produktív fertőzésben új virionok képződnek, litikus fertőzésben a sejt lízise is bekövetkezik.
+34|Profág|A lizogén baktériumban tartósan fennmaradó fággenom.
+34|Prokarióta és eukarióta sejt|A prokariótának nincs sejtmagja és belső membránrendszere; az eukarióta sejt kompartmentalizált, valódi sejtmaggal.
+35|Prometafázis|A mitózis szakasza, amikor a maghártya lebomlik és mikrotubulusok kapcsolódnak a kinetokorokhoz.
+35|Promóter|A gén előtti DNS-szakasz, ahol az RNS-polimeráz kötődik és az átírás indul.
+35|Promóterközeli szünet|Az RNS-polimeráz II az átírás elején megáll, és jelre indul tovább.
+35|Proofreading (korrektúra)|A DNS-polimeráz 3’→5’ exonukleáz-aktivitással kijavítja a hibásan beépült nukleotidot.
+35|Proteaszóma|Ubikvitinnel jelölt fehérjéket lebontó fehérjekomplex.
+35|Proteomika|Egy sejt, szövet vagy élőlény összes fehérjéjének (proteomjának) vizsgálata: mennyiségük, módosításaik és kölcsönhatásaik.
+35|Protofilamentum|Tubulindimerek hosszanti sora, amely több társával együtt mikrotubulusfalat alkot.
+35|Protonhajtó erő|A membránon át fennálló protonkoncentráció-különbség és membránpotenciál együttes hajtóereje.
+35|Protoonkogének|A sejtosztódást elősegítő normális gének; domináns mutációval onkogénné válnak.
+35|Protosejt|Membránszerű határral elkülönített, kezdetleges életelőtti kémiai rendszer.
+35|Provírus|A gazdasejt genomjába beépült vírus-DNS.
+35|Pszeudoautoszomális régió (PAR1, PAR2)|Az X és Y kromoszómák homológ végi szakaszai, amelyek között meiózisban rekombináció történhet.
+35|Pszeudocsomó|RNS-szerkezet, amelyben egy hurok másik szekvenciával bázispárosodik, összetett térbeli hajtogatódást hozva létre.
+35|Pszeudogén|Működésképtelenné vált génmásolat (feldolgozott, duplikációs vagy unitary).
+35|Purin és pirimidin|A purinok kétgyűrűs, a pirimidinek egygyűrűs nitrogéntartalmú bázisok.
+36|p53|Transzkripciós faktor és tumorszuppresszor, amely DNS-károsodáskor leállítja a sejtciklust, javítást vagy apoptózist indít.
+36|Quorum sensing|Kémiai jeleken alapuló, sejtsűrűséggel összefüggő összehangolt génszabályozás.
+36|Ran-ciklus|A Ran GTPáz GDP/GTP-állapotváltozása irányítja a magpóruson át zajló szállítást.
+36|Rb fehérje|Tumorszuppresszor, amely G1-ben gátolja az S fázis génjeit; cdk általi foszforilációja oldja fel a gátlást.
+36|Reasszortáció|Szegmentált genomú vírusok (pl. influenza) között teljes genomszegmensek cseréje.
+36|Receptor|Fehérje, amely a jelmolekulát specifikusan megköti és jelet továbbít a sejtbe.
+36|Receptor tirozin-kináz (RTK)|Ligand hatására dimerizálódó és keresztfoszforilálódó receptor, amely jelfehérjéket köt meg.
+36|Receptor-mediált endocitózis|Receptorhoz kötött ligandok célzott felvétele klatrinnal borított vezikulumokban.
+36|Rekombináns és szülői kromoszóma|A crossing over után kicserélt szakaszokat hordozó, illetve változatlan kromatidák.
+36|Replikációs gyár|A vírusgenom másolására specializálódott sejten belüli térbeli szerveződés.
+36|Replikációs origó|A DNS azon helye, ahol a replikáció elindul.
+36|Replikációs villa|Az a Y alakú DNS-régió, ahol a szülői szálak szétválnak és az új szálak képződnek.
+36|Represszor|Fehérje, amely a DNS-hez kötődve gátolja a gén átírását.
