@@ -2,9 +2,9 @@
 (() => {
   'use strict';
   const KEY='biobenny-study-hu-v1';
-  let dataPromise=null, data=null, progress={};
+  let dataPromise=null, data=null, progress={}, storageError=false, requestId=0;
   let mode='dictionary', group='all', query='', reviewOnly=false, cardId=null, revealed=false, question=null, session={correct:0,total:0};
-  try { const saved=JSON.parse(localStorage.getItem(KEY)||'{}'); if(saved&&typeof saved==='object'&&!Array.isArray(saved))progress=saved; } catch (_) {}
+  try { const saved=JSON.parse(localStorage.getItem(KEY)||'{}'); if(saved&&typeof saved==='object'&&!Array.isArray(saved))progress=Object.fromEntries(Object.entries(saved).filter(([id,v])=>v==='known'||v==='review')); } catch (_) {storageError=true;}
   const norm=t=>String(t||'').normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase('hu').trim();
   const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined&&txt!==null)n.textContent=txt;if(cls)n.className=cls;return n;};
   const btn=(txt,fn,cls)=>{const b=el('button',txt,cls);b.type='button';b.onclick=fn;return b;};
@@ -21,7 +21,7 @@
     const words=norm(q).split(/\s+/).filter(Boolean);
     return entries.filter(e=>(scope==='all'||e.group===scope)&&(!only||p[e.id]!=='known')&&words.every(w=>norm(e.term+' '+e.definition).includes(w))).sort((a,b)=>a.term.localeCompare(b.term,'hu'));
   }
-  function mark(id,value){progress[id]=value;try{localStorage.setItem(KEY,JSON.stringify(progress));}catch(_){}}
+  function mark(id,value){progress[id]=value;try{localStorage.setItem(KEY,JSON.stringify(progress));storageError=false;}catch(_){storageError=true;}}
   function random(arr){return arr[Math.floor(Math.random()*arr.length)];}
   function shuffle(arr){const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
   function questionFor(pool,previous){if(pool.length<4)return null;const p=pool.filter(x=>x.id!==previous);const answer=random(p.length?p:pool);const options=shuffle([answer,...shuffle(pool.filter(x=>x.id!==answer.id&&x.term!==answer.term)).filter((x,i,a)=>a.findIndex(y=>y.term===x.term)===i).slice(0,3)]);return options.length===4?{answer,options,choice:null}:null;}
@@ -34,7 +34,7 @@
     const countCore=data.entries.filter(e=>e.group==='core').length, countExtra=data.entries.filter(e=>e.group==='extra').length;
     root.append(el('small','Forrás: a 2026. december 6-i fogalomlisták. A PDF-ekből átírt szövegek szöveghűsége még oktatói ellenőrzést igényel.'));
     const nav=el('div',null,'study-nav');
-    for(const [k,t] of [['dictionary','Fogalmak'],['cards','Tanulókártyák'],['quiz','Gyakorló teszt'],['progress','Haladás']])nav.append(btn(t,()=>{mode=k;revealed=false;question=null;draw(root);},mode===k?'active':''));
+    for(const [k,t] of [['dictionary','Fogalmak'],['cards','Tanulókártyák'],['quiz','Gyakorló teszt'],['progress','Haladás']])nav.append(btn(t,()=>{mode=k;draw(root);},mode===k?'active':''));
     root.append(nav);
     const filters=el('div',null,'study-filters');
     const scopeLabel=el('label','Tananyag'),scope=el('select');
@@ -55,11 +55,12 @@
     const base=filtered(data.entries,group,query,false,progress);
     const nKnown=base.filter(e=>progress[e.id]==='known').length;
     const line=el('p',pool.length+' fogalom · '+nKnown+' / '+base.length+' elsajátítottnak jelölve','study-count');line.setAttribute('aria-live','polite');out.append(line);
+    if(storageError){const warning=el('p',"A helyi mentés nem érhető el vagy sikertelen. A jelölések ebben a munkamenetben látszanak, de újranyitás után elveszhetnek.",'notice');warning.setAttribute('role','status');out.append(warning);}
     if(mode==='progress'){
       const bar=el('progress');bar.max=Math.max(1,base.length);bar.value=nKnown;bar.setAttribute('aria-label','Elsajátított fogalmak');out.append(bar);
       out.append(el('p','Gyakorlandó: '+base.filter(e=>progress[e.id]==='review').length+' · Még nem jelölt: '+base.filter(e=>!progress[e.id]).length));
       out.append(el('small','A haladás önértékelésen alapul, ezen a készüléken tárolódik. Nem hivatalos érdemjegy, és nem kerül az intézethez.'));
-      out.append(btn('Haladás törlése',()=>{if(confirm('Biztosan törlöd a helyi tanulási haladásodat?')){progress={};try{localStorage.removeItem(KEY)}catch(_){}renderOutput(out);}}));
+      out.append(btn('Haladás törlése',()=>{if(confirm('Biztosan törlöd a helyi tanulási haladásodat?')){progress={};try{localStorage.removeItem(KEY);storageError=false;}catch(_){storageError=true;}renderOutput(out);}}));
       return;
     }
     if(!pool.length&&!(mode==='quiz'&&question&&question.choice!==null)){out.append(el('p','Nincs találat. Módosítsd a keresést vagy a szűrőt.'));return;}
@@ -86,6 +87,7 @@
       out.append(actions);return;
     }
     if(mode==='quiz'){
+      if(question&&question.choice===null&&!pool.some(e=>e.id===question.answer.id))question=null;
       if(!question)question=questionFor(pool,null);
       if(!question){out.append(el('p','Legalább négy különböző fogalom szükséges a teszthez. Válassz tágabb szűrést.'));return;}
       const q=question;const card=el('section',null,'study-flashcard');card.append(el('small','Gyakorló kérdés · nem hivatalos vizsgakérdés'),el('h3','Melyik fogalomhoz tartozik ez a definíció?'),el('p',q.answer.definition));
@@ -97,9 +99,11 @@
     }
   }
   window.renderStudy = function(root){
-    if(data){draw(root);return;}
-    root.append(el('h2','BioBenny Dictionary'),el('p','A fogalomtár betöltése…'));
-    load().then(()=>{if(tab==='Study'&&lang==='HU'&&courses[current]?.code==='AOK-OMK151')draw(root);}).catch(()=>{if(tab!=='Study')return;root.replaceChildren(el('h2','Fogalomtár'),el('p','A fogalomtár nem tölthető be.'));root.append(btn('Újrapróbálkozás',()=>window.renderStudy(root)));});
+    const ticket=++requestId;
+    const active=()=>ticket===requestId&&tab==='Study'&&lang==='HU'&&courses[current]?.code==='AOK-OMK151';
+    if(data){if(active())draw(root);return;}
+    root.replaceChildren(el('h2','BioBenny Dictionary'),el('p',"A fogalomtár betöltése…"));
+    load().then(()=>{if(active())draw(root);}).catch(()=>{if(!active())return;root.replaceChildren(el('h2',"Fogalomtár"),el('p',"A fogalomtár nem tölthető be."));root.append(btn("Újrapróbálkozás",()=>window.renderStudy(root)));});
   };
   window.bioBennyStudyTest={filtered,questionFor,norm};
 })();

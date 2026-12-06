@@ -2,9 +2,9 @@
 (() => {
   'use strict';
   const KEY='biobenny-study-en-v1';
-  let dataPromise=null, data=null, progress={};
+  let dataPromise=null, data=null, progress={}, storageError=false, requestId=0;
   let mode='dictionary', group='all', query='', reviewOnly=false, cardId=null, revealed=false, question=null, session={correct:0,total:0};
-  try { const saved=JSON.parse(localStorage.getItem(KEY)||'{}'); if(saved&&typeof saved==='object'&&!Array.isArray(saved))progress=saved; } catch (_) {}
+  try { const saved=JSON.parse(localStorage.getItem(KEY)||'{}'); if(saved&&typeof saved==='object'&&!Array.isArray(saved))progress=Object.fromEntries(Object.entries(saved).filter(([id,v])=>v==='known'||v==='review')); } catch (_) {storageError=true;}
   const norm=t=>String(t||'').normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase('en').trim();
   const el=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined&&txt!==null)n.textContent=txt;if(cls)n.className=cls;return n;};
   const btn=(txt,fn,cls)=>{const b=el('button',txt,cls);b.type='button';b.onclick=fn;return b;};
@@ -21,7 +21,7 @@
     const words=norm(q).split(/\s+/).filter(Boolean);
     return entries.filter(e=>(scope==='all'||e.group===scope)&&(!only||p[e.id]!=='known')&&words.every(w=>norm(e.term+' '+e.definition).includes(w))).sort((a,b)=>a.term.localeCompare(b.term,'en'));
   }
-  function mark(id,value){progress[id]=value;try{localStorage.setItem(KEY,JSON.stringify(progress));}catch(_){}}
+  function mark(id,value){progress[id]=value;try{localStorage.setItem(KEY,JSON.stringify(progress));storageError=false;}catch(_){storageError=true;}}
   function random(arr){return arr[Math.floor(Math.random()*arr.length)];}
   function shuffle(arr){const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
   function questionFor(pool,previous){if(pool.length<4)return null;const p=pool.filter(x=>x.id!==previous);const answer=random(p.length?p:pool);const options=shuffle([answer,...shuffle(pool.filter(x=>x.id!==answer.id&&x.term!==answer.term)).filter((x,i,a)=>a.findIndex(y=>y.term===x.term)===i).slice(0,3)]);return options.length===4?{answer,options,choice:null}:null;}
@@ -34,7 +34,7 @@
     const countCore=data.entries.filter(e=>e.group==='core').length, countExtra=data.entries.filter(e=>e.group==='extra').length;
     root.append(el('small','Source: glossary lists dated 6 December 2026. Text recovered from PDFs remains subject to instructor verification.'));
     const nav=el('div',null,'study-nav');
-    for(const [k,t] of [['dictionary','Terms'],['cards','Flashcards'],['quiz','Practice quiz'],['progress','Progress']])nav.append(btn(t,()=>{mode=k;revealed=false;question=null;draw(root);},mode===k?'active':''));
+    for(const [k,t] of [['dictionary','Terms'],['cards','Flashcards'],['quiz','Practice quiz'],['progress','Progress']])nav.append(btn(t,()=>{mode=k;draw(root);},mode===k?'active':''));
     root.append(nav);
     const filters=el('div',null,'study-filters');
     const scopeLabel=el('label','Study material'),scope=el('select');
@@ -55,11 +55,12 @@
     const base=filtered(data.entries,group,query,false,progress);
     const nKnown=base.filter(e=>progress[e.id]==='known').length;
     const line=el('p',pool.length+' terms · '+nKnown+' / '+base.length+' marked as mastered','study-count');line.setAttribute('aria-live','polite');out.append(line);
+    if(storageError){const warning=el('p',"Local storage is unavailable or saving failed. Marks are visible during this session but may be lost after reopening.",'notice');warning.setAttribute('role','status');out.append(warning);}
     if(mode==='progress'){
       const bar=el('progress');bar.max=Math.max(1,base.length);bar.value=nKnown;bar.setAttribute('aria-label','Mastered terms');out.append(bar);
       out.append(el('p','To review: '+base.filter(e=>progress[e.id]==='review').length+' · Not yet marked: '+base.filter(e=>!progress[e.id]).length));
       out.append(el('small','Progress is self-assessed and stored on this device. It is not an official grade and is not sent to the department.'));
-      out.append(btn('Reset progress',()=>{if(confirm('Are you sure you want to reset your local study progress?')){progress={};try{localStorage.removeItem(KEY)}catch(_){}renderOutput(out);}}));
+      out.append(btn('Reset progress',()=>{if(confirm('Are you sure you want to reset your local study progress?')){progress={};try{localStorage.removeItem(KEY);storageError=false;}catch(_){storageError=true;}renderOutput(out);}}));
       return;
     }
     if(!pool.length&&!(mode==='quiz'&&question&&question.choice!==null)){out.append(el('p','No matching terms. Adjust your search or filter.'));return;}
@@ -86,6 +87,7 @@
       out.append(actions);return;
     }
     if(mode==='quiz'){
+      if(question&&question.choice===null&&!pool.some(e=>e.id===question.answer.id))question=null;
       if(!question)question=questionFor(pool,null);
       if(!question){out.append(el('p','At least four distinct terms are needed for a quiz. Broaden your filter.'));return;}
       const q=question;const card=el('section',null,'study-flashcard');card.append(el('small','Practice question · not an official exam question'),el('h3','Which term matches this definition?'),el('p',q.answer.definition));
@@ -97,9 +99,11 @@
     }
   }
   window.renderStudyEN = function(root){
-    if(data){draw(root);return;}
-    root.append(el('h2','BioBenny Dictionary'),el('p','Loading glossary…'));
-    load().then(()=>{if(tab==='Study'&&lang==='EN'&&courses[current]?.code==='AOK-OAK151')draw(root);}).catch(()=>{if(tab!=='Study')return;root.replaceChildren(el('h2','Glossary'),el('p','Unable to load the glossary.'));root.append(btn('Retry',()=>window.renderStudyEN(root)));});
+    const ticket=++requestId;
+    const active=()=>ticket===requestId&&tab==='Study'&&lang==='EN'&&courses[current]?.code==='AOK-OAK151';
+    if(data){if(active())draw(root);return;}
+    root.replaceChildren(el('h2','BioBenny Dictionary'),el('p',"Loading glossary…"));
+    load().then(()=>{if(active())draw(root);}).catch(()=>{if(!active())return;root.replaceChildren(el('h2',"Glossary"),el('p',"Unable to load the glossary."));root.append(btn("Retry",()=>window.renderStudyEN(root)));});
   };
   window.bioBennyStudyTestEN={filtered,questionFor,norm};
 })();
