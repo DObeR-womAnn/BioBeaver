@@ -24,6 +24,9 @@
   const note=document.createElement('span');note.setAttribute('aria-live','polite');
   const button=document.createElement('button');button.type='button';
   bar.append(note,button);footer.after(bar);
+  const top=bar.cloneNode(true);top.classList.add('app-version-top');
+  const topNote=top.querySelector('span'),topButton=top.querySelector('button');
+  const header=document.querySelector('header');if(header)header.after(top);
   const words={
     hu:{update:'Új verzió elérhető',refresh:'Frissítés',open:'Frissítés megnyitása',error:'Az új verzió nem ellenőrizhető'},
     en:{update:'New version available',refresh:'Refresh',open:'Open update',error:'Unable to check for updates'},
@@ -33,8 +36,10 @@
     const t=words[document.documentElement.lang.toLowerCase()]||words.hu;
     note.textContent='BioBenny · v'+version+(latest?' · '+t.update+' (v'+latest+')':failed?' · '+t.error:'');
     button.textContent=latest?t.open:t.refresh;
+    topNote.textContent=note.textContent;topButton.textContent=button.textContent;
+    top.dataset.update=String(Boolean(latest));
   }
-  button.addEventListener('click',()=>location.replace(freshURL(latest)));
+  for(const control of [button,topButton])control.addEventListener('click',()=>location.replace(freshURL(latest)));
   new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
   draw();
   function noteInteraction(){interacted=true;}
@@ -62,7 +67,7 @@
     finally{inFlight=false;}
   }
   window.addEventListener('pageshow',e=>check(!e.persisted));
-  document.addEventListener('visibilitychange',()=>{if(!document.hidden)check(false);});
-  window.addEventListener('focus',()=>check(false));
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)check(!interacted);});
+  window.addEventListener('focus',()=>check(!interacted));
   check(true);
 })();
