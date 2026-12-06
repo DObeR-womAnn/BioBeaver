@@ -5,11 +5,12 @@
 </p>
 
 <h1 align="center">BioBenny™ the Beaver</h1>
-<p align="center"><strong>Biology with a bite!</strong></p>
+<p align="center"><strong>Your Pocket Professor</strong><br>Biology with a bite!</p>
+<p align="center">A biológus zsebprofesszorod · Your Pocket Professor · Dein Professor für die Hosentasche</p>
 <p align="center">BioBeaver™ · MdBio<br>Department of Medical Biology<br>Albert Szent-Györgyi Medical School · University of Szeged</p>
 <p align="center"><a href="https://dober-womann.github.io/BioBeaver/">Open BioBenny · Megnyitás · Öffnen</a></p>
 
-Mobile-friendly student information assistant for the Department of Medical Biology, University of Szeged.
+Mobile-friendly, curriculum-integrated learning companion for medical biology education at the University of Szeged. “Your Pocket Professor” is a playful description of the educational tool, not an academic title or a substitute for instructors.
 
 **Status:** v0.6 development series, 2026/27 autumn semester. Hungarian, English and German interfaces. Fifteen course entries (7 Hungarian, 7 English, 1 German). The Hungarian and English Cell Biology and Molecular Genetics I study modules each contain 886 glossary entries (641 core, 245 extra), flashcards and practice questions, with separate local progress tracking. PDF transcriptions remain subject to instructor verification. Rule-based, not generative AI. Course rules and uncertain dates must be checked against the official CooSpace/Neptun announcements before student-wide release.
 
