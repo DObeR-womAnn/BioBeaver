@@ -32,7 +32,6 @@
     root.append(el('h2','BioBenny Dictionary'),el('p','Cell Biology and Molecular Genetics I · English program'));
     if(data.coverage?.core?.partial||data.coverage?.extra?.partial)root.append(el('div','This glossary is incomplete. Check CooSpace for the complete official list.','notice'));
     const countCore=data.entries.filter(e=>e.group==='core').length, countExtra=data.entries.filter(e=>e.group==='extra').length;
-    root.append(el('small','Source: glossary lists dated 6 December 2026. Text recovered from PDFs remains subject to instructor verification.'));
     const nav=el('div',null,'study-nav');
     for(const [k,t] of [['dictionary','Terms'],['cards','Flashcards'],['quiz','Practice quiz'],['progress','Progress']])nav.append(btn(t,()=>{mode=k;revealed=false;question=null;draw(root);},mode===k?'active':''));
     root.append(nav);

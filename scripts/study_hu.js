@@ -32,7 +32,6 @@
     root.append(el('h2','BioBenny Dictionary – Fogalomtár'),el('p','Sejtbiológia és molekuláris genetika I. · Magyar képzés'));
     if(data.coverage?.core?.partial||data.coverage?.extra?.partial)root.append(el('div','A fogalomtár részleges. A teljes hivatalos listát a CooSpace-en ellenőrizd.','notice'));
     const countCore=data.entries.filter(e=>e.group==='core').length, countExtra=data.entries.filter(e=>e.group==='extra').length;
-    root.append(el('small','Forrás: a 2026. december 6-i fogalomlisták. A PDF-ekből átírt szövegek szöveghűsége még oktatói ellenőrzést igényel.'));
     const nav=el('div',null,'study-nav');
     for(const [k,t] of [['dictionary','Fogalmak'],['cards','Tanulókártyák'],['quiz','Gyakorló teszt'],['progress','Haladás']])nav.append(btn(t,()=>{mode=k;revealed=false;question=null;draw(root);},mode===k?'active':''));
     root.append(nav);
