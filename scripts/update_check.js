@@ -26,7 +26,7 @@
   bar.append(note,button);footer.after(bar);
   const top=bar.cloneNode(true);top.classList.add('app-version-top');
   const topNote=top.querySelector('span'),topButton=top.querySelector('button');
-  const header=document.querySelector('header');if(header)header.after(top);
+  const mount=document.getElementById('headerUpdate');const header=document.querySelector('header');if(mount)mount.append(top);else if(header)header.after(top);
   const words={
     hu:{update:'Új verzió elérhető',refresh:'Frissítés',open:'Frissítés megnyitása',error:'Az új verzió nem ellenőrizhető'},
     en:{update:'New version available',refresh:'Refresh',open:'Open update',error:'Unable to check for updates'},

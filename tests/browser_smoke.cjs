@@ -26,6 +26,12 @@ const server=http.createServer((req,res)=>{
      });
      const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
      await page.goto(url);await page.locator('#bioQuestion').waitFor();
+     await page.locator('#headerUpdate .app-version-top button').waitFor();
+     assert.equal(await page.locator('header #installGuide').count(),1);
+     assert.equal(await page.locator('header .brand img[alt="MdBio"]').count(),1);
+     assert.ok(await page.locator('header .brand img').evaluate(img=>img.complete&&img.naturalWidth>0));
+     const layout=await page.evaluate(()=>{const a=document.querySelector('.header-inner').getBoundingClientRect(),b=document.querySelector('main').getBoundingClientRect();return Math.abs(a.left-b.left)<3&&Math.abs(a.width-b.width)<3});
+     assert.ok(layout,'Header/main width alignment');
      const guide=page.locator('#installGuide');assert.equal(await guide.getAttribute('open'),null);await guide.locator('summary').click();assert.ok(await guide.locator('#installAppleSteps').isVisible());assert.match(await guide.locator('#installAppleSteps').innerText(),/Főképernyőhöz/);await page.locator('#languages').getByRole('button',{name:'English',exact:true}).click();assert.match(await guide.locator('#installAppleSteps').innerText(),/Add to Home Screen/);assert.notEqual(await guide.getAttribute('open'),null);await page.locator('#languages').getByRole('button',{name:'Deutsch',exact:true}).click();assert.match(await guide.locator('#installAppleSteps').innerText(),/Home-Bildschirm/);await page.locator('#languages').getByRole('button',{name:'Magyar',exact:true}).click();await guide.locator('summary').click();assert.equal(await guide.getAttribute('open'),null);
 
      assert.equal(await page.locator('#institutionDepartment').innerText(),'Orvosi Biológiai Intézet');
