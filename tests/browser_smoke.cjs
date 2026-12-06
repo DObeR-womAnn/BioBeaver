@@ -27,7 +27,7 @@ const server=http.createServer((req,res)=>{
      const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
      await page.goto(url);await page.locator('#bioQuestion').waitFor();
      assert.equal(await page.locator('#institutionDepartment').innerText(),'Orvosi Biológiai Intézet');
-     const overflow=async()=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),name+' overflow at '+width);
+     const overflow=async()=>{const info=await page.evaluate(()=>({viewport:innerWidth,scroll:document.documentElement.scrollWidth,offenders:[...document.querySelectorAll('body *')].map(e=>({tag:e.tagName,id:e.id,cls:String(e.className),right:Math.round(e.getBoundingClientRect().right),left:Math.round(e.getBoundingClientRect().left),width:Math.round(e.getBoundingClientRect().width)})).filter(e=>e.right>innerWidth+2||e.left< -2).slice(0,15)}));assert.ok(info.scroll<=info.viewport+2,name+' overflow at '+width+' '+JSON.stringify(info));};
      await overflow();
      await page.locator('#nav').getByRole('button',{name:'Fogalomtár és tanulás',exact:true}).click();
      await page.locator('.study-term').first().waitFor();assert.equal(await page.locator('.study-term').count(),886);
@@ -48,6 +48,24 @@ const server=http.createServer((req,res)=>{
      await page.locator('#languages').getByRole('button',{name:'Deutsch'}).click();
      assert.equal(await page.locator('#institutionUniversity').innerText(),'Universität Szeged');
      await page.locator('#nav').getByRole('button',{name:/Vorlesungsbonus/}).click();await overflow();
+     // Exercise all course variants and every available navigation tab.
+     for(const language of ['Magyar','English','Deutsch']){
+       await page.locator('#languages').getByRole('button',{name:language,exact:true}).click();
+       const options=await page.locator('#course option').evaluateAll(nodes=>nodes.map(n=>n.value));
+       assert.equal(options.length,language==='Deutsch'?1:7);
+       for(const value of options){
+         await page.locator('#course').selectOption(value);
+         await page.locator('#bioQuestion').waitFor();
+         await overflow();
+         const count=await page.locator('#nav button').count();
+         for(let i=1;i<count;i++){
+           await page.locator('#nav button').nth(i).click();
+           if(await page.locator('.study-nav').count()===0&&await page.locator('#content').getByText(/betöltése|Loading glossary/).count())await page.locator('.study-nav').waitFor();
+           assert.ok((await page.locator('#content').innerText()).trim().length>0);
+           await overflow();
+         }
+       }
+     }
      await page.reload();assert.ok(await page.evaluate(()=>Object.values(JSON.parse(localStorage.getItem('biobenny-study-hu-v1'))).includes('known')));
      assert.deepEqual(errors,[],name+' '+width+' uncaught errors');
      console.log('PASS '+name+' '+width+'px');
