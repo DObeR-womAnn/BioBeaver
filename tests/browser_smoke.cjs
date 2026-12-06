@@ -60,7 +60,7 @@ const server=http.createServer((req,res)=>{
      for(const language of ['Magyar','English','Deutsch']){
        await page.locator('#languages').getByRole('button',{name:language,exact:true}).click();
        const options=await page.locator('#course option').evaluateAll(nodes=>nodes.map(n=>n.value));
-       assert.equal(options.length,language==='Deutsch'?1:7);
+       assert.equal(options.length,language==='Deutsch'?3:7);
        for(const value of options){
          await page.locator('#course').selectOption(value);
          await page.locator('#bioQuestion').waitFor();

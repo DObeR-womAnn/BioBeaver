@@ -3,8 +3,8 @@ const fs=require('node:fs'),assert=require('node:assert/strict'),vm=require('nod
 const h=fs.readFileSync('index.html','utf8');
 const read=p=>fs.readFileSync(p,'utf8');
 const courses=JSON.parse(h.match(/<script[^>]*id="data"[^>]*>([\s\S]*?)<\/script>/)[1]);
-assert.equal(courses.length,15);
-assert.deepEqual(['HU','EN','DE'].map(l=>courses.filter(c=>c.lang===l).length),[7,7,1]);
+assert.equal(courses.length,17);
+assert.deepEqual(['HU','EN','DE'].map(l=>courses.filter(c=>c.lang===l).length),[7,7,3]);
 for(const c of courses){assert.ok(c.name&&c.source);assert.ok(c.translations[c.lang].length);for(const r of c.translations[c.lang])assert.ok(r.q.trim()&&r.a.trim());}
 let n=0;const eq=(a,b)=>{assert.equal(a,b);n++};
 const calc=h.slice(h.indexOf('function lectureBonus'),h.indexOf('function germanLectureCalculator'));
@@ -46,10 +46,10 @@ for(const c of courses.filter(c=>c.calcKind!=='none')){
  const flat=n=>[n,...n.children.flatMap(flat)], inputs=flat(root).filter(x=>x.tag==='input'),result=flat(root).find(x=>x.className==='msg');
  assert.ok(inputs.length&&result,c.calcKind);
  function set(n,q=0,g1=3,g2=3){inputs[0].value=String(n);if(inputs[1])inputs[1].value=String(q);if(inputs[2])inputs[2].value=String(g1);if(inputs[3])inputs[3].value=String(g2);inputs[0].oninput();return result.textContent;}
- const max=Number(inputs[0].max);
+ const max=c.calcKind==='practiceDE'?7:Number(inputs[0].max);
  for(let n=0;n<=max;n++){
   const out=set(n);
-  if(['practice','practiceEN'].includes(c.calcKind))eq(out,n<=2?'No further action under the absence threshold.':n===3?'Oral report required during exam period for practical signature.':'Cannot register for exam; semester must be repeated.');
+  if(c.calcKind==='practiceDE')assert.ok(out.includes(n===0?'Keine Fehlzeiten':n===1?'Attest':n===2?'Referat':'Keine Zulassung'));else if(['practice','practiceEN'].includes(c.calcKind))eq(out,n<=2?'No further action under the absence threshold.':n===3?'Oral report required during exam period for practical signature.':'Cannot register for exam; semester must be repeated.');
   else if(['frontiersHU','frontiersEN'].includes(c.calcKind))eq(out,'Pre-exam bonus: '+(n===0?3:n<=2?2:n===3?1:0)+'\nExam bonus: '+(n===0?15:n<=2?10:n===3?5:0));
   else if(['geneticHU','geneticEN'].includes(c.calcKind))eq(out,'Pre-exam bonus: '+(n===0?2:n===1?1:0)+'\nExam bonus: '+(n<=1?5:0));
   else if(c.calcKind==='basicsHU')eq(out,(n<=1?'10 bónuszpont':n<=3?'5 bónuszpont':'0 bónuszpont')+'\nAz elővizsgán és a vizsgán egyaránt.');
@@ -58,7 +58,8 @@ for(const c of courses.filter(c=>c.calcKind!=='none')){
   else assert.ok(out.includes(' / 15'));
   checks++;
  }
- for(const v of [-1,0.5,max+1,'']){const out=set(v);assert.ok(/gültige ganze Zahlen|Enter valid whole numbers/.test(out),c.calcKind+' invalid '+v+': '+out);checks++;}
+ for(const v of c.calcKind==='practiceDE'?[-1,0.5,'']:[-1,0.5,max+1,'']){const out=set(v);assert.ok(/gültige ganze Zahlen|Enter valid whole numbers/.test(out),c.calcKind+' invalid '+v+': '+out);checks++;}
+ if(c.calcKind==='mainDE'){assert.ok(set(0,17,1,5).includes('Gesamtbonus nicht bestimmbar'));assert.ok(set(0,42,1,5).includes('nicht zugelassen'));assert.ok(set(0,42,2,2).includes('Voraussetzung erfüllt'));checks+=3;}
  if(inputs[1]){const out=set(max,1);assert.ok(/Zu viele Testantworten|Quiz answers exceed/.test(out));checks++;}
 }
 console.log('Calculator DOM-double cases: '+checks);
