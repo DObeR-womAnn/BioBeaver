@@ -11,7 +11,7 @@
 
 Mobile-friendly student information assistant for the Department of Medical Biology, University of Szeged.
 
-**Status:** v0.6 development series, 2026/27 autumn semester. Hungarian, English and German interfaces. Fifteen course entries (7 Hungarian, 7 English, 1 German). The Hungarian Cell Biology and Molecular Genetics I study module contains 886 glossary entries (641 core, 245 extra), flashcards and practice questions. PDF transcriptions remain subject to instructor verification. Rule-based, not generative AI. Course rules and uncertain dates must be checked against the official CooSpace/Neptun announcements before student-wide release.
+**Status:** v0.6 development series, 2026/27 autumn semester. Hungarian, English and German interfaces. Fifteen course entries (7 Hungarian, 7 English, 1 German). The Hungarian and English Cell Biology and Molecular Genetics I study modules each contain 886 glossary entries (641 core, 245 extra), flashcards and practice questions, with separate local progress tracking. PDF transcriptions remain subject to instructor verification. Rule-based, not generative AI. Course rules and uncertain dates must be checked against the official CooSpace/Neptun announcements before student-wide release.
 
 ## Rights and educational use
 
