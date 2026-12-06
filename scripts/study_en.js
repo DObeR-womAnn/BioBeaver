@@ -27,7 +27,9 @@
   function questionFor(pool,previous){if(pool.length<4)return null;const p=pool.filter(x=>x.id!==previous);const answer=random(p.length?p:pool);const options=shuffle([answer,...shuffle(pool.filter(x=>x.id!==answer.id&&x.term!==answer.term)).filter((x,i,a)=>a.findIndex(y=>y.term===x.term)===i).slice(0,3)]);return options.length===4?{answer,options,choice:null}:null;}
 
   function speak(e){if(typeof speakBeaver==='function'){speakBeaver(e.term+'. '+e.definition,null);}}
+  function stopStudyVoice(){if(typeof stopBeaver==='function')stopBeaver();}
   function draw(root){
+    stopStudyVoice();
     root.replaceChildren();
     root.append(el('h2','BioBenny Dictionary'),el('p','Cell Biology and Molecular Genetics I · English program'));
     if(data.coverage?.core?.partial||data.coverage?.extra?.partial)root.append(el('div','This glossary is incomplete. Check CooSpace for the complete official list.','notice'));
@@ -50,6 +52,7 @@
     refresh();
   }
   function renderOutput(out){
+    stopStudyVoice();
     out.replaceChildren();
     const pool=filtered(data.entries,group,query,reviewOnly,progress);
     const base=filtered(data.entries,group,query,false,progress);
