@@ -25,7 +25,7 @@
   function random(arr){return arr[Math.floor(Math.random()*arr.length)];}
   function shuffle(arr){const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
   function questionFor(pool,previous){if(pool.length<4)return null;const p=pool.filter(x=>x.id!==previous);const answer=random(p.length?p:pool);const options=shuffle([answer,...shuffle(pool.filter(x=>x.id!==answer.id&&x.term!==answer.term)).filter((x,i,a)=>a.findIndex(y=>y.term===x.term)===i).slice(0,3)]);return options.length===4?{answer,options,choice:null}:null;}
-  function source(e){return labelFor(e)+' · forrás: '+(e.group==='core'?'törzsanyag-definíciók(1).pdf':'extra-definíciók(1).pdf')+' · '+e.page+'. oldal';}
+
   function speak(e){if(typeof speakBeaver==='function'){speakBeaver(e.term+'. '+e.definition,null);}}
   function draw(root){
     root.replaceChildren();
@@ -71,13 +71,13 @@
         const item=el('article',null,'study-term');item.append(el('strong',e.term),el('small',labelFor(e),'study-category'),el('p',e.definition));
         const actions=el('div',null,'study-actions');
         actions.append(btn('🔊 Felolvasás',()=>speak(e)),btn(progress[e.id]==='known'?'✓ Tudom':'Tudom',()=>{mark(e.id,'known');renderOutput(out);}),btn('Ismétlendő',()=>{mark(e.id,'review');renderOutput(out);}));
-        item.append(actions,el('small',source(e)));fragment.append(item);
+        item.append(actions);fragment.append(item);
       }out.append(fragment);return;
     }
     if(mode==='cards'){
       let e=pool.find(x=>x.id===cardId);if(!e){e=random(pool);cardId=e.id;revealed=false;}
       const card=el('section',null,'study-flashcard');card.append(el('small',labelFor(e)),el('h3',e.term));
-      if(revealed){card.append(el('p',e.definition),el('small',source(e)),btn('🔊 Felolvasás',()=>speak(e)));}
+      if(revealed){card.append(el('p',e.definition),btn('🔊 Felolvasás',()=>speak(e)));}
       else{card.append(el('p','Mondd el magadban vagy hangosan a definíciót, majd ellenőrizd!'),btn('Definíció megmutatása',()=>{revealed=true;renderOutput(out);},'primary'));}
       out.append(card);
       function advance(value){if(value)mark(e.id,value);const nextPool=filtered(data.entries,group,query,reviewOnly,progress).filter(x=>x.id!==e.id);cardId=nextPool.length?random(nextPool).id:null;revealed=false;renderOutput(out);}
@@ -92,7 +92,7 @@
       const opts=el('div',null,'study-options');
       for(const e of q.options){const b=btn(e.term,()=>{if(q.choice!==null)return;q.choice=e.id;session.total++;if(e.id===q.answer.id)session.correct++;mark(q.answer.id,e.id===q.answer.id?'known':'review');renderOutput(out);},q.choice!==null?(e.id===q.answer.id?'study-correct':e.id===q.choice?'study-wrong':''):'');b.disabled=q.choice!==null;opts.append(b);}
       card.append(opts);
-      if(q.choice!==null){card.append(el('p',q.choice===q.answer.id?'Helyes válasz!':'A helyes válasz: '+q.answer.term),el('small',source(q.answer)));card.append(btn('Következő kérdés',()=>{question=questionFor(filtered(data.entries,group,query,reviewOnly,progress),q.answer.id);renderOutput(out);},'primary'));}
+      if(q.choice!==null){card.append(el('p',q.choice===q.answer.id?'Helyes válasz!':'A helyes válasz: '+q.answer.term),el('small',labelFor(q.answer)));card.append(btn('Következő kérdés',()=>{question=questionFor(filtered(data.entries,group,query,reviewOnly,progress),q.answer.id);renderOutput(out);},'primary'));}
       out.append(card,el('p','Helyes válaszok ebben a gyakorlásban: '+session.correct+' / '+session.total));return;
     }
   }
