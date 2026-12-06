@@ -26,6 +26,8 @@ const server=http.createServer((req,res)=>{
      });
      const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
      await page.goto(url);await page.locator('#bioQuestion').waitFor();
+     const guide=page.locator('#installGuide');assert.equal(await guide.getAttribute('open'),null);await guide.locator('summary').click();assert.ok(await guide.locator('#installAppleSteps').isVisible());assert.match(await guide.locator('#installAppleSteps').innerText(),/Főképernyőhöz/);await page.locator('#languages').getByRole('button',{name:'English',exact:true}).click();assert.match(await guide.locator('#installAppleSteps').innerText(),/Add to Home Screen/);assert.notEqual(await guide.getAttribute('open'),null);await page.locator('#languages').getByRole('button',{name:'Deutsch',exact:true}).click();assert.match(await guide.locator('#installAppleSteps').innerText(),/Home-Bildschirm/);await page.locator('#languages').getByRole('button',{name:'Magyar',exact:true}).click();await guide.locator('summary').click();assert.equal(await guide.getAttribute('open'),null);
+
      assert.equal(await page.locator('#institutionDepartment').innerText(),'Orvosi Biológiai Intézet');
      const overflow=async()=>{const info=await page.evaluate(()=>({viewport:innerWidth,scroll:document.documentElement.scrollWidth,offenders:[...document.querySelectorAll('body *')].map(e=>({tag:e.tagName,id:e.id,cls:String(e.className),right:Math.round(e.getBoundingClientRect().right),left:Math.round(e.getBoundingClientRect().left),width:Math.round(e.getBoundingClientRect().width)})).filter(e=>e.right>innerWidth+2||e.left< -2).slice(0,15)}));assert.ok(info.scroll<=info.viewport+2,name+' overflow at '+width+' '+JSON.stringify(info));};
      await overflow();
