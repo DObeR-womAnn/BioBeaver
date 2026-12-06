@@ -1,0 +1,5 @@
+# Student pilot QA
+Baseline: v0.6.37, commit ee7b04fc827511f8c9688d1e3ff2376281b98e14.
+Initial direct execution: 90,702 assertions, zero failures, for HU/EN main course arithmetic and bilingual glossary search/filter/quiz functions. Data structure: 886 entries per language, 641 core + 245 extra, no duplicate IDs or normalized terms, no missing definitions or out-of-range source pages. These are not source-text or pedagogical validation.
+Chat matching: unrelated train questions could trigger exam dates and Hungarian inflected bonus-point queries were missed. Candidate conservative matcher in this branch; validate broader real-world questions before merge. The schedule shortcut still requires separate testing.
+Outstanding: compare course rules to original official sources, review all definitions against PDFs, validate other calculator UI branches and German bonus UI, browser/mobile/voice/refresh/persistence tests, rights approval before student-wide release. No production changes in this branch.
