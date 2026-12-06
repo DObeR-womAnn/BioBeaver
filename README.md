@@ -13,6 +13,17 @@ Mobile-friendly student information assistant for the Department of Medical Biol
 
 **Status:** v0.6 development series, 2026/27 autumn semester. Hungarian, English and German interfaces. Fifteen course entries (7 Hungarian, 7 English, 1 German). The Hungarian Cell Biology and Molecular Genetics I study module contains 886 glossary entries (641 core, 245 extra), flashcards and practice questions. PDF transcriptions remain subject to instructor verification. Rule-based, not generative AI. Course rules and uncertain dates must be checked against the official CooSpace/Neptun announcements before student-wide release.
 
+## Rights and educational use
+
+**© 2026 — All rights reserved by the respective rights holders, insofar as legally protected.** Public access and free educational use do not constitute an open-source licence. The project-specific rights notice is interim pending institutional review; statutory exceptions, GitHub terms and third-party licences remain unaffected.
+
+- [Reserved-rights notice and limited educational use](LICENSE.md)
+- [Copyright and rights provenance](COPYRIGHT.md)
+- [Names and visual identity](TRADEMARKS.md)
+- [Educational use information (HU / EN / DE)](TERMS_OF_USE.md)
+- [Third-party notices](THIRD_PARTY_NOTICES.md)
+- [Suggested resource citation](CITATION.md)
+
 ## App icon
 
 The web application includes dedicated launcher icons for desktop and mobile devices.
