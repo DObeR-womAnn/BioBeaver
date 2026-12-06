@@ -31,6 +31,7 @@ def speech_text(text, lang):
     if lang == "HU":
         text = re.sub("BioBeaver", "Bájobíver", text, flags=re.I)
         text = re.sub("CooSpace", "kúszpész", text, flags=re.I)
+        text = re.sub(r"Hershey\s*[-–—]\s*Chase", "Hörsi Cséz", text, flags=re.I)
     return text
 
 def model_card(model, revision):
