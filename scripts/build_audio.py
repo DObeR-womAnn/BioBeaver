@@ -27,12 +27,20 @@ EXTRA = {
     "EN": ["How can I help with this course?", "No verified matching answer in this course. Please consult CooSpace or the department office."],
     "DE": ["Wie kann ich Ihnen zum Kurs helfen?", "Keine bestätigte Antwort zu dieser Frage. Bitte CooSpace oder das Institut kontaktieren."],
 }
-def speech_text(text, lang):
-    if lang == "HU":
-        text = re.sub("BioBeaver", "Bájobíver", text, flags=re.I)
-        text = re.sub("CooSpace", "kúszpész", text, flags=re.I)
-        text = re.sub(r"Hershey\s*[-–—]\s*Chase", "Hörsi Cséz", text, flags=re.I)
-    return text
+def load_pronunciation(source):
+    match = re.search(r"^const HU_PRONUNCIATION = (.+);$", source, re.M)
+    if not match:
+        raise RuntimeError("Shared Hungarian pronunciation dictionary missing")
+    rules = json.loads(match.group(1))
+    boundary = "A-Za-z0-9_ÁÉÍÓÖŐÚÜŰáéíóöőúüű"
+    compiled = re.compile("|".join(f"(?P<r{i}>(?<![{boundary}])(?:{p})(?![{boundary}]))" for i, (p, _) in enumerate(rules)), re.I)
+    return compiled, rules
+
+def speech_text(text, lang, pronunciation):
+    if lang != "HU":
+        return text
+    pattern, rules = pronunciation
+    return pattern.sub(lambda m: rules[int(m.lastgroup[1:])][1], text)
 
 def model_card(model, revision):
     locale, name, quality = model.split("-")
@@ -58,11 +66,19 @@ def schedule_text(course, lang):
 def main():
     source = (ROOT / "index.html").read_text(encoding="utf-8")
     courses = json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>', source, re.S).group(1))
+    pronunciation = load_pronunciation(source)
+    glossary = json.loads((ROOT / "data" / "definitions-hu.json").read_text(encoding="utf-8"))
+    definitions = [e["term"] + ". " + e["definition"] for e in glossary["entries"]]
+    if len(definitions) != len(glossary["entries"]) or not definitions:
+        raise RuntimeError("Empty or invalid glossary")
+    for original, expected in [("3’ transzdukció", "három vessző transzdukció"), ("Search and capture", "szörcs end kepcsör"), ("LINE-1", "lájn egy"), ("Replacement, Reduction, Refinement", "riplészment, ridáksön, rifájnment"), ("Hershey–Chase", "Hörsi Cséz")]:
+        if speech_text(original, "HU", pronunciation) != expected or speech_text(original, "EN", pronunciation) != original:
+            raise RuntimeError("Pronunciation self-test failed: " + original)
     with urlopen("https://huggingface.co/api/models/rhasspy/piper-voices", timeout=60) as response:
         revision = json.load(response)["sha"]
     if not re.fullmatch(r"[a-f0-9]{40}", revision):
         raise RuntimeError("Cannot pin the model repository revision")
-    manifest = {"schema": 1, "model_revision": revision, "voices": MODELS, "voice_names": VOICE_NAMES, "audio_processing": {"target_lufs": -18, "true_peak_dbtp": -2, "compression_ratio": 2}, "clips": {}}
+    manifest = {"schema": 1, "pronunciation_rules": len(pronunciation[1]), "glossary_entries": len(definitions), "model_revision": revision, "voices": MODELS, "voice_names": VOICE_NAMES, "audio_processing": {"target_lufs": -18, "true_peak_dbtp": -2, "compression_ratio": 2}, "clips": {}}
     with tempfile.TemporaryDirectory() as temp:
         tmp = Path(temp)
         bank = tmp / "audio"
@@ -71,18 +87,22 @@ def main():
             card = model_card(model, revision)
             (bank / f"{model}-MODEL_CARD.txt").write_text(card, encoding="utf-8")
             voice = PiperVoice.load(str(download_model(model, revision, tmp)))
-            texts = dict.fromkeys([GREET[lang], *EXTRA[lang], *(r["a"] for c in courses if c["lang"] == lang for r in c["translations"][lang]), *(schedule_text(c, lang) for c in courses if c["lang"] == lang and c.get("schedule"))])
+            texts = dict.fromkeys([GREET[lang], *EXTRA[lang], *(r["a"] for c in courses if c["lang"] == lang for r in c["translations"][lang]), *(schedule_text(c, lang) for c in courses if c["lang"] == lang and c.get("schedule")), *(definitions if lang == "HU" else [])])
             folder = bank / lang
             folder.mkdir()
             manifest["clips"][lang] = {}
             for text in texts:
-                spoken = speech_text(text, lang)
+                spoken = speech_text(text, lang, pronunciation)
                 key = hashlib.sha256((revision + "\n" + model + "\nnormalization-v1\n" + spoken).encode()).hexdigest()[:24]
                 wav = tmp / "clip.wav"
                 mp3 = folder / (key + ".mp3")
-                with wave.open(str(wav), "wb") as file:
-                    voice.synthesize_wav(spoken, file)
-                subprocess.run(["ffmpeg","-v","error","-y","-i",str(wav),"-af", "acompressor=threshold=0.125:ratio=2:attack=20:release=250,loudnorm=I=-18:LRA=7:TP=-2","-ar","44100","-ac","1","-codec:a","libmp3lame","-b:a","64k",str(mp3)],check=True)
+                previous = OUT / lang / mp3.name
+                if previous.is_file() and previous.stat().st_size >= 1000:
+                    shutil.copy2(previous, mp3)
+                else:
+                    with wave.open(str(wav), "wb") as file:
+                        voice.synthesize_wav(spoken, file)
+                    subprocess.run(["ffmpeg","-v","error","-y","-i",str(wav),"-af", "acompressor=threshold=0.125:ratio=2:attack=20:release=250,loudnorm=I=-18:LRA=7:TP=-2","-ar","44100","-ac","1","-codec:a","libmp3lame","-b:a","64k",str(mp3)],check=True)
                 if mp3.stat().st_size < 1000:
                     raise RuntimeError("Empty clip")
                 duration = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=noprint_wrappers=1:nokey=1", str(mp3)], text=True).strip())
@@ -95,6 +115,8 @@ def main():
         for lang, clips in manifest["clips"].items():
             if GREET[lang] not in clips or not all((bank / Path(p).relative_to("audio")).is_file() for p in clips.values()):
                 raise RuntimeError(f"Incomplete audio bank for {lang}")
+        if not all(t in manifest["clips"]["HU"] for t in definitions):
+            raise RuntimeError("Incomplete glossary audio bank")
         if OUT.exists():
             shutil.rmtree(OUT)
         shutil.copytree(bank, OUT)
