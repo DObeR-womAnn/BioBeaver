@@ -67,10 +67,13 @@ def main():
     source = (ROOT / "index.html").read_text(encoding="utf-8")
     courses = json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>', source, re.S).group(1))
     pronunciation = load_pronunciation(source)
-    glossary = json.loads((ROOT / "data" / "definitions-hu.json").read_text(encoding="utf-8"))
-    definitions = [e["term"] + ". " + e["definition"] for e in glossary["entries"]]
-    if len(definitions) != len(glossary["entries"]) or not definitions:
-        raise RuntimeError("Empty or invalid glossary")
+    definitions = {}
+    for language in ("HU", "EN"):
+        glossary = json.loads((ROOT / "data" / ("definitions-" + language.lower() + ".json")).read_text(encoding="utf-8"))
+        entries = glossary["entries"]
+        if not entries or any(not e.get("term") or not e.get("definition") for e in entries):
+            raise RuntimeError("Empty or invalid glossary: " + language)
+        definitions[language] = [e["term"] + ". " + e["definition"] for e in entries]
     for original, expected in [("3’ transzdukció", "három vessző transzdukció"), ("Search and capture", "szörcs end kepcsör"), ("LINE-1", "lájn egy"), ("Replacement, Reduction, Refinement", "riplészment, ridáksön, rifájnment"), ("Hershey–Chase", "Hörsi Cséz")]:
         if speech_text(original, "HU", pronunciation) != expected or speech_text(original, "EN", pronunciation) != original:
             raise RuntimeError("Pronunciation self-test failed: " + original)
@@ -78,7 +81,7 @@ def main():
         revision = json.load(response)["sha"]
     if not re.fullmatch(r"[a-f0-9]{40}", revision):
         raise RuntimeError("Cannot pin the model repository revision")
-    manifest = {"schema": 1, "pronunciation_rules": len(pronunciation[1]), "glossary_entries": len(definitions), "model_revision": revision, "voices": MODELS, "voice_names": VOICE_NAMES, "audio_processing": {"target_lufs": -18, "true_peak_dbtp": -2, "compression_ratio": 2}, "clips": {}}
+    manifest = {"schema": 1, "pronunciation_rules": len(pronunciation[1]), "glossary_entries": sum(len(v) for v in definitions.values()), "glossary_entries_by_language": {k: len(v) for k, v in definitions.items()}, "model_revision": revision, "voices": MODELS, "voice_names": VOICE_NAMES, "audio_processing": {"target_lufs": -18, "true_peak_dbtp": -2, "compression_ratio": 2}, "clips": {}}
     with tempfile.TemporaryDirectory() as temp:
         tmp = Path(temp)
         bank = tmp / "audio"
@@ -87,7 +90,7 @@ def main():
             card = model_card(model, revision)
             (bank / f"{model}-MODEL_CARD.txt").write_text(card, encoding="utf-8")
             voice = PiperVoice.load(str(download_model(model, revision, tmp)))
-            texts = dict.fromkeys([GREET[lang], *EXTRA[lang], *(r["a"] for c in courses if c["lang"] == lang for r in c["translations"][lang]), *(schedule_text(c, lang) for c in courses if c["lang"] == lang and c.get("schedule")), *(definitions if lang == "HU" else [])])
+            texts = dict.fromkeys([GREET[lang], *EXTRA[lang], *(r["a"] for c in courses if c["lang"] == lang for r in c["translations"][lang]), *(schedule_text(c, lang) for c in courses if c["lang"] == lang and c.get("schedule")), *definitions.get(lang, [])])
             folder = bank / lang
             folder.mkdir()
             manifest["clips"][lang] = {}
@@ -115,8 +118,9 @@ def main():
         for lang, clips in manifest["clips"].items():
             if GREET[lang] not in clips or not all((bank / Path(p).relative_to("audio")).is_file() for p in clips.values()):
                 raise RuntimeError(f"Incomplete audio bank for {lang}")
-        if not all(t in manifest["clips"]["HU"] for t in definitions):
-            raise RuntimeError("Incomplete glossary audio bank")
+        for language, texts in definitions.items():
+            if not all(t in manifest["clips"][language] for t in texts):
+                raise RuntimeError("Incomplete glossary audio bank: " + language)
         if OUT.exists():
             shutil.rmtree(OUT)
         shutil.copytree(bank, OUT)
