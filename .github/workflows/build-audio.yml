@@ -4,7 +4,6 @@ on:
   push:
     paths:
       - 'scripts/build_audio.py'
-      - '.github/workflows/build-audio.yml'
 permissions:
   contents: write
 concurrency:
@@ -13,7 +12,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,7 +22,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg
-          python -m pip install 'piper-tts>=1.3,<2'
+          python -m pip install 'piper-tts>=1.5,<2'
       - name: Generate licensed, normalized speech
         run: python scripts/build_audio.py
       - name: Verify and commit generated bank
