@@ -1,8 +1,25 @@
-# BioBeaver · MdBio
+<p align="center">
+  <a href="https://dober-womann.github.io/BioBeaver/">
+    <img src="icons/biobenny-512.png" alt="BioBenny – the BioBeaver mascot" width="160">
+  </a>
+</p>
+
+<h1 align="center">BioBenny™ the Beaver</h1>
+<p align="center"><strong>Biology with a bite!</strong></p>
+<p align="center">BioBeaver™ · MdBio<br>Department of Medical Biology<br>Albert Szent-Györgyi Medical School · University of Szeged</p>
+<p align="center"><a href="https://dober-womann.github.io/BioBeaver/">Open BioBenny · Megnyitás · Öffnen</a></p>
 
 Mobile-friendly student information assistant for the Department of Medical Biology, University of Szeged.
 
-**Status:** v0.6 test version, 2026/27 autumn semester. Hungarian, English and German interfaces. Eight course entries. Rule-based, not generative AI. Course rules and uncertain dates must be checked against the official CooSpace/Neptun announcements before student-wide release.
+**Status:** v0.6 development series, 2026/27 autumn semester. Hungarian, English and German interfaces. Fifteen course entries (7 Hungarian, 7 English, 1 German). The Hungarian Cell Biology and Molecular Genetics I study module contains 886 glossary entries (641 core, 245 extra), flashcards and practice questions. PDF transcriptions remain subject to instructor verification. Rule-based, not generative AI. Course rules and uncertain dates must be checked against the official CooSpace/Neptun announcements before student-wide release.
+
+## App icon
+
+The web application includes dedicated launcher icons for desktop and mobile devices.
+
+- [PNG icon (512 × 512)](icons/biobenny-512.png)
+- [Windows icon (ICO)](icons/biobenny.ico)
+- [Web app manifest](manifest.webmanifest)
 
 ## Publishing
 
