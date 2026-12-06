@@ -2,7 +2,7 @@
   "id": "./",
   "name": "BioBenny",
   "short_name": "BioBenny",
-  "description": "Az SZTE Orvosi Biológiai Intézet hallgatói asszisztense",
+  "description": "BioBenny – a biológus zsebprofesszorod. SZTE Orvosi Biológiai Intézet.",
   "lang": "hu",
   "start_url": "./",
   "scope": "./",
