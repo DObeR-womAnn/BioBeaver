@@ -1,0 +1,1941 @@
+{
+  "schema": 1,
+  "course": "AOK-OMK151",
+  "semester": "2026/27/1",
+  "status": "draft automated topic suggestions; instructor review required; no verified direct links supplied",
+  "topics": [
+    {
+      "id": "01",
+      "title": "1. A sejt",
+      "url": null,
+      "availability": "listed",
+      "verified": false
+    },
+    {
+      "id": "02",
+      "title": "2. DNS",
+      "url": null,
+      "availability": "listed",
+      "verified": false
+    },
+    {
+      "id": "03",
+      "title": "3. RNS-ek és fehérjék",
+      "url": null,
+      "availability": "listed",
+      "verified": false
+    },
+    {
+      "id": "04",
+      "title": "4. Genetikai szabályozás és epigenetika",
+      "url": null,
+      "availability": "listed",
+      "verified": false
+    },
+    {
+      "id": "05",
+      "title": "5. Sejtmembrán & transzportfolyamatok",
+      "url": null,
+      "availability": "listed",
+      "verified": false
+    },
+    {
+      "id": "06",
+      "title": "6. Humán genom",
+      "url": null,
+      "availability": "listed",
+      "verified": false
+    },
+    {
+      "id": "07",
+      "title": "7. Sejtciklus & sejtosztódás",
+      "url": null,
+      "availability": "listed",
+      "verified": false
+    },
+    {
+      "id": "08",
+      "title": "8. Evolúció",
+      "url": null,
+      "availability": "listed",
+      "verified": false
+    },
+    {
+      "id": "09-10",
+      "title": "9-10. Jelutak",
+      "url": null,
+      "availability": "listed",
+      "verified": false
+    },
+    {
+      "id": "11",
+      "title": "11. Öröklődés",
+      "url": null,
+      "availability": "listed",
+      "verified": false
+    },
+    {
+      "id": "12",
+      "title": "12. Vírusok és járványok",
+      "url": null,
+      "availability": "listed",
+      "verified": false
+    },
+    {
+      "id": "13",
+      "title": "13. Baktériumok & Mikrobiom",
+      "url": null,
+      "availability": "listed",
+      "verified": false
+    },
+    {
+      "id": "14",
+      "title": "14. A molekuláris biológia technikai arzenálja",
+      "url": null,
+      "availability": "planned",
+      "verified": false
+    }
+  ],
+  "otherMaterials": [
+    {
+      "title": "Tételsorok",
+      "url": null
+    },
+    {
+      "title": "Definíciók",
+      "url": null
+    },
+    {
+      "title": "Molekulalista",
+      "url": null
+    }
+  ],
+  "mapping": {
+    "core:Abiogenezis": [
+      "08"
+    ],
+    "core:Abortív fertőzés": [
+      "12"
+    ],
+    "core:Acentrioláris női meiózis, huoMTOC": [
+      "07"
+    ],
+    "core:Ac/Ds rendszer": [],
+    "core:Adaptív terápia": [],
+    "core:Adherens kapcsolat": [],
+    "core:Adjuváns": [
+      "12"
+    ],
+    "core:ADP-riboziláció": [],
+    "core:Aerob és anaerob légzés": [],
+    "core:Aeroszol": [],
+    "core:Agaróz-gélelektroforézis": [
+      "14"
+    ],
+    "core:Aggregáció": [],
+    "core:Akceleráció (szekuláris trend)": [],
+    "core:Aktinfilamentum (mikrofilamentum)": [
+      "01"
+    ],
+    "core:Aktivációs energia": [],
+    "core:Aktiváló és gátló foszforiláció": [
+      "09-10"
+    ],
+    "core:Aktív és passzív demetiláció": [
+      "04"
+    ],
+    "core:Aktív hely": [],
+    "core:Aktív transzport": [
+      "05"
+    ],
+    "core:Alapítóhatás": [
+      "08"
+    ],
+    "core:Aldóz és ketóz": [],
+    "core:Allél": [
+      "11"
+    ],
+    "core:Allélgyakoriság": [
+      "11"
+    ],
+    "core:Allosztéria": [],
+    "core:Alternatív poliadeniláció": [
+      "03"
+    ],
+    "core:Alternatív promóterhasználat": [
+      "04"
+    ],
+    "core:Alternatív splicing": [
+      "03"
+    ],
+    "core:Alu-elem": [
+      "06"
+    ],
+    "core:Amfipatikus": [],
+    "core:Amfoter jelleg": [],
+    "core:Aminoacilezés (a tRNS feltöltése)": [
+      "03"
+    ],
+    "core:Aminoacil-tRNS": [
+      "03"
+    ],
+    "core:Aminoacil-tRNS-szintetáz": [
+      "03"
+    ],
+    "core:Anafázis": [
+      "07"
+    ],
+    "core:Anafázis-promótáló komplex (APC)": [
+      "07"
+    ],
+    "core:Aneuploidia": [],
+    "core:Anterográd és retrográd transzport": [
+      "05"
+    ],
+    "core:Antibiotikum": [
+      "13"
+    ],
+    "core:Antibiotikum-rezisztencia mechanizmusai": [
+      "13"
+    ],
+    "core:Antibiotikum-rezisztencia, tolerancia és perzisztencia": [
+      "13"
+    ],
+    "core:Antigén": [
+      "12"
+    ],
+    "core:Antigénprezentáció": [
+      "12"
+    ],
+    "core:Antikodon": [
+      "03"
+    ],
+    "core:Antiparallel": [
+      "11"
+    ],
+    "core:Antiretrovirális kezelés": [
+      "12"
+    ],
+    "core:Antiszenz oligonukleotid (ASO)": [
+      "02"
+    ],
+    "core:Antiszenz RNS (cisz, transz)": [
+      "03"
+    ],
+    "core:Anyai életkor hatása (aneuploidia)": [],
+    "core:Anyai hatás": [],
+    "core:Apoptózis": [
+      "07"
+    ],
+    "core:Archaikus introgresszió": [
+      "08"
+    ],
+    "core:ARG (antibiotikum-rezisztenciagén)": [
+      "13"
+    ],
+    "core:Asztrális, kinetokor- és interpoláris mikrotubulusok": [
+      "07"
+    ],
+    "core:Attenuáció": [],
+    "core:Autofágia": [
+      "01"
+    ],
+    "core:Autoinduktor": [],
+    "core:Autokrin hatás": [
+      "09-10"
+    ],
+    "core:Autonóm és nem autonóm mobilis elem": [],
+    "core:Autoszomális domináns és recesszív öröklésmenet": [
+      "11"
+    ],
+    "core:Autoszóma és nemi kromoszóma": [
+      "06"
+    ],
+    "core:AU-gazdag elem (ARE)": [],
+    "core:Autotróf és heterotróf": [],
+    "core:Avery–MacLeod–McCarty-kísérlet": [],
+    "core:A Golgi cisz és transz oldala": [
+      "01"
+    ],
+    "core:A nukleinsavlánc polaritása (5’→3’)": [],
+    "core:A vírusok eredetének hipotézisei (regresszív, progresszív/szökési, vírus-először, kevert)": [
+      "12"
+    ],
+    "core:A, P és E hely": [
+      "03"
+    ],
+    "core:Állványfehérje (scaffold)": [
+      "03"
+    ],
+    "core:Átmeneti állapot": [],
+    "core:Bakteriális genom": [
+      "06",
+      "13"
+    ],
+    "core:Bakteriális növekedési görbe": [
+      "13"
+    ],
+    "core:Bakteriális ostor (flagellum)": [
+      "13"
+    ],
+    "core:Baktericid és bakteriosztatikus hatás": [
+      "13"
+    ],
+    "core:Bakteriofág": [
+      "12",
+      "13"
+    ],
+    "core:Baltimore-rendszer": [],
+    "core:Bazolaterális membrán": [
+      "05"
+    ],
+    "core:Báziskivágó javítás (BER)": [],
+    "core:Bázisszubsztitúció (pontmutáció)": [
+      "02"
+    ],
+    "core:Beltenyésztés": [],
+    "core:Bél–agy tengely": [],
+    "core:Bimbózás": [],
+    "core:Biofilm és EPS": [
+      "13"
+    ],
+    "core:Biomarker": [],
+    "core:Bivalens (tetrád)": [],
+    "core:Burkos és csupasz vírus": [
+      "12"
+    ],
+    "core:Cajal-test": [],
+    "core:Cargo és cargo receptor": [
+      "09-10"
+    ],
+    "core:Cdk-inhibitorok (CDKI)": [
+      "07"
+    ],
+    "core:Celluláris szeneszcencia": [
+      "07"
+    ],
+    "core:Centimorgan (cM)": [],
+    "core:Centromer": [
+      "07"
+    ],
+    "core:Centroszóma": [
+      "07"
+    ],
+    "core:Célhely-primált reverz transzkripció (TPRT)": [
+      "03"
+    ],
+    "core:Chaperon": [
+      "03"
+    ],
+    "core:Chargaff-szabály": [],
+    "core:Ciklinek": [
+      "07"
+    ],
+    "core:Ciklin-dependens kinázok (cdk)": [
+      "07"
+    ],
+    "core:Cilium és flagellum": [],
+    "core:Cisz-elem": [],
+    "core:Citokinézis": [
+      "07"
+    ],
+    "core:Citoplazma": [
+      "01"
+    ],
+    "core:Citoszkeleton": [
+      "01"
+    ],
+    "core:Citoszól": [
+      "01"
+    ],
+    "core:Coccus, bacillus, vibrio és spirális forma": [],
+    "core:CpG-sziget": [],
+    "core:CRISPR-spacer": [
+      "14"
+    ],
+    "core:CRISPR–Cas rendszer": [
+      "14"
+    ],
+    "core:Crossing over és kiazma": [
+      "11"
+    ],
+    "core:CTD-foszforiláció (Ser2/Ser5)": [
+      "09-10"
+    ],
+    "core:C-érték paradoxon": [],
+    "core:Cseppfertőzés": [
+      "12"
+    ],
+    "core:Csíraelmélet": [],
+    "core:Csíravonal-mozaikosság": [],
+    "core:Csomagolási (pakolási) szignál": [
+      "09-10"
+    ],
+    "core:Darwini evolúció": [
+      "08"
+    ],
+    "core:Deadeniláció és decapping": [],
+    "core:Degenerált (redundáns) genetikai kód": [],
+    "core:Degron": [],
+    "core:Dekódolóközpont": [],
+    "core:Deléció, duplikáció, inverzió, transzlokáció": [],
+    "core:Denaturáció": [],
+    "core:Depurináció és dezamináció": [
+      "02"
+    ],
+    "core:Deszenzitizáció": [],
+    "core:Dezmoszóma": [],
+    "core:De novo és fenntartó metiláció (hemimetilált hely)": [
+      "04"
+    ],
+    "core:De novo mutáció": [
+      "02"
+    ],
+    "core:Dinamikus instabilitás": [],
+    "core:Diploid, haploid": [],
+    "core:Diszbiózis": [
+      "13"
+    ],
+    "core:Diszulfidhíd": [],
+    "core:DNS-chip (microarray)": [
+      "02",
+      "14"
+    ],
+    "core:DNS-károsodási válasz (DDR)": [
+      "02"
+    ],
+    "core:DNS-kötő domének (HTH, cinkujj, leucin-cipzár, bHLH)": [
+      "02"
+    ],
+    "core:DNS-ligáz": [
+      "02"
+    ],
+    "core:DNS-metiláció": [
+      "02",
+      "04"
+    ],
+    "core:DNS-szekvenálás": [
+      "02",
+      "14"
+    ],
+    "core:DNS-transzpozon": [
+      "02",
+      "06"
+    ],
+    "core:Domesztikáció (transzpozonoké)": [
+      "06"
+    ],
+    "core:Domén": [],
+    "core:Domináns, recesszív": [
+      "11"
+    ],
+    "core:Effektor (primer, szekunder)": [],
+    "core:Efflux": [],
+    "core:Egyszerű diffúzió": [
+      "05"
+    ],
+    "core:Elektrokémiai gradiens": [],
+    "core:Elektronegativitás": [],
+    "core:Elsődleges és másodlagos aktív transzport": [
+      "05"
+    ],
+    "core:Elsődleges és másodlagos válaszgének": [],
+    "core:Endémia": [
+      "12"
+    ],
+    "core:Endocitózis": [
+      "05"
+    ],
+    "core:Endogén virális elem (EVE)": [
+      "12"
+    ],
+    "core:Endokrin kommunikáció": [
+      "09-10"
+    ],
+    "core:Endomembránrendszer": [
+      "05"
+    ],
+    "core:Endoplazmatikus retikulum (ER)": [
+      "01"
+    ],
+    "core:Endospóra": [
+      "13"
+    ],
+    "core:Endoszimbiózis": [
+      "13"
+    ],
+    "core:Endoszóma": [],
+    "core:Endotoxin": [
+      "13"
+    ],
+    "core:Enhanszer": [],
+    "core:Enzim": [
+      "03"
+    ],
+    "core:Enzim–szubsztrát komplex": [
+      "03"
+    ],
+    "core:Epidemiológiai háromszög": [],
+    "core:Epidémia": [
+      "12"
+    ],
+    "core:Epigenetikai sejtemlékezet": [
+      "04"
+    ],
+    "core:Epigenomszerkesztés (dCas9)": [
+      "14"
+    ],
+    "core:Episzóma": [],
+    "core:Epitranszkriptom / epitranszkriptomika": [],
+    "core:ER-stressz és UPR (kitekeredett fehérjékre adott válasz)": [
+      "03"
+    ],
+    "core:Esszenciális aminosav": [
+      "03"
+    ],
+    "core:Eu- és heterokromatin": [
+      "04"
+    ],
+    "core:Evolúció": [
+      "08"
+    ],
+    "core:Evo-devo": [],
+    "core:Exocitózis": [
+      "05"
+    ],
+    "core:Exon, intron": [],
+    "core:Expresszivitás": [
+      "11"
+    ],
+    "core:Extracelluláris mátrix (ECM)": [
+      "01"
+    ],
+    "core:Észterkötés": [],
+    "core:Facilitált diffúzió": [
+      "05"
+    ],
+    "core:Fagocitózis": [
+      "05"
+    ],
+    "core:Fehérje szerkezeti szintjei": [
+      "03"
+    ],
+    "core:Fehérjék célba juttatása (protein targeting)": [
+      "03"
+    ],
+    "core:Felület–térfogat arány": [],
+    "core:Fenotípus": [
+      "11"
+    ],
+    "core:Fermentáció (erjesztés)": [],
+    "core:Feromon": [],
+    "core:Fertilitási (F) plazmid": [
+      "13"
+    ],
+    "core:Fertilizáció": [],
+    "core:Fimbria és konjugációs pilus": [
+      "13"
+    ],
+    "core:Fisher–Muller-hatás": [],
+    "core:Fixáció": [],
+    "core:Fluid mozaik modell": [],
+    "core:Fokális adhézió": [],
+    "core:Fomit": [],
+    "core:Foszfodiészter kötés, cukor–foszfát gerinc": [],
+    "core:Foszforilációs kaszkád": [
+      "09-10"
+    ],
+    "core:Fototróf és kemotróf": [],
+    "core:Funkcióvesztő és funkciónyerő mutáció": [
+      "02"
+    ],
+    "core:Független öröklődés törvénye": [
+      "11"
+    ],
+    "core:Gap junction (réskapcsolat)": [],
+    "core:Gazdaváltás (spillover)": [],
+    "core:GEF és GAP": [],
+    "core:Gélelektroforézis": [
+      "14"
+    ],
+    "core:Generációs idő": [],
+    "core:Genetikai diverzitás (heterozigozitás)": [],
+    "core:Genetikai kód": [],
+    "core:Genetikai rekombináció": [],
+    "core:Genetikai sodródás": [
+      "08"
+    ],
+    "core:Genomika": [
+      "06"
+    ],
+    "core:Genomikus instabilitás": [
+      "06"
+    ],
+    "core:Genomi imprinting": [
+      "04",
+      "06"
+    ],
+    "core:Genomplaszticitás": [
+      "06"
+    ],
+    "core:Genotípus": [
+      "11"
+    ],
+    "core:Gén": [],
+    "core:Génexpresszió": [
+      "04"
+    ],
+    "core:Génfragmens": [],
+    "core:Glikokálix": [
+      "05"
+    ],
+    "core:Glikozidos kötés": [],
+    "core:Glikoziláció": [
+      "03"
+    ],
+    "core:Golgi-készülék": [
+      "01"
+    ],
+    "core:Gördülő gyűrű (σ) és théta (θ) replikáció": [
+      "02"
+    ],
+    "core:Gram-festés": [],
+    "core:Gram-pozitív és Gram-negatív baktérium": [
+      "13"
+    ],
+    "core:GU–AG szabály": [],
+    "core:G-protein-kapcsolt receptor (GPCR)": [
+      "09-10"
+    ],
+    "core:G0 fázis": [],
+    "core:G1, S, G2, M fázis": [],
+    "core:Gyenge (leaky) szkennelés": [],
+    "core:Gyűrűkromoszóma és izokromoszóma": [
+      "06"
+    ],
+    "core:Hajtű (szár–hurok) szerkezet": [],
+    "core:Hamilton-szabály": [],
+    "core:Haploinszufficiencia": [
+      "11"
+    ],
+    "core:Hayflick-limit": [],
+    "core:Hemidezmoszóma": [],
+    "core:Hemizigóta": [
+      "11"
+    ],
+    "core:Hershey–Chase-kísérlet": [],
+    "core:Heterokrónia": [],
+    "core:Heteroplazmia": [],
+    "core:Heterotópia": [],
+    "core:Hibás párosodás javítása (MMR)": [],
+    "core:Hidrofób hatás": [],
+    "core:Hidrogénkötés": [],
+    "core:Hidrolízis és kondenzáció": [],
+    "core:Hidrotermális kürtő-hipotézis": [],
+    "core:Hiperparazita": [],
+    "core:Homológ kromoszómák": [
+      "06"
+    ],
+    "core:Homológ rekombinációs javítás": [],
+    "core:Homoplazmia": [],
+    "core:Homozigóta, heterozigóta": [
+      "11"
+    ],
+    "core:Horizontális géntranszfer": [],
+    "core:Hox-gének": [],
+    "core:Humán Genom Projekt (HGP)": [
+      "06"
+    ],
+    "core:Igen/nem és fokozatos válasz": [],
+    "core:Ikerion": [],
+    "core:Ikozaéderes és helikális szimmetria": [],
+    "core:Immunhisztokémia": [],
+    "core:Imprintingkontroll-régió (ICR)": [
+      "04"
+    ],
+    "core:INDEL és kereteltolódás (frameshift)": [],
+    "core:Indukált illeszkedés": [],
+    "core:Induktor": [],
+    "core:Induktorkizárás": [],
+    "core:Iniciáció, elongáció, termináció (transzláció)": [
+      "03"
+    ],
+    "core:Inszulátor": [],
+    "core:Integráns és perifériás membránfehérje": [
+      "03",
+      "05"
+    ],
+    "core:Interfázis": [],
+    "core:Interferonrendszer": [],
+    "core:Intermedier filamentum": [
+      "01"
+    ],
+    "core:Intermedier öröklődés (hiányos dominancia)": [
+      "11"
+    ],
+    "core:Inter- és transzgenerációs hatás": [],
+    "core:Intragénikus rekombináció": [],
+    "core:Intronretenció": [],
+    "core:Ioncsatorna": [
+      "05"
+    ],
+    "core:Ionotróp és metabotróp receptor": [
+      "09-10"
+    ],
+    "core:IRES": [],
+    "core:Ismétlődés-expanzió és anticipáció": [],
+    "core:Ivari szelekció": [
+      "08"
+    ],
+    "core:Író–olvasó–törlő elv": [],
+    "core:JAK–STAT jelút": [
+      "09-10"
+    ],
+    "core:Járványgörbe": [
+      "12"
+    ],
+    "core:Jeldivergencia és jelkonvergencia": [
+      "08"
+    ],
+    "core:Jelerősítés (amplifikáció)": [],
+    "core:Jelmoduláció": [],
+    "core:Juxtakrin hatás": [],
+    "core:Kapcsolt transzkripció és transzláció": [
+      "03"
+    ],
+    "core:Kapcsoltság": [
+      "11"
+    ],
+    "core:Kapszid": [
+      "12"
+    ],
+    "core:Kapszomer": [],
+    "core:Kaszpázkaszkád (indító és végrehajtó kaszpázok)": [
+      "07"
+    ],
+    "core:Katabolitrepresszió": [],
+    "core:Kemotaxis (RUN és TUMBLE)": [],
+    "core:Keresztfoszforiláció": [
+      "09-10"
+    ],
+    "core:Kereszthatás (cross-talk)": [],
+    "core:Kétkomponensű jelátviteli rendszer": [
+      "09-10"
+    ],
+    "core:Kettéosztódás (bináris hasadás)": [],
+    "core:Kettős hélix": [],
+    "core:Keveredő öröklődés": [
+      "11"
+    ],
+    "core:Kémiai mutagének (alkilező, interkaláló, bázisanalóg)": [
+      "02"
+    ],
+    "core:Kiegyensúlyozott kromoszóma-átrendeződés": [
+      "06"
+    ],
+    "core:Kimérizmus": [],
+    "core:Kinázok és foszfatázok": [
+      "09-10"
+    ],
+    "core:Kinetokor": [
+      "07"
+    ],
+    "core:Kiralitás (L- és D-aminosavak)": [
+      "03"
+    ],
+    "core:Klonális (daganat)evolúció": [
+      "07",
+      "08"
+    ],
+    "core:Klónozóplazmid (klónozóvektor)": [
+      "14"
+    ],
+    "core:Kloroplasztisz és fotoszintézis": [],
+    "core:Koaktivátor és korepresszor": [
+      "04"
+    ],
+    "core:Kodominancia": [
+      "11"
+    ],
+    "core:Kodon": [
+      "03"
+    ],
+    "core:Koevolúció": [
+      "08"
+    ],
+    "core:Kofaktor és koenzim": [
+      "03"
+    ],
+    "core:Kohezin": [
+      "07"
+    ],
+    "core:Koincidenciadetektor": [],
+    "core:Kolonizációs rezisztencia": [
+      "13"
+    ],
+    "core:Kompartmentalizáció": [],
+    "core:Kompetitív gátlás": [],
+    "core:Komplementer bázispárosodás": [
+      "02"
+    ],
+    "core:Konjugáció és transzdukció": [
+      "13"
+    ],
+    "core:Konkatamer": [],
+    "core:Konstitutív és fakultatív heterokromatin": [
+      "04"
+    ],
+    "core:Kontraktilis gyűrű": [],
+    "core:Konvergens evolúció": [
+      "08"
+    ],
+    "core:Kooperativitás": [],
+    "core:Kornberg-féle in vitro DNS-szintézis": [
+      "02"
+    ],
+    "core:Kotranszport": [
+      "05"
+    ],
+    "core:Kozak-szekvencia": [],
+    "core:Kódoló (szensz) szál és templátszál": [],
+    "core:Kölcsönös altruizmus": [
+      "08"
+    ],
+    "core:Köpenyfehérjék és vezikulumtípusok (COPI, COPII, klatrin)": [
+      "03",
+      "05"
+    ],
+    "core:Középtest (midbody)": [],
+    "core:Köztes gazda": [],
+    "core:Közvetett védelem": [],
+    "core:Kriszták és mitokondriális mátrix": [
+      "01"
+    ],
+    "core:Kromatin": [
+      "04"
+    ],
+    "core:Kromatinátalakító komplex": [
+      "04"
+    ],
+    "core:Kromatinszerveződési szintek (30 nm-es rost, hurok)": [
+      "04"
+    ],
+    "core:Kromoszóma-kondenzáció": [
+      "06"
+    ],
+    "core:K-stratégia és r-stratégia": [],
+    "core:Lac operon": [
+      "04"
+    ],
+    "core:Lamarckizmus (szerzett tulajdonságok öröklődése)": [
+      "08",
+      "11"
+    ],
+    "core:Lappangási idő": [],
+    "core:Lasszó (lariát)": [],
+    "core:Laterális diffúzió": [
+      "05"
+    ],
+    "core:Látens fertőzés": [
+      "12"
+    ],
+    "core:Leolvasási keret": [],
+    "core:Ligand": [
+      "09-10"
+    ],
+    "core:LINE": [
+      "06"
+    ],
+    "core:Linker DNS": [
+      "02"
+    ],
+    "core:Lipid kettősréteg": [
+      "05"
+    ],
+    "core:Lipid raft": [
+      "05"
+    ],
+    "core:Lítikus és lizogén ciklus": [],
+    "core:Lizogén konverzió": [],
+    "core:Lizoszóma": [
+      "01"
+    ],
+    "core:Logisztikus növekedés (r és K)": [],
+    "core:Lókusz": [],
+    "core:Lókuszkontroll-régió (LCR)": [],
+    "core:LTR-retrotranszpozon és HERV": [
+      "06"
+    ],
+    "core:LUCA": [],
+    "core:Magpórus-komplex": [],
+    "core:Magpromóter (core promóter)": [
+      "04"
+    ],
+    "core:MAP-kináz-kaszkád": [
+      "09-10"
+    ],
+    "core:Másodlagos endoszimbiózis (nukleomorf, apikoplasztisz)": [
+      "13"
+    ],
+    "core:Másodlagos hírvivő": [
+      "09-10"
+    ],
+    "core:Mediátor-komplex": [],
+    "core:Meiotikus drive": [],
+    "core:Meiózis": [
+      "07"
+    ],
+    "core:Membránpotenciál": [
+      "05"
+    ],
+    "core:Membránváz (kortikális aktin)": [
+      "05"
+    ],
+    "core:Membrán-aszimmetria": [
+      "05"
+    ],
+    "core:Memóriasejtek": [],
+    "core:Meselson–Stahl-kísérlet (konzervatív, diszperzív modell)": [],
+    "core:Metafázis": [
+      "07"
+    ],
+    "core:Metafázis ellenőrző pont (SAC)": [
+      "07"
+    ],
+    "core:Metagenom": [
+      "06"
+    ],
+    "core:Metagenomika, metatranszkriptomika és metabolomika": [
+      "06"
+    ],
+    "core:MIC (minimális gátló koncentráció)": [],
+    "core:Michaelis–Menten-modell, Km és Vmax": [],
+    "core:Mikrobiom": [
+      "13"
+    ],
+    "core:Mikrobiota": [
+      "13"
+    ],
+    "core:Mikroprocesszor (Drosha–DGCR8)": [],
+    "core:MikroRNS (miRNS)": [
+      "03"
+    ],
+    "core:Mikroszatellit (STR)": [
+      "06"
+    ],
+    "core:Mikrotubulus": [],
+    "core:Mikrotubulus-szervező központ (MTOC)": [],
+    "core:Miller–Urey-kísérlet": [],
+    "core:Miniszatellit (VNTR)": [
+      "06"
+    ],
+    "core:Minőségkontroll az ER-ben": [],
+    "core:Missense mutáció": [
+      "02"
+    ],
+    "core:Mitokondriális genom (mtDNS)": [
+      "01",
+      "02",
+      "06"
+    ],
+    "core:Mitokondriális öröklődés": [
+      "01",
+      "11"
+    ],
+    "core:Mitokondrium": [
+      "01"
+    ],
+    "core:Mitotikus (osztódási) orsó": [],
+    "core:Mitózis": [
+      "07"
+    ],
+    "core:Modellorganizmus": [],
+    "core:Modern szintézis": [],
+    "core:Molekuláris kapcsoló": [],
+    "core:Molekuláris óra": [],
+    "core:Monomer (kis) G-fehérjék": [
+      "03",
+      "09-10"
+    ],
+    "core:Monoszómia, triszómia": [],
+    "core:Morfogén": [],
+    "core:Motorfehérjék és a filamentumok polaritása (+/– vég)": [
+      "03"
+    ],
+    "core:Mozaikosság": [],
+    "core:Módosított centrális dogma": [
+      "03"
+    ],
+    "core:Módosító gének": [],
+    "core:MPF (M-fázis promótáló faktor)": [],
+    "core:mRNS-lokalizáció és lokális transzláció": [
+      "03"
+    ],
+    "core:mRNS-vakcina": [
+      "03",
+      "12"
+    ],
+    "core:Multifaktoriális (poligénes) öröklődés": [
+      "11"
+    ],
+    "core:Mutáció": [
+      "02"
+    ],
+    "core:Mutációs hotspot és coldspot": [
+      "02"
+    ],
+    "core:Nagy és kis árok": [],
+    "core:Negatív és pozitív szabályozás; indukálhatóság és represszibilitás": [],
+    "core:Negatív és pozitív visszacsatolás": [],
+    "core:Nemkompetitív gátlás": [],
+    "core:Nem homológ végösszekapcsolás (NHEJ)": [],
+    "core:Neofunkcionalizáció és szubfunkcionalizáció": [],
+    "core:Neoténia": [],
+    "core:Néma (szinonim) mutáció": [
+      "02"
+    ],
+    "core:NF-κB jelút": [
+      "09-10"
+    ],
+    "core:Nondiszjunkció": [],
+    "core:Nonszensz mutáció": [
+      "02"
+    ],
+    "core:Nonszensz-mediált lebontás (NMD)": [],
+    "core:Northern blot": [
+      "14"
+    ],
+    "core:Nukleáris lamina": [],
+    "core:Nukleoid": [],
+    "core:Nukleoplazma": [],
+    "core:Nukleoszkeleton": [],
+    "core:Nukleoszóma": [
+      "04"
+    ],
+    "core:Nukleotidkivágó javítás (NER)": [
+      "02"
+    ],
+    "core:N- és C-terminus": [],
+    "core:Nyájimmunitás": [],
+    "core:Nyílt leolvasási keret (ORF)": [],
+    "core:Obligát aerob, obligát anaerob és fakultatív anaerob": [],
+    "core:Okazaki-fragmentumok": [
+      "02"
+    ],
+    "core:Oogenezis és spermatogenezis (elsődleges oocita, spermatocita)": [],
+    "core:Operátor": [],
+    "core:Operon": [
+      "04"
+    ],
+    "core:Organoid, sejtkultúra mint modellrendszer": [],
+    "core:Origó-engedélyezés (licensing)": [],
+    "core:Ortológ gén": [
+      "06"
+    ],
+    "core:Ozmózis": [
+      "05"
+    ],
+    "core:Óriásvírus": [
+      "12"
+    ],
+    "core:Önkivágó intronok, önhasító ribozimek": [],
+    "core:Önszerveződés (szupramolekuláris szerkezet)": [],
+    "core:Önző genetikai elem": [],
+    "core:Ősnemzés cáfolata": [],
+    "core:Pandémia": [
+      "12"
+    ],
+    "core:Pango-jelölés": [],
+    "core:Paracelluláris útvonal": [],
+    "core:Parakrin hatás": [
+      "09-10"
+    ],
+    "core:Paraspeckle": [],
+    "core:PCR (polimeráz-láncreakció)": [
+      "14"
+    ],
+    "core:Pedomorfózis": [],
+    "core:Penetrancia": [
+      "11"
+    ],
+    "core:Peptidil-transzferáz": [
+      "03"
+    ],
+    "core:Peptidkötés": [
+      "03"
+    ],
+    "core:Peptidsík": [
+      "03"
+    ],
+    "core:Perinukleáris tér": [],
+    "core:Periplazmatikus tér": [],
+    "core:Peroxiszóma": [
+      "01"
+    ],
+    "core:PHEIC": [],
+    "core:Ping-pong erősítés (piRNS)": [
+      "03"
+    ],
+    "core:Pinocitózis": [
+      "05"
+    ],
+    "core:Piranóz és furanóz gyűrűforma": [],
+    "core:Plazmid": [
+      "13"
+    ],
+    "core:Pleiotrópia": [
+      "11"
+    ],
+    "core:Poláris test": [],
+    "core:Poliadenilációs jel": [
+      "03"
+    ],
+    "core:Poliakrilamid-gélelektroforézis (PAGE)": [
+      "14"
+    ],
+    "core:Policisztronos és monocisztronos mRNS": [
+      "03"
+    ],
+    "core:Polifiletikus eredet": [],
+    "core:Poliploidia": [],
+    "core:Poliszóma": [],
+    "core:Polycomb": [],
+    "core:Populációs palacknyak": [
+      "08"
+    ],
+    "core:Poszttranszlációs módosítás": [
+      "03"
+    ],
+    "core:Pozitív szelekció": [
+      "08"
+    ],
+    "core:Preiniciációs komplex": [],
+    "core:Primer": [],
+    "core:Produktív és litikus fertőzés": [
+      "12"
+    ],
+    "core:Profág": [],
+    "core:Prokarióta és eukarióta sejt": [
+      "13"
+    ],
+    "core:Prometafázis": [
+      "07"
+    ],
+    "core:Promóter": [
+      "04"
+    ],
+    "core:Promóterközeli szünet": [
+      "04"
+    ],
+    "core:Proofreading (korrektúra)": [],
+    "core:Proteaszóma": [
+      "03"
+    ],
+    "core:Proteomika": [],
+    "core:Protofilamentum": [],
+    "core:Protonhajtó erő": [],
+    "core:Protoonkogének": [
+      "07"
+    ],
+    "core:Protosejt": [],
+    "core:Provírus": [
+      "12"
+    ],
+    "core:Pszeudoautoszomális régió (PAR1, PAR2)": [],
+    "core:Pszeudocsomó": [],
+    "core:Pszeudogén": [
+      "06"
+    ],
+    "core:Purin és pirimidin": [
+      "02"
+    ],
+    "core:p53": [],
+    "core:Quorum sensing": [
+      "13"
+    ],
+    "core:Ran-ciklus": [],
+    "core:Rb fehérje": [
+      "03"
+    ],
+    "core:Reasszortáció": [
+      "12"
+    ],
+    "core:Receptor": [
+      "09-10"
+    ],
+    "core:Receptor tirozin-kináz (RTK)": [
+      "09-10"
+    ],
+    "core:Receptor-mediált endocitózis": [
+      "05",
+      "09-10"
+    ],
+    "core:Rekombináns és szülői kromoszóma": [
+      "06"
+    ],
+    "core:Replikációs gyár": [
+      "02"
+    ],
+    "core:Replikációs origó": [
+      "02"
+    ],
+    "core:Replikációs villa": [
+      "02"
+    ],
+    "core:Represszor": [
+      "04"
+    ],
+    "extra:ABC transzporter": [
+      "05"
+    ],
+    "extra:Akciós spektrum (UV-mutagenezis)": [
+      "02"
+    ],
+    "extra:Akrocentrikus, metacentrikus, szubmetacentrikus, telocentrikus kromoszóma": [
+      "06"
+    ],
+    "extra:Alap reprodukciós szám (R₀)": [
+      "12"
+    ],
+    "extra:Anizogámia": [],
+    "extra:Anticipáció": [],
+    "extra:Antigéneltolódás (shift)": [
+      "12"
+    ],
+    "extra:Antigénsodródás (drift)": [
+      "12"
+    ],
+    "extra:Antiporter": [],
+    "extra:Apoptoszóma": [
+      "07"
+    ],
+    "extra:Apoptotikus test": [
+      "07"
+    ],
+    "extra:Apoptózis fázisai": [
+      "07"
+    ],
+    "extra:Apoptózis külső (halálreceptor-) és belső (mitokondriális) útja": [
+      "01",
+      "07",
+      "09-10"
+    ],
+    "extra:Aptamer": [],
+    "extra:Az ivaros szaporodás kétszeres költsége": [],
+    "extra:A- és B-forma DNS": [
+      "02"
+    ],
+    "extra:Áramlásos citometria": [],
+    "extra:Árva receptor": [
+      "09-10"
+    ],
+    "extra:Bazális membrán": [
+      "05"
+    ],
+    "extra:Bcl-2 család": [],
+    "extra:Biotranszformáció": [
+      "13"
+    ],
+    "extra:Bipedalizmus": [],
+    "extra:Bipotenciális gonád": [],
+    "extra:Bohr-hatás": [],
+    "extra:Calvin-ciklus": [],
+    "extra:CCAN-komplex": [],
+    "extra:CENP-A": [],
+    "extra:CENP-B": [],
+    "extra:Centrális dogma": [
+      "03"
+    ],
+    "extra:Ciszternális érés": [],
+    "extra:Cisztron": [],
+    "extra:Cisz- és transz-hatás": [],
+    "extra:CTCF": [],
+    "extra:c-FLIP": [],
+    "extra:Családfaelemzés (családfa jelölései)": [
+      "11"
+    ],
+    "extra:Csíralemezek": [],
+    "extra:Differenciálcentrifugálás": [],
+    "extra:DISC": [],
+    "extra:Dominánsnegatív hatás": [
+      "11"
+    ],
+    "extra:Effektív reprodukciós szám (Rₜ)": [
+      "12"
+    ],
+    "extra:Egy egészség (One Health)": [],
+    "extra:Egy gén – egy enzim": [
+      "03"
+    ],
+    "extra:Elmeteória (elmeolvasás)": [],
+    "extra:Emergens (felbukkanó) vírus": [
+      "12"
+    ],
+    "extra:ENCODE": [],
+    "extra:Endogenizáció": [],
+    "extra:Epigenetikai öröklődés": [
+      "04",
+      "11"
+    ],
+    "extra:Epimutáció": [
+      "02"
+    ],
+    "extra:Episztázis": [
+      "11"
+    ],
+    "extra:eQTL": [],
+    "extra:Esetdefiníció": [],
+    "extra:Euszocialitás": [],
+    "extra:Evolúciós eltérés (mismatch)": [
+      "08"
+    ],
+    "extra:Exonizáció": [],
+    "extra:FACS (fluoreszcenciával aktivált sejtválogatás)": [],
+    "extra:Fágterápia": [],
+    "extra:Farmakovigilancia": [],
+    "extra:Feszültségszenzor": [],
+    "extra:Filogenetikai elemzés": [
+      "08"
+    ],
+    "extra:Fitnesz (relatív alkalmazkodottság)": [
+      "08"
+    ],
+    "extra:FMT (székletmikrobiota-transzplantáció)": [
+      "13"
+    ],
+    "extra:Folyadék–folyadék fázisszeparáció": [],
+    "extra:Fordított szegregáció": [
+      "07"
+    ],
+    "extra:Fototranszdukció (látás jelútja)": [
+      "09-10",
+      "13"
+    ],
+    "extra:FRET (fluoreszcencia-rezonanciaenergia-transzfer)": [],
+    "extra:FST": [],
+    "extra:Gaméta tisztaságának elve": [],
+    "extra:Genomikai megfigyelés (teljesgenom-szekvenálás)": [
+      "06"
+    ],
+    "extra:Génvesztés és génduplikáció": [],
+    "extra:Gén–kultúra koevolúció": [
+      "08"
+    ],
+    "extra:GLUT4-transzlokáció": [],
+    "extra:G-sávozás és kariotípus": [
+      "06"
+    ],
+    "extra:Gyűrűvakcináció": [
+      "12"
+    ],
+    "extra:Haplodiploidia": [],
+    "extra:Haploszufficiencia": [],
+    "extra:HapMap, 1000 Genom Projekt": [
+      "06"
+    ],
+    "extra:Hardy–Weinberg-egyensúly": [
+      "08"
+    ],
+    "extra:HAR (humán gyorsan evolválódó régió)": [],
+    "extra:Hedgehog jelút": [
+      "09-10"
+    ],
+    "extra:Hemagglutinin és neuraminidáz": [],
+    "extra:Heritabilitás": [
+      "11"
+    ],
+    "extra:Heterozigóta előny": [
+      "11"
+    ],
+    "extra:Hisztonvariáns": [
+      "04"
+    ],
+    "extra:Homogametikus és heterogametikus ivar": [],
+    "extra:Humán Mikrobiom Projekt": [
+      "13"
+    ],
+    "extra:Humán pangenom": [
+      "06"
+    ],
+    "extra:IAP-fehérjék": [
+      "03"
+    ],
+    "extra:IE–E–L génkaszkád (azonnali korai, korai, késői gének)": [],
+    "extra:Ikervizsgálat": [],
+    "extra:Immunfluoreszcencia": [],
+    "extra:Imprinting-központ (ICR) és imprinting-hiba": [
+      "04"
+    ],
+    "extra:In situ hibridizáció": [
+      "14"
+    ],
+    "extra:Incidencia és prevalencia": [],
+    "extra:Infodémia": [
+      "12"
+    ],
+    "extra:Iniciátor és effektor kaszpázok": [
+      "07"
+    ],
+    "extra:Inkluzív fitnesz": [
+      "08"
+    ],
+    "extra:Inszerciós polimorfizmus": [],
+    "extra:Integrált stresszválasz": [],
+    "extra:Integron és génkazetta": [],
+    "extra:Internalizáció és recirkuláció": [],
+    "extra:Intragenomikus (nem-allél homológ) rekombináció": [
+      "06",
+      "11"
+    ],
+    "extra:Inzulinrezisztencia": [
+      "09-10",
+      "13"
+    ],
+    "extra:Ivarmeghatározás (kromoszomális, környezeti, hőmérsékletfüggő)": [
+      "06"
+    ],
+    "extra:Izoelektromos pont (pI)": [],
+    "extra:Izotóp": [],
+    "extra:Jelhipotézis, kotranszlációs transzlokáció": [
+      "03"
+    ],
+    "extra:„Jó gének” elmélet": [],
+    "extra:Karantén és izolálás": [
+      "12"
+    ],
+    "extra:kcat": [],
+    "extra:Kemokinreceptor (CCR5/CXCR4 koreceptor)": [
+      "09-10"
+    ],
+    "extra:Kevert és irreverzibilis gátlás": [],
+    "extra:Kémiai kötéstípusok (ionos, kovalens, poláris kovalens)": [],
+    "extra:Kikötés (tethering)": [],
+    "extra:Kinetikus hibajavítás": [],
+    "extra:Kinezinopátiák": [],
+    "extra:KMN-hálózat": [],
+    "extra:Knockdown": [],
+    "extra:Kohezinvesztés": [
+      "07"
+    ],
+    "extra:Kolinearitás (Hox-gének)": [],
+    "extra:Kolonizációs és vadászelmélet (HIV eredete)": [
+      "12"
+    ],
+    "extra:Kombinatorikus szabályozás": [],
+    "extra:Kompetencia": [],
+    "extra:Kontaktkutatás": [],
+    "extra:Kópiaszám-variáció (CNV)": [
+      "06"
+    ],
+    "extra:Kritikus periódus": [],
+    "extra:Kromatinhurok és TAD": [
+      "04"
+    ],
+    "extra:Kromokinezinek": [],
+    "extra:Kromoszómaelmélet (Sutton–Boveri)": [
+      "06"
+    ],
+    "extra:Kromoszómaterritórium": [
+      "06"
+    ],
+    "extra:Kumulatív kultúra": [],
+    "extra:Kvázispecies": [],
+    "extra:Lamellipódium, filopódium": [],
+    "extra:Laterális gátlás": [],
+    "extra:LAT (latencia-asszociált transzkriptum)": [],
+    "extra:LINC-komplex": [],
+    "extra:Lineweaver–Burk-ábrázolás": [],
+    "extra:Liposzóma, lipid-nanorészecske": [],
+    "extra:Long COVID": [
+      "12"
+    ],
+    "extra:Makro- és nyomelemek": [],
+    "extra:Makro-, mikro- és chaperon-közvetített autofágia": [
+      "01",
+      "03"
+    ],
+    "extra:Mátrix-targeting szekvencia (MTS)": [],
+    "extra:Mechanotranszdukció": [
+      "13"
+    ],
+    "extra:Megszaladt (Fisher-féle) szelekció": [
+      "08"
+    ],
+    "extra:Merotelikus kapcsolódás": [],
+    "extra:Metakogníció": [],
+    "extra:Micella": [],
+    "extra:Mikroglia": [],
+    "extra:Mitokondriális Éva és Y-kromoszóma Ádám": [
+      "01",
+      "06"
+    ],
+    "extra:Mitokondriális genetikai szűkület (bottleneck)": [
+      "01"
+    ],
+    "extra:MOMP": [],
+    "extra:Monogámia": [],
+    "extra:Monogénes öröklődés": [
+      "11"
+    ],
+    "extra:Monohibrid és dihibrid keresztezés": [],
+    "extra:Moonlighting fehérje": [
+      "03",
+      "09-10"
+    ],
+    "extra:MRSA": [],
+    "extra:Mutualizmus": [],
+    "extra:Nagyszülő-hipotézis": [],
+    "extra:Naturalista tévkövetkeztetés": [],
+    "extra:Nekrózis": [
+      "07"
+    ],
+    "extra:Nemi fejlődés eltérései (DSD)": [],
+    "extra:Nepotizmus": [],
+    "extra:Neurális léc": [],
+    "extra:NLS és NES": [],
+    "extra:Notch jelút": [
+      "09-10"
+    ],
+    "extra:Nukleáris receptorok": [
+      "09-10"
+    ],
+    "extra:Nukleolusz komponensei": [
+      "01"
+    ],
+    "extra:Nukleolusz-szervező régió (NOR)": [
+      "01"
+    ],
+    "extra:Nyájimmunitási küszöb": [],
+    "extra:Omnigénes modell": [],
+    "extra:Onkometabolit": [],
+    "extra:Oxidatív foszforiláció, légzési lánc": [
+      "09-10"
+    ],
+    "extra:O- és N-kapcsolt glikoziláció": [
+      "03"
+    ],
+    "extra:Összehangolt (MWC) és szekvenciális (KNF) modell": [],
+    "extra:PAM-szekvencia": [],
+    "extra:Passzív transzport": [
+      "05"
+    ],
+    "extra:Pericentrioláris anyag (PCM)": [
+      "07"
+    ],
+    "extra:Pionírfaktor": [],
+    "extra:Planktonikus sejt": [],
+    "extra:Poligínia": [],
+    "extra:Politén kromoszóma és puff": [
+      "06"
+    ],
+    "extra:Positive-inside szabály": [],
+    "extra:Prebiotikum és probiotikum": [
+      "13"
+    ],
+    "extra:Prebunking (előzetes cáfolat)": [],
+    "extra:Preintegrációs komplex": [],
+    "extra:Prion": [
+      "12"
+    ],
+    "extra:Progenézis": [],
+    "extra:Programozott DNS-elimináció": [
+      "02"
+    ],
+    "extra:Proteolitikus aktiválás": [],
+    "extra:Punnett-tábla": [],
+    "extra:P, F₁ és F₂ nemzedék": [],
+    "extra:Ramachandran-diagram": [],
+    "extra:Real-time PCR (qPCR)": [
+      "14"
+    ],
+    "extra:Redundancia (jelutakban)": [
+      "09-10"
+    ],
+    "extra:Rejtett nőstényi választás": [],
+    "extra:Rejtett ovuláció": [],
+    "extra:Replikatív szegregáció": [
+      "07"
+    ],
+    "extra:Replikációs időzítés": [
+      "02"
+    ],
+    "extra:Replikációs szelekció": [
+      "02",
+      "08"
+    ],
+    "extra:Retrogén": [],
+    "extra:Riboszóma-biogenezis": [
+      "03"
+    ],
+    "extra:RNS-szekvenálás (RNA-seq)": [
+      "03",
+      "14"
+    ],
+    "extra:RNS-szerkesztés": [
+      "03"
+    ],
+    "extra:R5 és X4 HIV-törzsek": [
+      "12"
+    ],
+    "extra:Sejtelmélet": [],
+    "extra:Semmelweis-reflex": [],
+    "extra:Sentinel (őrszem) hálózat": [],
+    "extra:Shotgun-szekvenálás": [
+      "14"
+    ],
+    "extra:SNARE-fehérjék": [
+      "03"
+    ],
+    "extra:Solo LTR": [],
+    "extra:Spermiumverseny": [],
+    "extra:Sporuláció és germináció": [],
+    "extra:Steady state (dinamikus egyensúly)": [],
+    "extra:Stop-transfer és szignál-horgony szekvencia": [
+      "09-10"
+    ],
+    "extra:Szelekció típusai": [
+      "08"
+    ],
+    "extra:Szennyvízalapú megfigyelés": [],
+    "extra:Szerveződési szintek (atomtól a bioszféráig)": [],
+    "extra:Szimporter": [],
+    "extra:Szinaptogenezis és pruning": [],
+    "extra:Szincitin": [],
+    "extra:Szincícium": [],
+    "extra:Szűk spektrumú antibiotikum": [
+      "13"
+    ],
+    "extra:Szupergén": [],
+    "extra:Szuperterjedő esemény": [],
+    "extra:Szülői befektetés elmélete": [],
+    "extra:Szülői konfliktus elmélete": [],
+    "extra:Szülői konfliktus hipotézis": [],
+    "extra:Taposómalom-dinamika": [],
+    "extra:Testvérkromatidák idő előtti szétválása (PSSC)": [
+      "07"
+    ],
+    "extra:Tetranukleotid-hipotézis": [
+      "02"
+    ],
+    "extra:Tömegspektrometria": [],
+    "extra:Topogén szekvencia": [],
+    "extra:Topológiai osztályok (I–IV. típusú membránfehérjék)": [
+      "03",
+      "05"
+    ],
+    "extra:T2T (telomertől telomerig)": [
+      "02"
+    ],
+    "extra:Transzpeptidáció": [
+      "03"
+    ],
+    "extra:Uniformitás törvénye (Mendel)": [
+      "11"
+    ],
+    "extra:Uniporter": [],
+    "extra:Unkompetitív gátlás": [],
+    "extra:Weismann-gát (csíravonal-elmélet)": [],
+    "extra:X betegség": [],
+    "extra:Zimogén": [],
+    "extra:Zip code (mRNS-lokalizációs jel)": [
+      "03"
+    ],
+    "extra:ZPA és AER": [],
+    "extra:ZRS enhanszer": [],
+    "extra:3R elv": [],
+    "extra:3’ transzdukció": [
+      "13"
+    ],
+    "core:Restrikciós endonukleáz": [
+      "14"
+    ],
+    "core:Restrikciós–modifikációs rendszer": [],
+    "core:Retrotranszpozon": [
+      "06"
+    ],
+    "core:Rezervoár": [],
+    "core:Rezisztenciaplazmid (R plazmid)": [
+      "13"
+    ],
+    "core:Riboswitch": [],
+    "core:Riboszóma (80S, 70S, 55S)": [
+      "03"
+    ],
+    "core:Riboszomális kereteltolódás": [
+      "03"
+    ],
+    "core:Ribozim": [],
+    "core:RNS-interferencia": [
+      "03"
+    ],
+    "core:RNS-világ-hipotézis": [
+      "03"
+    ],
+    "core:Robertson-féle transzlokáció": [],
+    "core:Rokonszelekció": [
+      "08"
+    ],
+    "core:Röntgendiffrakció (Fotó 51)": [],
+    "core:SASP (szeneszcencia-asszociált szekréciós fenotípus)": [
+      "07",
+      "11"
+    ],
+    "core:SNP (egynukleotidos polimorfizmus)": [
+      "02",
+      "06"
+    ],
+    "core:Southern blot": [
+      "14"
+    ],
+    "core:„Search and capture” modell": [],
+    "core:Seed régió": [],
+    "core:Sejtciklus": [
+      "07"
+    ],
+    "core:Sejtciklus-ellenőrző pont": [
+      "07"
+    ],
+    "core:Sejtfal": [],
+    "core:Sejtmag": [
+      "01"
+    ],
+    "core:Sejtmagvacska (nukleolusz)": [
+      "01"
+    ],
+    "core:Sejtszervecske (organellum)": [
+      "01"
+    ],
+    "core:Shine–Dalgarno-szekvencia": [],
+    "core:SH2-domén": [],
+    "core:Silencer": [
+      "04"
+    ],
+    "core:SINE": [
+      "06"
+    ],
+    "core:Situs inversus": [],
+    "core:Sóhíd (ionos kölcsönhatás)": [],
+    "core:Spermiumaszter": [],
+    "core:Spliceoszóma": [
+      "03"
+    ],
+    "core:Splice-site mutáció": [
+      "02",
+      "03"
+    ],
+    "core:Splicing": [
+      "03"
+    ],
+    "core:Spontán és indukált mutáció": [
+      "02"
+    ],
+    "core:Startkodon és stopkodon": [
+      "03"
+    ],
+    "core:SVA-elem": [],
+    "core:Svedberg-egység (S)": [],
+    "core:S-fázis promótáló faktor (SPF)": [],
+    "core:Szabad és ER-kötött riboszóma": [
+      "03"
+    ],
+    "core:Szabályozó mutáció": [
+      "02"
+    ],
+    "core:Szarkoplazmatikus retikulum": [],
+    "core:Szatellit DNS, alfa-szatellit": [
+      "06"
+    ],
+    "core:Szegmentális duplikáció": [],
+    "core:Szegmentált genom": [
+      "06"
+    ],
+    "core:Szegregáció törvénye": [
+      "07"
+    ],
+    "core:Szekretoros és nem szekretoros útvonal": [],
+    "core:Szelekciós nyomás": [
+      "08"
+    ],
+    "core:Szelektív permeabilitás": [],
+    "core:Szelektív toxicitás": [],
+    "core:„Szemét DNS” hipotézis": [
+      "02"
+    ],
+    "core:Szemikonzervatív replikáció": [
+      "02"
+    ],
+    "core:Szignálpeptid (jelszakasz)": [
+      "03",
+      "09-10"
+    ],
+    "core:Szignáltranszdukció": [
+      "09-10",
+      "13"
+    ],
+    "core:Szinapszis (homológ párosodás meiózisban)": [
+      "07"
+    ],
+    "core:Szinaptikus (neurokrin) jelátvitel": [
+      "09-10"
+    ],
+    "core:Szinaptonémás komplex": [],
+    "core:Szinténia": [],
+    "core:Szomatikus és csíravonalbeli mutáció": [
+      "02"
+    ],
+    "core:Szomatikus hipermutáció": [
+      "02"
+    ],
+    "core:Szoros kapcsolat (tight junction)": [
+      "05"
+    ],
+    "core:Szupertekeredés, dekatenáció (topoizomerázok)": [
+      "02"
+    ],
+    "core:Tandem ismétlődés": [],
+    "core:Tegument": [],
+    "core:Telített és telítetlen zsírsav (cisz/transz kettős kötés)": [],
+    "core:Telofázis": [
+      "07"
+    ],
+    "core:Telomer és telomeráz": [
+      "02"
+    ],
+    "core:Természetesen rendezetlen régió": [],
+    "core:Természetes szelekció": [
+      "08"
+    ],
+    "core:Terminális invertált ismétlődés (TIR)": [],
+    "core:Tiszta vonal": [],
+    "core:Tok (kapszula)": [],
+    "core:Torpedómodell (termináció)": [],
+    "core:Transzészterifikáció": [],
+    "core:Transzformáció": [
+      "13"
+    ],
+    "core:Transzkripció": [
+      "03"
+    ],
+    "core:Transzkripciós interferencia": [
+      "03"
+    ],
+    "core:Transzkriptomika": [],
+    "core:Transzláció": [
+      "03"
+    ],
+    "core:Transzlokon": [],
+    "core:Transzporter (carrier) és csatornafehérje": [
+      "03",
+      "05"
+    ],
+    "core:Transzportvezikulum": [
+      "05"
+    ],
+    "core:Transzpozon": [
+      "06"
+    ],
+    "core:Transz-faktor": [],
+    "core:Trimer G-fehérje": [
+      "03",
+      "09-10"
+    ],
+    "core:Trinukleotid-ismétlődéses mutáció": [
+      "02"
+    ],
+    "core:tRNS lóhere és L alak": [
+      "03"
+    ],
+    "core:Tropizmus": [],
+    "core:Tumorszuppresszor gének": [
+      "07"
+    ],
+    "core:Túlélési és reprodukciós szelekció": [
+      "08"
+    ],
+    "core:Túlélési faktorok": [],
+    "core:Túlírásos (readthrough, stop-loss) mutáció": [
+      "02"
+    ],
+    "core:Tünetmentes fertőzés": [
+      "12"
+    ],
+    "core:T (feszes) és R (relaxált) állapot": [],
+    "core:T-hurok (telomer)": [
+      "02"
+    ],
+    "core:Ubikvitin–proteaszóma rendszer": [
+      "03"
+    ],
+    "core:Uniparentális diszómia": [],
+    "core:UTR (nem transzlálódó régió)": [],
+    "core:Vakcina": [
+      "12"
+    ],
+    "core:Vakcinatípusok (élő attenuált, inaktivált, alegység, konjugált, toxoid)": [
+      "12"
+    ],
+    "core:Vakuólum": [],
+    "core:Van der Waals-kölcsönhatás": [],
+    "core:Variáns": [],
+    "core:Válaszelem (CRE, GRE, HSE)": [],
+    "core:Vektor": [
+      "14"
+    ],
+    "core:Vertikális terjedés": [],
+    "core:Vezető és követő szál": [],
+    "core:Vezető és utasszál (kis RNS-ek)": [
+      "03"
+    ],
+    "core:Vég-replikációs probléma": [
+      "02"
+    ],
+    "core:Vér-agy gát": [],
+    "core:Virion": [
+      "12"
+    ],
+    "core:Virofág": [
+      "12"
+    ],
+    "core:Virom, plazmidom és rezisztom": [
+      "13"
+    ],
+    "core:Viroszféra": [],
+    "core:Virulencia": [],
+    "core:Virulenciafaktor": [],
+    "core:Virulenciaplazmid": [
+      "13"
+    ],
+    "core:Vírus": [
+      "12"
+    ],
+    "core:Vírusreceptor és koreceptor": [
+      "09-10"
+    ],
+    "core:Vörös királynő hipotézis": [],
+    "core:V(D)J rekombináció": [],
+    "core:Western blot": [
+      "14"
+    ],
+    "core:Wobble-párosodás": [
+      "03"
+    ],
+    "core:X-hez kötött domináns és recesszív öröklésmenet": [
+      "11"
+    ],
+    "core:X-inaktiváció": [
+      "04"
+    ],
+    "core:Y-hoz kötött (holandrikus) öröklődés": [
+      "11"
+    ],
+    "core:Zárt hurok (sapka–poli(A))": [],
+    "core:Zigóta": [],
+    "core:Zoonózis": [
+      "12"
+    ],
+    "core:5’-sapka (m⁷G) és sapkázás": [],
+    "core:α- és β-forma (gyűrűzáródási aszimmetriacentrum)": [],
+    "core:β-kanyar": [],
+    "core:β-oxidáció (zsírsavak)": []
+  }
+}

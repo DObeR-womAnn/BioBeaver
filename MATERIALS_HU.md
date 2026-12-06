@@ -1,0 +1,5 @@
+# Hungarian material navigation (draft)
+
+The folder list follows the supplied Hungarian CooSpace screenshot. Topic 14 is planned for 2026-12-07. `data/materials-hu.json` stores the proposed topic IDs by original glossary ID; no glossary definitions or progress keys have been modified. Suggestions are automatically generated using term and definition keywords; unmatched entries remain explicitly unassigned. All topic assignments need lecturer review. English/German course folders were not supplied and remain unchanged. Set `url` to the verified HTTPS folder link and `verified` to true only after checking access and course/language. For topic 14 also update availability when uploaded. Do not copy restricted teaching files into this public repository.
+
+Document footer proposal (subject to approval by the rights holders): © 2026 · All rights reserved by the respective rights holders, insofar as legally protected. Department of Medical Biology · Albert Szent-Györgyi Medical School · University of Szeged. For educational use. Statutory exceptions remain unaffected.

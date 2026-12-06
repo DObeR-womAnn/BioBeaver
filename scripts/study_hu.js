@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const KEY='biobenny-study-hu-v1';
-  let dataPromise=null, data=null, progress={};
+  let dataPromise=null, data=null, progress={}, materials=null, topic='all';
   let mode='dictionary', group='all', query='', reviewOnly=false, cardId=null, revealed=false, question=null, session={correct:0,total:0};
   try { const saved=JSON.parse(localStorage.getItem(KEY)||'{}'); if(saved&&typeof saved==='object'&&!Array.isArray(saved))progress=saved; } catch (_) {}
   const norm=t=>String(t||'').normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase('hu').trim();
@@ -13,13 +13,13 @@
     if(!dataPromise)dataPromise=fetch('data/definitions-hu.json?v=3',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json();}).then(x=>{
       if(x.schema!==1||!Array.isArray(x.entries)||!x.entries.length||x.entries.some(e=>!e.id||!e.term||!e.definition||!['core','extra'].includes(e.group)||!Number.isInteger(e.page)))throw Error('Érvénytelen adatbázis');
       if(new Set(x.entries.map(e=>e.id)).size!==x.entries.length)throw Error('Ismételt azonosító');
-      data=x;return x;
+      data=x;return fetch('data/materials-hu.json?v=1',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json();}).then(m=>{if(m.schema!==1||m.course!=='AOK-OMK151'||!Array.isArray(m.topics)||!m.mapping)throw Error('Invalid topic index');materials=m;return x;}).catch(()=>{materials=null;return x;});
     }).catch(e=>{dataPromise=null;throw e;});
     return dataPromise;
   }
   function filtered(entries,scope,q,only,p){
     const words=norm(q).split(/\s+/).filter(Boolean);
-    return entries.filter(e=>(scope==='all'||e.group===scope)&&(!only||p[e.id]!=='known')&&words.every(w=>norm(e.term+' '+e.definition).includes(w))).sort((a,b)=>a.term.localeCompare(b.term,'hu'));
+    return entries.filter(e=>(topic==='all'||(topic==='unassigned'?!(materials?.mapping[e.id]||[]).length:(materials?.mapping[e.id]||[]).includes(topic)))&&(scope==='all'||e.group===scope)&&(!only||p[e.id]!=='known')&&words.every(w=>norm(e.term+' '+e.definition).includes(w))).sort((a,b)=>a.term.localeCompare(b.term,'hu'));
   }
   function mark(id,value){progress[id]=value;try{localStorage.setItem(KEY,JSON.stringify(progress));}catch(_){}}
   function random(arr){return arr[Math.floor(Math.random()*arr.length)];}
@@ -27,6 +27,23 @@
   function questionFor(pool,previous){if(pool.length<4)return null;const p=pool.filter(x=>x.id!==previous);const answer=random(p.length?p:pool);const options=shuffle([answer,...shuffle(pool.filter(x=>x.id!==answer.id&&x.term!==answer.term)).filter((x,i,a)=>a.findIndex(y=>y.term===x.term)===i).slice(0,3)]);return options.length===4?{answer,options,choice:null}:null;}
   function source(e){return labelFor(e)+' · forrás: '+(e.group==='core'?'törzsanyag-definíciók(1).pdf':'extra-definíciók(1).pdf')+' · '+e.page+'. oldal';}
   function speak(e){if(typeof speakBeaver==='function'){speakBeaver(e.term+'. '+e.definition,null);}}
+  function materialList(parent,items){
+    for(const t of items){
+      const line=el('div');const a=t.url;
+      if(t.verified===true&&typeof a==='string'&&/^https:\/\//i.test(a)){const link=el('a',t.title+' ↗');link.href=a;link.target='_blank';link.rel='noopener noreferrer';line.append(link);}
+      else line.append(el('span',t.title+' — '+(t.availability==='planned'?'tervezett tananyag':'CooSpace-mappa; közvetlen link még nincs')));
+      parent.append(line);
+    }
+  }
+  function more(parent,e){
+    if(!materials)return;
+    const ids=materials.mapping[e.id]||[];
+    const details=el('details');details.append(el('summary','📖 A témáról bővebben'));
+    details.append(el('small','Automatikus témakörjavaslat, oktatói ellenőrzés szükséges.'));
+    if(ids.length)materialList(details,materials.topics.filter(t=>ids.includes(t.id)));
+    else details.append(el('p','Ehhez a fogalomhoz még nincs témakör hozzárendelve. Nézd meg a tananyagjegyzéket.'));
+    parent.append(details);
+  }
   function draw(root){
     root.replaceChildren();
     root.append(el('h2','BioBenny Dictionary – Fogalomtár'),el('p','Sejtbiológia és molekuláris genetika I. · Magyar képzés'));
@@ -36,10 +53,12 @@
     const nav=el('div',null,'study-nav');
     for(const [k,t] of [['dictionary','Fogalmak'],['cards','Tanulókártyák'],['quiz','Gyakorló teszt'],['progress','Haladás']])nav.append(btn(t,()=>{mode=k;revealed=false;question=null;draw(root);},mode===k?'active':''));
     root.append(nav);
+    if(materials){const list=el('details');list.append(el('summary','📚 CooSpace tananyagjegyzék'),el('small','2026/27/1 · Magyar képzés. Közvetlen linkek csak ellenőrzés után.'));materialList(list,[...materials.topics,...materials.otherMaterials]);list.append(el('small','© 2026 – Minden jog fenntartva a mindenkori jogosultak számára, a jogszabályban megengedett felhasználás sérelme nélkül.'));root.append(list);}else root.append(el('small','A tananyagjegyzék jelenleg nem tölthető be. A fogalomtár továbbra is használható.'));
     const filters=el('div',null,'study-filters');
     const scopeLabel=el('label','Tananyag'),scope=el('select');
     for(const [v,t] of [['all','Összes fogalom'],['core','Törzsanyag ('+countCore+(data.coverage?.core?.partial?'; részleges':'')+')'],['extra','Extraanyag ('+countExtra+')']]){const o=el('option',t);o.value=v;scope.append(o);}
     scope.value=group;scope.onchange=()=>{group=scope.value;cardId=null;revealed=false;question=null;draw(root);};scopeLabel.append(scope);filters.append(scopeLabel);
+    if(materials){const l=el('label','Előadás / témakör (javasolt)'),sel=el('select');for(const t of [{id:'all',title:'Minden témakör'},...materials.topics,{id:'unassigned',title:'Még nem besorolt fogalmak'}]){const o=el('option',t.title);o.value=t.id;sel.append(o);}sel.value=topic;sel.onchange=()=>{topic=sel.value;cardId=null;revealed=false;question=null;draw(root);};l.append(sel);filters.append(l);}
     const searchLabel=el('label','Keresés a fogalmakban és definíciókban'),search=el('input');search.type='search';search.placeholder='Pl. kromatin, DNS, apoptózis';search.value=query;searchLabel.append(search);filters.append(searchLabel);
     const review=el('label',null,'study-check'),check=el('input');check.type='checkbox';check.checked=reviewOnly;review.append(check,document.createTextNode(' Csak a még nem elsajátított fogalmak'));filters.append(review);
     const output=el('div',null,'study-output');root.append(filters,output);
@@ -71,13 +90,13 @@
         const item=el('article',null,'study-term');item.append(el('strong',e.term),el('small',labelFor(e),'study-category'),el('p',e.definition));
         const actions=el('div',null,'study-actions');
         actions.append(btn('🔊 Felolvasás',()=>speak(e)),btn(progress[e.id]==='known'?'✓ Tudom':'Tudom',()=>{mark(e.id,'known');renderOutput(out);}),btn('Ismétlendő',()=>{mark(e.id,'review');renderOutput(out);}));
-        item.append(actions,el('small',source(e)));fragment.append(item);
+        item.append(actions,el('small',source(e)));more(item,e);fragment.append(item);
       }out.append(fragment);return;
     }
     if(mode==='cards'){
       let e=pool.find(x=>x.id===cardId);if(!e){e=random(pool);cardId=e.id;revealed=false;}
       const card=el('section',null,'study-flashcard');card.append(el('small',labelFor(e)),el('h3',e.term));
-      if(revealed){card.append(el('p',e.definition),el('small',source(e)),btn('🔊 Felolvasás',()=>speak(e)));}
+      if(revealed){card.append(el('p',e.definition),el('small',source(e)),btn('🔊 Felolvasás',()=>speak(e)));more(card,e);}
       else{card.append(el('p','Mondd el magadban vagy hangosan a definíciót, majd ellenőrizd!'),btn('Definíció megmutatása',()=>{revealed=true;renderOutput(out);},'primary'));}
       out.append(card);
       function advance(value){if(value)mark(e.id,value);const nextPool=filtered(data.entries,group,query,reviewOnly,progress).filter(x=>x.id!==e.id);cardId=nextPool.length?random(nextPool).id:null;revealed=false;renderOutput(out);}
@@ -92,12 +111,12 @@
       const opts=el('div',null,'study-options');
       for(const e of q.options){const b=btn(e.term,()=>{if(q.choice!==null)return;q.choice=e.id;session.total++;if(e.id===q.answer.id)session.correct++;mark(q.answer.id,e.id===q.answer.id?'known':'review');renderOutput(out);},q.choice!==null?(e.id===q.answer.id?'study-correct':e.id===q.choice?'study-wrong':''):'');b.disabled=q.choice!==null;opts.append(b);}
       card.append(opts);
-      if(q.choice!==null){card.append(el('p',q.choice===q.answer.id?'Helyes válasz!':'A helyes válasz: '+q.answer.term),el('small',source(q.answer)));card.append(btn('Következő kérdés',()=>{question=questionFor(filtered(data.entries,group,query,reviewOnly,progress),q.answer.id);renderOutput(out);},'primary'));}
+      if(q.choice!==null){card.append(el('p',q.choice===q.answer.id?'Helyes válasz!':'A helyes válasz: '+q.answer.term),el('small',source(q.answer)));more(card,q.answer);card.append(btn('Következő kérdés',()=>{question=questionFor(filtered(data.entries,group,query,reviewOnly,progress),q.answer.id);renderOutput(out);},'primary'));}
       out.append(card,el('p','Helyes válaszok ebben a gyakorlásban: '+session.correct+' / '+session.total));return;
     }
   }
   window.renderStudy = function(root){
-    if(data){draw(root);return;}
+    if(data&&dataPromise){dataPromise.then(()=>{if(tab==='Study'&&lang==='HU'&&courses[current]?.code==='AOK-OMK151')draw(root);});return;}
     root.append(el('h2','BioBenny Dictionary'),el('p','A fogalomtár betöltése…'));
     load().then(()=>{if(tab==='Study'&&lang==='HU'&&courses[current]?.code==='AOK-OMK151')draw(root);}).catch(()=>{if(tab!=='Study')return;root.replaceChildren(el('h2','Fogalomtár'),el('p','A fogalomtár nem tölthető be.'));root.append(btn('Újrapróbálkozás',()=>window.renderStudy(root)));});
   };
