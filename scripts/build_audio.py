@@ -129,3 +129,5 @@ if __name__ == "__main__":
     main()
 
 # Rebuild speech bank for updated German course requirements (December 2026).
+
+# Rebuild German contact answer speech for the updated course contact address.
