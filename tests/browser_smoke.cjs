@@ -26,6 +26,8 @@ const server=http.createServer((req,res)=>{
      });
      const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
      await page.goto(url);await page.locator('#bioQuestion').waitFor();
+     for(const [language,email] of [['Magyar','office.mdbio@med.u-szeged.hu'],['English','office.mdbio@med.u-szeged.hu'],['Deutsch','prazsak.istvan@med.u-szeged.hu'],['Magyar','office.mdbio@med.u-szeged.hu']]){await page.locator('#languages').getByRole('button',{name:language,exact:true}).click();assert.equal(await page.locator('#courseContact').innerText(),email);assert.equal(await page.locator('#courseContact').getAttribute('href'),'mailto:'+email);}
+
      await page.locator('#headerUpdate .app-version-top button').waitFor();
      assert.equal(await page.locator('header #installGuide').count(),1);
      assert.equal(await page.locator('header .brand img[alt="MdBio"]').count(),1);
